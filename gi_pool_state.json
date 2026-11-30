@@ -1,490 +1,904 @@
 {
   "version": 1,
   "current_index": 3,
-  "last_updated": 1796036496,
+  "last_updated": 1796053941,
   "accounts": {
     "9841025631": {
       "index": 0,
       "mobile": "9841025631",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9985612473": {
       "index": 1,
       "mobile": "9985612473",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9703214586": {
       "index": 2,
       "mobile": "9703214586",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9845512678": {
       "index": 3,
       "mobile": "9845512678",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9789456123": {
       "index": 4,
       "mobile": "9789456123",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9951487236": {
       "index": 5,
       "mobile": "9951487236",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9966724518": {
       "index": 6,
       "mobile": "9966724518",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9361542870": {
       "index": 7,
       "mobile": "9361542870",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9885472163": {
       "index": 8,
       "mobile": "9885472163",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9443726185": {
       "index": 9,
       "mobile": "9443726185",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9844312576": {
       "index": 10,
       "mobile": "9844312576",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9704785126": {
       "index": 11,
       "mobile": "9704785126",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894361257": {
       "index": 12,
       "mobile": "9894361257",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9912347856": {
       "index": 13,
       "mobile": "9912347856",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9842215634": {
       "index": 14,
       "mobile": "9842215634",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9361024785": {
       "index": 15,
       "mobile": "9361024785",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9989145623": {
       "index": 16,
       "mobile": "9989145623",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9952467813": {
       "index": 17,
       "mobile": "9952467813",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9701654823": {
       "index": 18,
       "mobile": "9701654823",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9443412658": {
       "index": 19,
       "mobile": "9443412658",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9843561724": {
       "index": 20,
       "mobile": "9843561724",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9912763458": {
       "index": 21,
       "mobile": "9912763458",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9384712560": {
       "index": 22,
       "mobile": "9384712560",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9790845621": {
       "index": 23,
       "mobile": "9790845621",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9985037412": {
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9845947216": {
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9677412358": {
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9963785214": {
       "index": 27,
       "mobile": "9963785214",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894621357": {
       "index": 28,
       "mobile": "9894621357",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9840112567": {
       "index": 29,
       "mobile": "9840112567",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9962145873": {
       "index": 30,
       "mobile": "9962145873",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9381054726": {
       "index": 31,
       "mobile": "9381054726",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9790432158": {
       "index": 32,
       "mobile": "9790432158",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894671253": {
       "index": 33,
       "mobile": "9894671253",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9842987365": {
       "index": 34,
       "mobile": "9842987365",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9985874123": {
       "index": 35,
       "mobile": "9985874123",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9701987546": {
       "index": 36,
       "mobile": "9701987546",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9912054387": {
       "index": 37,
       "mobile": "9912054387",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9845421763": {
       "index": 38,
       "mobile": "9845421763",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9900547218": {
       "index": 39,
       "mobile": "9900547218",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9895327146": {
       "index": 40,
       "mobile": "9895327146",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9847025619": {
       "index": 41,
       "mobile": "9847025619",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9360527841": {
       "index": 42,
       "mobile": "9360527841",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9843017265": {
       "index": 43,
       "mobile": "9843017265",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9952038461": {
       "index": 44,
       "mobile": "9952038461",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894416352": {
       "index": 45,
       "mobile": "9894416352",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9845672314": {
       "index": 46,
       "mobile": "9845672314",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9704653182": {
       "index": 47,
       "mobile": "9704653182",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9363147258": {
       "index": 48,
       "mobile": "9363147258",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9985647123": {
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9791652347": {
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894725613": {
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9912874653": {
       "index": 52,
       "mobile": "9912874653",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9842436175": {
       "index": 53,
       "mobile": "9842436175",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9966312458": {
       "index": 54,
       "mobile": "9966312458",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9842125637": {
       "index": 55,
       "mobile": "9842125637",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894012756": {
       "index": 56,
       "mobile": "9894012756",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9788341652": {
       "index": 57,
       "mobile": "9788341652",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9952817346": {
       "index": 58,
       "mobile": "9952817346",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9363124758": {
       "index": 59,
       "mobile": "9363124758",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9840835217": {
       "index": 60,
       "mobile": "9840835217",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894827165": {
       "index": 61,
       "mobile": "9894827165",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9443267185": {
       "index": 62,
       "mobile": "9443267185",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9791528463": {
       "index": 63,
       "mobile": "9791528463",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9894713528": {
       "index": 64,
       "mobile": "9894713528",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9985632147": {
       "index": 65,
       "mobile": "9985632147",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9912674538": {
       "index": 66,
       "mobile": "9912674538",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9845712634": {
       "index": 67,
       "mobile": "9845712634",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     },
     "9901324756": {
       "index": 68,
       "mobile": "9901324756",
       "requests": [],
       "last_used": 0,
-      "bad": false
+      "bad": false,
+      "total_requests": 0,
+      "requests_today": 0,
+      "today_date": "2026-11-30",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
+      "reset_at": 0
     }
   }
 }
