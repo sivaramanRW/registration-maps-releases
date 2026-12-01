@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 37,
-  "last_updated": 1796110872,
+  "last_updated": 1796110902,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -560,7 +560,7 @@
         1796110802.1800392,
         1796110802.1800392
       ],
-      "last_used": 1796110812,
+      "last_used": 1796110902,
       "bad": false,
       "total_requests": 6,
       "requests_today": 6,
@@ -568,8 +568,17 @@
       "rate_limited_today": true,
       "rate_limited_at": 1796110800,
       "reset_at": 1796114402,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-TTFM4V4:32652": {
+          "host": "DESKTOP-TTFM4V4",
+          "pid": 32652,
+          "tag": "village-map-of--pudukkottai-pudukkottai-athanakottai",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796110902,
+          "expires_at": 1796111802
+        }
+      },
+      "currently_logged_in": true
     },
     "9963785214": {
       "index": 27,
