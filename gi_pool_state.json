@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 21,
-  "last_updated": 1796110705,
+  "last_updated": 1796110707,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -398,11 +398,18 @@
     "9443412658": {
       "index": 19,
       "mobile": "9443412658",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796110706.63696,
+        1796110706.63696,
+        1796110706.63696,
+        1796110706.63696,
+        1796110706.63696,
+        1796110706.63696
+      ],
+      "last_used": 1796110706,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110705,
