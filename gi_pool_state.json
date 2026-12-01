@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 3,
-  "last_updated": 1796107784,
+  "last_updated": 1796107792,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -54,17 +54,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:557442": {
-          "host": "sivaramans-llin",
-          "pid": 557442,
-          "tag": "village-map-of--ranipet-walajah-chettithangal",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796107783,
-          "expires_at": 1796108683
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9789456123": {
       "index": 4,
