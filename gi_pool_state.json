@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 32,
-  "last_updated": 1796110821,
+  "last_updated": 1796110824,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -568,17 +568,8 @@
       "rate_limited_today": true,
       "rate_limited_at": 1796110800,
       "reset_at": 1796114402,
-      "active_sessions": {
-        "DESKTOP-TTFM4V4:24308": {
-          "host": "DESKTOP-TTFM4V4",
-          "pid": 24308,
-          "tag": "Pudukkottai/Athanakottai",
-          "step": "Village Outline",
-          "started_at": 1796110812,
-          "expires_at": 1796111712
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9963785214": {
       "index": 27,
