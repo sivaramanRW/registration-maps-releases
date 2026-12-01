@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "current_index": 3,
-  "last_updated": 1796107792,
+  "current_index": 4,
+  "last_updated": 1796107801,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -11,10 +11,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9985612473": {
       "index": 1,
@@ -24,10 +26,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9703214586": {
       "index": 2,
@@ -37,10 +41,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845512678": {
       "index": 3,
@@ -54,8 +60,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "sivaramans-llin:557442": {
+          "host": "sivaramans-llin",
+          "pid": 557442,
+          "tag": "village-map-of--ranipet-walajah-chettithangal",
+          "step": "Step 4: TNGIS API",
+          "started_at": 1796107800,
+          "expires_at": 1796108700
+        }
+      },
+      "currently_logged_in": true
     },
     "9789456123": {
       "index": 4,
@@ -65,10 +80,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9951487236": {
       "index": 5,
@@ -78,10 +95,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9966724518": {
       "index": 6,
@@ -91,10 +110,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9361542870": {
       "index": 7,
@@ -104,10 +125,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9885472163": {
       "index": 8,
@@ -117,10 +140,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9443726185": {
       "index": 9,
@@ -130,10 +155,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9844312576": {
       "index": 10,
@@ -143,10 +170,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9704785126": {
       "index": 11,
@@ -156,10 +185,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894361257": {
       "index": 12,
@@ -169,10 +200,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912347856": {
       "index": 13,
@@ -182,10 +215,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842215634": {
       "index": 14,
@@ -195,10 +230,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9361024785": {
       "index": 15,
@@ -208,10 +245,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9989145623": {
       "index": 16,
@@ -221,10 +260,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9952467813": {
       "index": 17,
@@ -234,10 +275,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9701654823": {
       "index": 18,
@@ -247,10 +290,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9443412658": {
       "index": 19,
@@ -260,10 +305,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9843561724": {
       "index": 20,
@@ -273,10 +320,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912763458": {
       "index": 21,
@@ -286,10 +335,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9384712560": {
       "index": 22,
@@ -299,10 +350,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9790845621": {
       "index": 23,
@@ -312,10 +365,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9985037412": {
       "index": 24,
@@ -325,10 +380,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
@@ -338,10 +395,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
@@ -351,10 +410,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9963785214": {
       "index": 27,
@@ -364,10 +425,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894621357": {
       "index": 28,
@@ -377,10 +440,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9840112567": {
       "index": 29,
@@ -390,10 +455,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9962145873": {
       "index": 30,
@@ -403,10 +470,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9381054726": {
       "index": 31,
@@ -416,10 +485,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9790432158": {
       "index": 32,
@@ -429,10 +500,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894671253": {
       "index": 33,
@@ -442,10 +515,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842987365": {
       "index": 34,
@@ -455,10 +530,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9985874123": {
       "index": 35,
@@ -468,10 +545,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9701987546": {
       "index": 36,
@@ -481,10 +560,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912054387": {
       "index": 37,
@@ -494,10 +575,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845421763": {
       "index": 38,
@@ -507,10 +590,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9900547218": {
       "index": 39,
@@ -520,10 +605,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9895327146": {
       "index": 40,
@@ -533,10 +620,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9847025619": {
       "index": 41,
@@ -546,10 +635,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9360527841": {
       "index": 42,
@@ -559,10 +650,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9843017265": {
       "index": 43,
@@ -572,10 +665,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9952038461": {
       "index": 44,
@@ -585,10 +680,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894416352": {
       "index": 45,
@@ -598,10 +695,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845672314": {
       "index": 46,
@@ -611,10 +710,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9704653182": {
       "index": 47,
@@ -624,10 +725,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9363147258": {
       "index": 48,
@@ -637,10 +740,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9985647123": {
       "index": 49,
@@ -650,10 +755,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
@@ -663,10 +770,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
@@ -676,10 +785,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
@@ -689,10 +800,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842436175": {
       "index": 53,
@@ -702,10 +815,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9966312458": {
       "index": 54,
@@ -715,10 +830,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842125637": {
       "index": 55,
@@ -728,10 +845,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894012756": {
       "index": 56,
@@ -741,10 +860,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9788341652": {
       "index": 57,
@@ -754,10 +875,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9952817346": {
       "index": 58,
@@ -767,10 +890,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9363124758": {
       "index": 59,
@@ -780,10 +905,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9840835217": {
       "index": 60,
@@ -793,10 +920,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894827165": {
       "index": 61,
@@ -806,10 +935,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9443267185": {
       "index": 62,
@@ -819,10 +950,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791528463": {
       "index": 63,
@@ -832,10 +965,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894713528": {
       "index": 64,
@@ -845,10 +980,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9985632147": {
       "index": 65,
@@ -858,10 +995,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912674538": {
       "index": 66,
@@ -871,10 +1010,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845712634": {
       "index": 67,
@@ -884,10 +1025,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9901324756": {
       "index": 68,
@@ -897,10 +1040,12 @@
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
-      "today_date": "2026-11-30",
+      "today_date": "2026-12-01",
       "rate_limited_today": false,
       "rate_limited_at": 0,
-      "reset_at": 0
+      "reset_at": 0,
+      "active_sessions": {},
+      "currently_logged_in": false
     }
   }
 }
