@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 5,
-  "last_updated": 1796110466,
+  "last_updated": 1796110468,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -68,11 +68,18 @@
     "9789456123": {
       "index": 4,
       "mobile": "9789456123",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796110467.9348943,
+        1796110467.9348943,
+        1796110467.9348943,
+        1796110467.9348943,
+        1796110467.9348943,
+        1796110467.9348943
+      ],
+      "last_used": 1796110467,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110466,
