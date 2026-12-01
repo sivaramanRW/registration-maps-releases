@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "current_index": 10,
-  "last_updated": 1796110561,
+  "current_index": 11,
+  "last_updated": 1796110579,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -83,7 +83,7 @@
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110466,
-      "reset_at": 1796110526,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -105,7 +105,7 @@
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110497,
-      "reset_at": 1796110557,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -127,7 +127,7 @@
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110518,
-      "reset_at": 1796110578,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -149,7 +149,7 @@
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110538,
-      "reset_at": 1796110598,
+      "reset_at": 1796114140,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -171,7 +171,7 @@
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110557,
-      "reset_at": 1796110617,
+      "reset_at": 1796114158,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -211,8 +211,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-TTFM4V4:10820": {
+          "host": "DESKTOP-TTFM4V4",
+          "pid": 10820,
+          "tag": "kathalur-map1",
+          "step": "Step 4: TNGIS API",
+          "started_at": 1796110578,
+          "expires_at": 1796111478
+        }
+      },
+      "currently_logged_in": true
     },
     "9704785126": {
       "index": 11,
