@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 37,
-  "last_updated": 1796110902,
+  "last_updated": 1796110945,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -560,7 +560,7 @@
         1796110802.1800392,
         1796110802.1800392
       ],
-      "last_used": 1796110902,
+      "last_used": 1796110944,
       "bad": false,
       "total_requests": 6,
       "requests_today": 6,
@@ -576,6 +576,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796110902,
           "expires_at": 1796111802
+        },
+        "DESKTOP-TTFM4V4:22976": {
+          "host": "DESKTOP-TTFM4V4",
+          "pid": 22976,
+          "tag": "Pudukkottai/Chokanathampatti",
+          "step": "Village Outline",
+          "started_at": 1796110944,
+          "expires_at": 1796111844
         }
       },
       "currently_logged_in": true
