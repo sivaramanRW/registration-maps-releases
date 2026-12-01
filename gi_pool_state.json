@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "current_index": 28,
-  "last_updated": 1796110802,
+  "current_index": 29,
+  "last_updated": 1796110804,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -567,7 +567,7 @@
       "today_date": "2026-12-01",
       "rate_limited_today": true,
       "rate_limited_at": 1796110800,
-      "reset_at": 1796110860,
+      "reset_at": 1796114402,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -598,8 +598,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-TTFM4V4:10820": {
+          "host": "DESKTOP-TTFM4V4",
+          "pid": 10820,
+          "tag": "kathalur-map1",
+          "step": "Step 4: TNGIS API",
+          "started_at": 1796110803,
+          "expires_at": 1796111703
+        }
+      },
+      "currently_logged_in": true
     },
     "9840112567": {
       "index": 29,
