@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "current_index": 19,
-  "last_updated": 1796207562,
+  "current_index": 20,
+  "last_updated": 1796208359,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -186,7 +186,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207014,
-      "reset_at": 1796207074,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -208,7 +208,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207035,
-      "reset_at": 1796207095,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -230,7 +230,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207068,
-      "reset_at": 1796207128,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -252,7 +252,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207099,
-      "reset_at": 1796207159,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -274,7 +274,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207126,
-      "reset_at": 1796207186,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -296,7 +296,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207153,
-      "reset_at": 1796207213,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -318,7 +318,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207185,
-      "reset_at": 1796207245,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -352,8 +352,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-2U0CMOH:12520": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 12520,
+          "tag": "village-map-of--ranipet-walajah-chettithangal1",
+          "step": "Step 4: TNGIS API",
+          "started_at": 1796208359,
+          "expires_at": 1796209259
+        }
+      },
+      "currently_logged_in": true
     },
     "9843561724": {
       "index": 20,
