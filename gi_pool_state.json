@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 65,
-  "last_updated": 1796201393,
+  "last_updated": 1796201395,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1036,11 +1036,18 @@
     "9894713528": {
       "index": 64,
       "mobile": "9894713528",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796201394.9719138,
+        1796201394.9719138,
+        1796201394.9719138,
+        1796201394.9719138,
+        1796201394.9719138,
+        1796201394.9719138
+      ],
+      "last_used": 1796201394,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201392,
