@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 4,
-  "last_updated": 1796202262,
+  "last_updated": 1796202271,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -60,17 +60,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-2U0CMOH:13532": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 13532,
-          "tag": "village-map-of--ranipet-walajah-chettithangal1",
-          "step": "Step 4: TNGIS API",
-          "started_at": 1796202261,
-          "expires_at": 1796203161
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9789456123": {
       "index": 4,
