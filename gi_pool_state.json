@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796211628,
+  "last_updated": 1796213078,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796211627,
+      "last_used": 1796213077,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -428,13 +428,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:25980": {
+        "DESKTOP-MG31BA3:21156": {
           "host": "DESKTOP-MG31BA3",
-          "pid": 25980,
-          "tag": "village-map-of--erode-bhavani-appakudal",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796211627,
-          "expires_at": 1796212527
+          "pid": 21156,
+          "tag": "Erode/Andikulam",
+          "step": "Village Outline",
+          "started_at": 1796213077,
+          "expires_at": 1796213977
         }
       },
       "currently_logged_in": true
