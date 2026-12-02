@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "current_index": 1,
-  "last_updated": 1796201520,
+  "current_index": 2,
+  "last_updated": 1796202213,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -30,8 +30,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-2U0CMOH:13532": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 13532,
+          "tag": "village-map-of--ranipet-walajah-chettithangal1",
+          "step": "Step 4: TNGIS API",
+          "started_at": 1796202212,
+          "expires_at": 1796203112
+        }
+      },
+      "currently_logged_in": true
     },
     "9703214586": {
       "index": 2,
@@ -831,7 +840,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201067,
-      "reset_at": 1796201127,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -853,7 +862,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201100,
-      "reset_at": 1796201160,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -875,7 +884,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201130,
-      "reset_at": 1796201190,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -897,7 +906,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201165,
-      "reset_at": 1796201225,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -919,7 +928,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201195,
-      "reset_at": 1796201255,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -941,7 +950,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201236,
-      "reset_at": 1796201296,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -963,7 +972,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201267,
-      "reset_at": 1796201327,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -985,7 +994,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201296,
-      "reset_at": 1796201356,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -1007,7 +1016,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201327,
-      "reset_at": 1796201387,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -1029,7 +1038,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201362,
-      "reset_at": 1796201422,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
@@ -1051,7 +1060,7 @@
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201392,
-      "reset_at": 1796201452,
+      "reset_at": 0,
       "active_sessions": {},
       "currently_logged_in": false
     },
