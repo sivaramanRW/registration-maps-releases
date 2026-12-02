@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 64,
-  "last_updated": 1796201362,
+  "last_updated": 1796201364,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1014,11 +1014,18 @@
     "9791528463": {
       "index": 63,
       "mobile": "9791528463",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796201363.8997228,
+        1796201363.8997228,
+        1796201363.8997228,
+        1796201363.8997228,
+        1796201363.8997228,
+        1796201363.8997228
+      ],
+      "last_used": 1796201363,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201362,
