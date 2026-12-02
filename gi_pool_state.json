@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 61,
-  "last_updated": 1796201267,
+  "last_updated": 1796201269,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,11 +948,18 @@
     "9840835217": {
       "index": 60,
       "mobile": "9840835217",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796201268.9997365,
+        1796201268.9997365,
+        1796201268.9997365,
+        1796201268.9997365,
+        1796201268.9997365,
+        1796201268.9997365
+      ],
+      "last_used": 1796201268,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201267,
