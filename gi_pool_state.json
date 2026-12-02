@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 60,
-  "last_updated": 1796201237,
+  "last_updated": 1796201239,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -926,11 +926,18 @@
     "9363124758": {
       "index": 59,
       "mobile": "9363124758",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796201238.703838,
+        1796201238.703838,
+        1796201238.703838,
+        1796201238.703838,
+        1796201238.703838,
+        1796201238.703838
+      ],
+      "last_used": 1796201238,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201236,
