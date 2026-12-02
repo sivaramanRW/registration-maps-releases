@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 47,
-  "last_updated": 1796192549,
+  "last_updated": 1796192565,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -937,19 +937,11 @@
       "total_requests": 0,
       "requests_today": 0,
       "today_date": "2026-12-02",
-      "rate_limited_today": false,
-      "rate_limited_at": 0,
-      "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:67608": {
-          "host": "sivaramans-llin",
-          "pid": 67608,
-          "tag": "village-map-of--karur-kulithalai-suriyanur",
-          "started_at": 1796192548,
-          "expires_at": 1796193448
-        }
-      },
-      "currently_logged_in": true
+      "rate_limited_today": true,
+      "rate_limited_at": 1796192564,
+      "reset_at": 1796192624,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9704653182": {
       "index": 47,
