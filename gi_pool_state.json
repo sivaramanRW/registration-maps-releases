@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 15,
-  "last_updated": 1796207100,
+  "last_updated": 1796207102,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -237,11 +237,18 @@
     "9842215634": {
       "index": 14,
       "mobile": "9842215634",
-      "requests": [],
-      "last_used": 1796110654,
+      "requests": [
+        1796207101.9463716,
+        1796207101.9463716,
+        1796207101.9463716,
+        1796207101.9463716,
+        1796207101.9463716,
+        1796207101.9463716
+      ],
+      "last_used": 1796207101,
       "bad": false,
-      "total_requests": 6,
-      "requests_today": 0,
+      "total_requests": 12,
+      "requests_today": 6,
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796207099,
