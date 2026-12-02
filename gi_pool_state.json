@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 55,
-  "last_updated": 1796201067,
+  "last_updated": 1796201070,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -816,11 +816,18 @@
     "9966312458": {
       "index": 54,
       "mobile": "9966312458",
-      "requests": [],
-      "last_used": 1796196052,
+      "requests": [
+        1796201069.5576699,
+        1796201069.5576699,
+        1796201069.5576699,
+        1796201069.5576699,
+        1796201069.5576699,
+        1796201069.5576699
+      ],
+      "last_used": 1796201069,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796201067,
