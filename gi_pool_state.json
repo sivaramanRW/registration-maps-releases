@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 6,
-  "last_updated": 1796205106,
+  "last_updated": 1796205111,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -105,17 +105,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:17316": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17316,
-          "tag": "The Nilgiris/Kokodu",
-          "step": "Village Outline",
-          "started_at": 1796205105,
-          "expires_at": 1796206005
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9361542870": {
       "index": 7,
