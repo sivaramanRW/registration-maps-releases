@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 6,
-  "last_updated": 1796205003,
+  "last_updated": 1796205016,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -105,17 +105,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:8800": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8800,
-          "tag": "The Nilgiris/Kodanad",
-          "step": "Village Outline",
-          "started_at": 1796205002,
-          "expires_at": 1796205902
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9361542870": {
       "index": 7,
