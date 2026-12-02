@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 42,
-  "last_updated": 1796192430,
+  "last_updated": 1796192432,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -821,11 +821,18 @@
     "9847025619": {
       "index": 41,
       "mobile": "9847025619",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796192432.5020645,
+        1796192432.5020645,
+        1796192432.5020645,
+        1796192432.5020645,
+        1796192432.5020645,
+        1796192432.5020645
+      ],
+      "last_used": 1796192432,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-02",
       "rate_limited_today": true,
       "rate_limited_at": 1796192430,
