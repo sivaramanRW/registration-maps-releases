@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 6,
-  "last_updated": 1796205111,
+  "last_updated": 1796205353,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -97,7 +97,7 @@
       "index": 6,
       "mobile": "9966724518",
       "requests": [],
-      "last_used": 1796205105,
+      "last_used": 1796205353,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -105,8 +105,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:14708": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 14708,
+          "tag": "The Nilgiris/Konavakorai -2",
+          "step": "Village Outline",
+          "started_at": 1796205353,
+          "expires_at": 1796206253
+        }
+      },
+      "currently_logged_in": true
     },
     "9361542870": {
       "index": 7,
