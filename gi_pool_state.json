@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796211155,
+  "last_updated": 1796211162,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796211079,
           "expires_at": 1796211979
-        },
-        "DESKTOP-MG31BA3:17596": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 17596,
-          "tag": "Erode/Andikulam",
-          "step": "Village Outline",
-          "started_at": 1796211154,
-          "expires_at": 1796212054
         }
       },
       "currently_logged_in": true
