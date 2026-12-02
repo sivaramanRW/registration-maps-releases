@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 14,
-  "last_updated": 1796207040,
+  "last_updated": 1796207071,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -179,7 +179,7 @@
         1796207016.7075274,
         1796207016.7075274
       ],
-      "last_used": 1796207016,
+      "last_used": 1796207071,
       "bad": false,
       "total_requests": 12,
       "requests_today": 6,
@@ -187,8 +187,17 @@
       "rate_limited_today": true,
       "rate_limited_at": 1796207014,
       "reset_at": 1796207074,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:9400": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 9400,
+          "tag": "The Nilgiris/Nedugula-I",
+          "step": "Village Outline",
+          "started_at": 1796207071,
+          "expires_at": 1796207971
+        }
+      },
+      "currently_logged_in": true
     },
     "9894361257": {
       "index": 12,
