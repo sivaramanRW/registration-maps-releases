@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "current_index": 12,
-  "last_updated": 1796207017,
+  "current_index": 13,
+  "last_updated": 1796207019,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -202,8 +202,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:21968": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 21968,
+          "tag": "village-map-of--chengalpattu-maduranthagam-nelli(044)",
+          "step": "Step 4: TNGIS API",
+          "started_at": 1796207019,
+          "expires_at": 1796207919
+        }
+      },
+      "currently_logged_in": true
     },
     "9912347856": {
       "index": 13,
