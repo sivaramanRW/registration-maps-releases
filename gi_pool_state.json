@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796289040,
+  "last_updated": 1796289046,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
           "step": "Village Outline",
           "started_at": 1796289030,
           "expires_at": 1796289930
-        },
-        "DESKTOP-B9KG3R7:15364": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 15364,
-          "tag": "Pudukkottai/Kalamavur",
-          "step": "Village Outline",
-          "started_at": 1796289039,
-          "expires_at": 1796289939
         }
       },
       "currently_logged_in": true
