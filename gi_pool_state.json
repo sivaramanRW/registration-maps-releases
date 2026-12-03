@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796280536,
+  "last_updated": 1796280541,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Village Outline",
           "started_at": 1796280423,
           "expires_at": 1796281323
-        },
-        "DESKTOP-B9KG3R7:20540": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 20540,
-          "tag": "Pudukkottai/Killukulavaippatti",
-          "step": "Village Outline",
-          "started_at": 1796280535,
-          "expires_at": 1796281435
         }
       },
       "currently_logged_in": true
