@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796282639,
+  "last_updated": 1796282644,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:7476": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 7476,
-          "tag": "Pudukkottai/Kaattukkottaipatti",
-          "step": "Village Outline",
-          "started_at": 1796282638,
-          "expires_at": 1796283538
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
