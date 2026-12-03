@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796278895,
+  "last_updated": 1796278902,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:11820": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 11820,
-          "tag": "The Nilgiris/Nelliyalam-1janmam",
-          "step": "Village Outline",
-          "started_at": 1796278894,
-          "expires_at": 1796279794
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
