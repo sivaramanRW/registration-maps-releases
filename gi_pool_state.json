@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796278033,
+  "last_updated": 1796278114,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796277219,
+      "last_used": 1796278113,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -428,13 +428,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:15448": {
+        "DESKTOP-D37H4JB:17940": {
           "host": "DESKTOP-D37H4JB",
-          "pid": 15448,
-          "tag": "village-map-of--thenilgiris-pandalur-erumad1",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796277032,
-          "expires_at": 1796277932
+          "pid": 17940,
+          "tag": "The Nilgiris/Nelliyalam 1",
+          "step": "Village Outline",
+          "started_at": 1796278113,
+          "expires_at": 1796279013
         }
       },
       "currently_logged_in": true
