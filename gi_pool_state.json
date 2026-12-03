@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796281003,
+  "last_updated": 1796281009,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Village Outline",
           "started_at": 1796280423,
           "expires_at": 1796281323
-        },
-        "DESKTOP-D37H4JB:10648": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10648,
-          "tag": "The Nilgiris/Hullathy",
-          "step": "Village Outline",
-          "started_at": 1796281003,
-          "expires_at": 1796281903
         }
       },
       "currently_logged_in": true
