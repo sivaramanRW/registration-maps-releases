@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300767,
+  "last_updated": 1796300778,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:9360": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 9360,
-          "tag": "village-map-of--mayiladuthurai-kuthalam-perumalkoil",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796300738,
-          "expires_at": 1796301638
-        },
         "DESKTOP-D37H4JB:5856": {
           "host": "DESKTOP-D37H4JB",
           "pid": 5856,
