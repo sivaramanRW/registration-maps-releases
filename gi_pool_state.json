@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296306,
+  "last_updated": 1796296311,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796296109,
           "expires_at": 1796297009
-        },
-        "DESKTOP-D37H4JB:7836": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 7836,
-          "tag": "Mayiladuthurai/Enam Thiruvalangadu",
-          "step": "Village Outline",
-          "started_at": 1796296305,
-          "expires_at": 1796297205
         }
       },
       "currently_logged_in": true
