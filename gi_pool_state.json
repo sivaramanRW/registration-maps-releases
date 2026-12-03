@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796272308,
+  "last_updated": 1796272317,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796271929,
           "expires_at": 1796272829
-        },
-        "DESKTOP-MG31BA3:7264": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 7264,
-          "tag": "Erode/Kalpavi",
-          "step": "Village Outline",
-          "started_at": 1796272307,
-          "expires_at": 1796273207
         }
       },
       "currently_logged_in": true
