@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300971,
+  "last_updated": 1796301785,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796300930,
           "expires_at": 1796301830
-        },
-        "DESKTOP-D37H4JB:21304": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 21304,
-          "tag": "Mayiladuthurai/Sengudi",
-          "step": "Village Outline",
-          "started_at": 1796300971,
-          "expires_at": 1796301871
         }
       },
       "currently_logged_in": true
