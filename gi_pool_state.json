@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297442,
+  "last_updated": 1796297478,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796297291,
           "expires_at": 1796298191
-        },
-        "DESKTOP-D37H4JB:21328": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 21328,
-          "tag": "Mayiladuthurai/Kizhaparuthikudi",
-          "step": "Village Outline",
-          "started_at": 1796297441,
-          "expires_at": 1796298341
         }
       },
       "currently_logged_in": true
