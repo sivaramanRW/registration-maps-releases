@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796279819,
+  "last_updated": 1796279845,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796279814,
+      "last_used": 1796279844,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -427,8 +427,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:3676": {
+          "host": "DEMOPC",
+          "pid": 3676,
+          "tag": "Coimbatore/Vilankurichy.",
+          "step": "Village Outline",
+          "started_at": 1796279844,
+          "expires_at": 1796280744
+        }
+      },
+      "currently_logged_in": true
     },
     "9845947216": {
       "index": 25,
