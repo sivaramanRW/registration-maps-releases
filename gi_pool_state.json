@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796281944,
+  "last_updated": 1796281949,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:18224": {
-          "host": "DEMOPC",
-          "pid": 18224,
-          "tag": "Perambalur/Elanthalapatti",
-          "step": "Village Outline",
-          "started_at": 1796281944,
-          "expires_at": 1796282844
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
