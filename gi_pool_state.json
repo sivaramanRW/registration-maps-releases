@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796287970,
+  "last_updated": 1796287975,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796287601,
           "expires_at": 1796288501
-        },
-        "DEMOPC:13448": {
-          "host": "DEMOPC",
-          "pid": 13448,
-          "tag": "Perambalur/Puthu Ammapalayam",
-          "step": "Village Outline",
-          "started_at": 1796287969,
-          "expires_at": 1796288869
         }
       },
       "currently_logged_in": true
