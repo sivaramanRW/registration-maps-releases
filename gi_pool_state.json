@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796288681,
+  "last_updated": 1796288686,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796288605,
           "expires_at": 1796289505
-        },
-        "DESKTOP-B9KG3R7:14284": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 14284,
-          "tag": "Pudukkottai/Ammachathiram",
-          "step": "Village Outline",
-          "started_at": 1796288680,
-          "expires_at": 1796289580
         }
       },
       "currently_logged_in": true
