@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295971,
+  "last_updated": 1796295976,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796295947,
           "expires_at": 1796296847
-        },
-        "DESKTOP-D37H4JB:19900": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 19900,
-          "tag": "Mayiladuthurai/Asikadu",
-          "step": "Village Outline",
-          "started_at": 1796295970,
-          "expires_at": 1796296870
         }
       },
       "currently_logged_in": true
