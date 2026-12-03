@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796280350,
+  "last_updated": 1796280373,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:12092": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12092,
-          "tag": "The Nilgiris/Ebbanad 1",
-          "step": "Village Outline",
-          "started_at": 1796280368,
-          "expires_at": 1796281268
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
