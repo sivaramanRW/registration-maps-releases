@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796277280,
+  "last_updated": 1796277285,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
           "step": "Village Outline",
           "started_at": 1796277284,
           "expires_at": 1796278184
-        },
-        "DESKTOP-MG31BA3:5440": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 5440,
-          "tag": "Erode/Vairamangalam",
-          "step": "Village Outline",
-          "started_at": 1796277280,
-          "expires_at": 1796278180
         }
       },
       "currently_logged_in": true
