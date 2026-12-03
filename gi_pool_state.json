@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796277030,
+  "last_updated": 1796277035,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796276405,
           "expires_at": 1796277305
-        },
-        "DEMOPC:4336": {
-          "host": "DEMOPC",
-          "pid": 4336,
-          "tag": "Coimbatore/Kalapatty (West)",
-          "step": "Village Outline",
-          "started_at": 1796277030,
-          "expires_at": 1796277930
         }
       },
       "currently_logged_in": true
