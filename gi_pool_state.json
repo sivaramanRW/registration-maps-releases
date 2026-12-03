@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796294810,
+  "last_updated": 1796294805,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -442,17 +442,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:22748": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 22748,
-          "tag": "Perambalur/Pimbalur",
-          "step": "Village Outline",
-          "started_at": 1796294798,
-          "expires_at": 1796295698
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
