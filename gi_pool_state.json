@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796287768,
+  "last_updated": 1796287773,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796287601,
           "expires_at": 1796288501
-        },
-        "DEMOPC:10804": {
-          "host": "DEMOPC",
-          "pid": 10804,
-          "tag": "Perambalur/Pujangarayanallur",
-          "step": "Village Outline",
-          "started_at": 1796287768,
-          "expires_at": 1796288668
         }
       },
       "currently_logged_in": true
