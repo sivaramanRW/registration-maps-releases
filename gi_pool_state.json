@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295610,
+  "last_updated": 1796295643,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:12396": {
-          "host": "DEMOPC",
-          "pid": 12396,
-          "tag": "Perambalur/Kaikalathur(W)",
-          "step": "Village Outline",
-          "started_at": 1796295608,
-          "expires_at": 1796296508
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
