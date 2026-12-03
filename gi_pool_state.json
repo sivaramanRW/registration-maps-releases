@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300819,
+  "last_updated": 1796300851,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:16176": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 16176,
-          "tag": "village-map-of--mayiladuthurai-kuthalam-peruncheri",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796300811,
-          "expires_at": 1796301711
-        },
         "DESKTOP-D37H4JB:14424": {
           "host": "DESKTOP-D37H4JB",
           "pid": 14424,
