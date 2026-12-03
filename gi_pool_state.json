@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300517,
+  "last_updated": 1796300546,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:8416": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8416,
-          "tag": "Mayiladuthurai/Peruncheri",
-          "step": "Village Outline",
-          "started_at": 1796300512,
-          "expires_at": 1796301412
-        },
         "DESKTOP-D37H4JB:14688": {
           "host": "DESKTOP-D37H4JB",
           "pid": 14688,
