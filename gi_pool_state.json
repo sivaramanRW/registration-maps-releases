@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295199,
+  "last_updated": 1796295200,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796295164,
+      "last_used": 1796295199,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -427,8 +427,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:1880": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 1880,
+          "tag": "village-map-of--perambalur-perambalur-velur",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796295199,
+          "expires_at": 1796296099
+        }
+      },
+      "currently_logged_in": true
     },
     "9845947216": {
       "index": 25,
