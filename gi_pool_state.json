@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300564,
+  "last_updated": 1796300590,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796300564,
+      "last_used": 1796300589,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -435,6 +435,14 @@
           "step": "Village Outline",
           "started_at": 1796300564,
           "expires_at": 1796301464
+        },
+        "DESKTOP-D37H4JB:3340": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 3340,
+          "tag": "village-map-of--mayiladuthurai-kuthalam-peravoor",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796300589,
+          "expires_at": 1796301489
         }
       },
       "currently_logged_in": true
