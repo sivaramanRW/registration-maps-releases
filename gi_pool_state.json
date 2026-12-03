@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297487,
+  "last_updated": 1796297491,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796297475,
           "expires_at": 1796298375
-        },
-        "DEMOPC:20768": {
-          "host": "DEMOPC",
-          "pid": 20768,
-          "tag": "Perambalur/Pandagapadi",
-          "step": "Village Outline",
-          "started_at": 1796297486,
-          "expires_at": 1796298386
         }
       },
       "currently_logged_in": true
