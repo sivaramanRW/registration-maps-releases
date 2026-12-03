@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796289769,
+  "last_updated": 1796289774,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796289776,
           "expires_at": 1796290676
-        },
-        "DEMOPC:12440": {
-          "host": "DEMOPC",
-          "pid": 12440,
-          "tag": "Perambalur/T.Kalathur",
-          "step": "Village Outline",
-          "started_at": 1796289769,
-          "expires_at": 1796290669
         }
       },
       "currently_logged_in": true
