@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796279421,
+  "last_updated": 1796279426,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:2904": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 2904,
-          "tag": "Pudukkottai/Perungudipatti",
-          "step": "Village Outline",
-          "started_at": 1796279420,
-          "expires_at": 1796280320
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
