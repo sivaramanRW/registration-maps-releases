@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796301785,
+  "last_updated": 1796302424,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796300971,
+      "last_used": 1796302423,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -428,13 +428,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:6772": {
+        "DESKTOP-D37H4JB:22276": {
           "host": "DESKTOP-D37H4JB",
-          "pid": 6772,
-          "tag": "village-map-of--mayiladuthurai-kuthalam-sengudi",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796300930,
-          "expires_at": 1796301830
+          "pid": 22276,
+          "tag": "Mayiladuthurai/Senniyanallur",
+          "step": "Village Outline",
+          "started_at": 1796302423,
+          "expires_at": 1796303323
         }
       },
       "currently_logged_in": true
