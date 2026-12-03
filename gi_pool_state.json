@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796302466,
+  "last_updated": 1796302499,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:15368": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 15368,
-          "tag": "Mayiladuthurai/Senniyanallur",
-          "step": "Village Outline",
-          "started_at": 1796302465,
-          "expires_at": 1796303365
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
