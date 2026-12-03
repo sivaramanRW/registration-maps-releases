@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796294799,
+  "last_updated": 1796294810,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:10592": {
-          "host": "DEMOPC",
-          "pid": 10592,
-          "tag": "Perambalur/Eraiyur",
-          "step": "Village Outline",
-          "started_at": 1796294776,
-          "expires_at": 1796295676
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
