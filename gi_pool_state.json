@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796291758,
+  "last_updated": 1796291792,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796291652,
           "expires_at": 1796292552
-        },
-        "DESKTOP-MG31BA3:8828": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 8828,
-          "tag": "Perambalur/Mettupalayam(N)",
-          "step": "Village Outline",
-          "started_at": 1796291758,
-          "expires_at": 1796292658
         }
       },
       "currently_logged_in": true
