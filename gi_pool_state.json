@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297625,
+  "last_updated": 1796297609,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796297475,
           "expires_at": 1796298375
-        },
-        "DESKTOP-MG31BA3:22256": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 22256,
-          "tag": "Perambalur/V.Kalathur",
-          "step": "Village Outline",
-          "started_at": 1796297603,
-          "expires_at": 1796298503
         }
       },
       "currently_logged_in": true
