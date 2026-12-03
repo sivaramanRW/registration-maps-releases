@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796279473,
+  "last_updated": 1796279478,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:14036": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 14036,
-          "tag": "Pudukkottai/Thayinipatti",
-          "step": "Village Outline",
-          "started_at": 1796279473,
-          "expires_at": 1796280373
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
