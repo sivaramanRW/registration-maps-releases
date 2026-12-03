@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796283403,
+  "last_updated": 1796283408,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796283050,
           "expires_at": 1796283950
-        },
-        "DESKTOP-MG31BA3:2192": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 2192,
-          "tag": "Perambalur/Kurumbalur(S)",
-          "step": "Village Outline",
-          "started_at": 1796283403,
-          "expires_at": 1796284303
         }
       },
       "currently_logged_in": true
