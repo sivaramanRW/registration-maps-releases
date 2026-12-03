@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796273344,
+  "last_updated": 1796273351,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:16112": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 16112,
-          "tag": "Erode/Kurichi",
-          "step": "Village Outline",
-          "started_at": 1796273342,
-          "expires_at": 1796274242
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
