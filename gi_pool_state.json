@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296917,
+  "last_updated": 1796296922,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796296827,
           "expires_at": 1796297727
-        },
-        "DESKTOP-MG31BA3:14992": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 14992,
-          "tag": "Perambalur/Thondamanthurai-W",
-          "step": "Village Outline",
-          "started_at": 1796296888,
-          "expires_at": 1796297788
         },
         "DESKTOP-D37H4JB:532": {
           "host": "DESKTOP-D37H4JB",
