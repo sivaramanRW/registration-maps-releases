@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295809,
+  "last_updated": 1796295815,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796295750,
           "expires_at": 1796296650
-        },
-        "DESKTOP-D37H4JB:15184": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 15184,
-          "tag": "Mayiladuthurai/Ananthanallur",
-          "step": "Village Outline",
-          "started_at": 1796295808,
-          "expires_at": 1796296708
         }
       },
       "currently_logged_in": true
