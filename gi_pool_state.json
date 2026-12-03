@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796299246,
+  "last_updated": 1796299252,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:8152": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8152,
-          "tag": "Mayiladuthurai/Melaiyur Thulasenthirapuram",
-          "step": "Village Outline",
-          "started_at": 1796299246,
-          "expires_at": 1796300146
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
