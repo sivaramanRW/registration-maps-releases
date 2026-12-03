@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796298865,
+  "last_updated": 1796298870,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:13580": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 13580,
-          "tag": "Mayiladuthurai/Manganallur",
-          "step": "Village Outline",
-          "started_at": 1796298865,
-          "expires_at": 1796299765
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
