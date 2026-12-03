@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295918,
+  "last_updated": 1796295948,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -434,7 +434,7 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796295879,
+      "last_used": 1796295947,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -450,6 +450,14 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796295750,
           "expires_at": 1796296650
+        },
+        "DESKTOP-D37H4JB:20492": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 20492,
+          "tag": "village-map-of--mayiladuthurai-kuthalam-asikadu",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796295947,
+          "expires_at": 1796296847
         }
       },
       "currently_logged_in": true
