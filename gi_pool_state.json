@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296359,
+  "last_updated": 1796296382,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796296109,
           "expires_at": 1796297009
-        },
-        "DESKTOP-D37H4JB:4936": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4936,
-          "tag": "Mayiladuthurai/Enam Umambalpuram",
-          "step": "Village Outline",
-          "started_at": 1796296377,
-          "expires_at": 1796297277
         }
       },
       "currently_logged_in": true
