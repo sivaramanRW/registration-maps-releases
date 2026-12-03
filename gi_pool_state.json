@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296110,
+  "last_updated": 1796296164,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:2808": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 2808,
-          "tag": "village-map-of--perambalur-perambalur-velur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796295750,
-          "expires_at": 1796296650
-        },
         "DESKTOP-D37H4JB:13360": {
           "host": "DESKTOP-D37H4JB",
           "pid": 13360,
