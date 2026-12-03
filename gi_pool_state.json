@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295843,
+  "last_updated": 1796295849,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796295750,
           "expires_at": 1796296650
-        },
-        "DESKTOP-MG31BA3:19180": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 19180,
-          "tag": "Perambalur/Thaluthalai",
-          "step": "Village Outline",
-          "started_at": 1796295842,
-          "expires_at": 1796296742
         }
       },
       "currently_logged_in": true
