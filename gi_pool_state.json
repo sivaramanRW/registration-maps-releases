@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796281649,
+  "last_updated": 1796281654,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796281050,
           "expires_at": 1796281950
-        },
-        "DEMOPC:3820": {
-          "host": "DEMOPC",
-          "pid": 3820,
-          "tag": "Perambalur/Chettikulam",
-          "step": "Village Outline",
-          "started_at": 1796281649,
-          "expires_at": 1796282549
         }
       },
       "currently_logged_in": true
