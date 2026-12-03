@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796288605,
+  "last_updated": 1796288606,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:9332": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 9332,
-          "tag": "Pudukkottai/Thayinipatti",
-          "step": "Village Outline",
-          "started_at": 1796288600,
-          "expires_at": 1796289500
-        },
         "DESKTOP-MG31BA3:7840": {
           "host": "DESKTOP-MG31BA3",
           "pid": 7840,
