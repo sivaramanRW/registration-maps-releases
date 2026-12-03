@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295716,
+  "last_updated": 1796295750,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -434,7 +434,7 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796295710,
+      "last_used": 1796295749,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -442,8 +442,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:11076": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 11076,
+          "tag": "Perambalur/Prammadesam",
+          "step": "Village Outline",
+          "started_at": 1796295749,
+          "expires_at": 1796296649
+        }
+      },
+      "currently_logged_in": true
     },
     "9677412358": {
       "index": 26,
