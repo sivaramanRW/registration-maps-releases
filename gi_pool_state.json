@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295711,
+  "last_updated": 1796295694,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:4820": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 4820,
-          "tag": "village-map-of--perambalur-veppanthattai-agaram",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796295642,
-          "expires_at": 1796296542
-        },
         "DESKTOP-D37H4JB:20088": {
           "host": "DESKTOP-D37H4JB",
           "pid": 20088,
