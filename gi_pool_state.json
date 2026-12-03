@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796280605,
+  "last_updated": 1796280610,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Village Outline",
           "started_at": 1796280423,
           "expires_at": 1796281323
-        },
-        "DEMOPC:8212": {
-          "host": "DEMOPC",
-          "pid": 8212,
-          "tag": "Perambalur/Alagiripalayam",
-          "step": "Village Outline",
-          "started_at": 1796280604,
-          "expires_at": 1796281504
         }
       },
       "currently_logged_in": true
