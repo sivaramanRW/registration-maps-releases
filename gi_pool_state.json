@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796271931,
+  "last_updated": 1796271934,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:7552": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 7552,
-          "tag": "Erode/Jambai",
-          "step": "Village Outline",
-          "started_at": 1796271929,
-          "expires_at": 1796272829
-        },
         "DESKTOP-MG31BA3:15724": {
           "host": "DESKTOP-MG31BA3",
           "pid": 15724,
