@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796289046,
+  "last_updated": 1796289074,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:14012": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 14012,
-          "tag": "village-map-of--thenilgiris-udhagai-kadanad1",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796288180,
-          "expires_at": 1796289080
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
