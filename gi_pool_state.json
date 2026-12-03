@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796280688,
+  "last_updated": 1796280699,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Village Outline",
           "started_at": 1796280423,
           "expires_at": 1796281323
-        },
-        "DESKTOP-B9KG3R7:23480": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 23480,
-          "tag": "Pudukkottai/Kumaramangalam",
-          "step": "Village Outline",
-          "started_at": 1796280688,
-          "expires_at": 1796281588
         }
       },
       "currently_logged_in": true
