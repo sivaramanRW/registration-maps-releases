@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300025,
+  "last_updated": 1796300044,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796299991,
+      "last_used": 1796300044,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -435,6 +435,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796299981,
           "expires_at": 1796300881
+        },
+        "DESKTOP-D37H4JB:6588": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 6588,
+          "tag": "Mayiladuthurai/Pandaravadai",
+          "step": "Village Outline",
+          "started_at": 1796300044,
+          "expires_at": 1796300944
         }
       },
       "currently_logged_in": true
