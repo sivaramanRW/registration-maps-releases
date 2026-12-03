@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796298753,
+  "last_updated": 1796298737,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:19040": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 19040,
-          "tag": "Perambalur/Vengalam(W)",
-          "step": "Village Outline",
-          "started_at": 1796298728,
-          "expires_at": 1796299628
-        },
         "DESKTOP-D37H4JB:9772": {
           "host": "DESKTOP-D37H4JB",
           "pid": 9772,
