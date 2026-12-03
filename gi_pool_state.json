@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296600,
+  "last_updated": 1796296604,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796296545,
           "expires_at": 1796297445
-        },
-        "DESKTOP-D37H4JB:5484": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 5484,
-          "tag": "Mayiladuthurai/Gangadharapuram",
-          "step": "Village Outline",
-          "started_at": 1796296599,
-          "expires_at": 1796297499
         }
       },
       "currently_logged_in": true
