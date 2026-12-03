@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300326,
+  "last_updated": 1796300359,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796300318,
           "expires_at": 1796301218
-        },
-        "DESKTOP-D37H4JB:8032": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8032,
-          "tag": "Mayiladuthurai/Perumalkoil",
-          "step": "Village Outline",
-          "started_at": 1796300325,
-          "expires_at": 1796301225
         }
       },
       "currently_logged_in": true
