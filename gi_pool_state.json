@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297133,
+  "last_updated": 1796297161,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796297128,
+      "last_used": 1796297161,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -443,6 +443,14 @@
           "step": "Village Outline",
           "started_at": 1796297128,
           "expires_at": 1796298028
+        },
+        "DESKTOP-D37H4JB:19972": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 19972,
+          "tag": "village-map-of--mayiladuthurai-kuthalam-enamthiruvalangadu",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796297161,
+          "expires_at": 1796298061
         }
       },
       "currently_logged_in": true
