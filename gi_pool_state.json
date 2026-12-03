@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297657,
+  "last_updated": 1796297661,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796297475,
           "expires_at": 1796298375
-        },
-        "DEMOPC:21464": {
-          "host": "DEMOPC",
-          "pid": 21464,
-          "tag": "Perambalur/Pasumbalur(S)",
-          "step": "Village Outline",
-          "started_at": 1796297655,
-          "expires_at": 1796298555
         }
       },
       "currently_logged_in": true
