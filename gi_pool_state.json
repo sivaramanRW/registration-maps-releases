@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796290115,
+  "last_updated": 1796290121,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796289776,
           "expires_at": 1796290676
-        },
-        "DEMOPC:16644": {
-          "host": "DEMOPC",
-          "pid": 16644,
-          "tag": "Perambalur/Thenur",
-          "step": "Village Outline",
-          "started_at": 1796290114,
-          "expires_at": 1796291014
         }
       },
       "currently_logged_in": true
