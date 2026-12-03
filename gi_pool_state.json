@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297033,
+  "last_updated": 1796297035,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796296827,
           "expires_at": 1796297727
-        },
-        "DESKTOP-D37H4JB:6960": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 6960,
-          "tag": "Mayiladuthurai/Kalanivasal",
-          "step": "Village Outline",
-          "started_at": 1796297001,
-          "expires_at": 1796297901
         }
       },
       "currently_logged_in": true
