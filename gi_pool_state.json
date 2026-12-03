@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297931,
+  "last_updated": 1796297955,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -483,14 +483,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796297727,
           "expires_at": 1796298627
-        },
-        "DESKTOP-D37H4JB:19864": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 19864,
-          "tag": "Mayiladuthurai/Kokkur",
-          "step": "Village Outline",
-          "started_at": 1796297947,
-          "expires_at": 1796298847
         }
       },
       "currently_logged_in": true
