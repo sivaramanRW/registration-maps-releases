@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796287548,
+  "last_updated": 1796287553,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:9664": {
-          "host": "DEMOPC",
-          "pid": 9664,
-          "tag": "Perambalur/Padalur(E)",
-          "step": "Village Outline",
-          "started_at": 1796287548,
-          "expires_at": 1796288448
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
