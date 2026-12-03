@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297720,
+  "last_updated": 1796297727,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -449,7 +449,7 @@
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
-      "last_used": 1796297715,
+      "last_used": 1796297727,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -457,8 +457,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:19000": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 19000,
+          "tag": "village-map-of--mayiladuthurai-kuthalam-enamumambalpuram",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796297727,
+          "expires_at": 1796298627
+        }
+      },
+      "currently_logged_in": true
     },
     "9963785214": {
       "index": 27,
