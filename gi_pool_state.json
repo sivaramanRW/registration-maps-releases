@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796288426,
+  "last_updated": 1796288420,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796288332,
           "expires_at": 1796289232
-        },
-        "DESKTOP-B9KG3R7:6804": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 6804,
-          "tag": "Pudukkottai/Lekkanapatti",
-          "step": "Village Outline",
-          "started_at": 1796288414,
-          "expires_at": 1796289314
         }
       },
       "currently_logged_in": true
