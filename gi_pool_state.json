@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796299760,
+  "last_updated": 1796299778,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:20272": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 20272,
-          "tag": "Mayiladuthurai/Paalaiyur",
-          "step": "Village Outline",
-          "started_at": 1796299744,
-          "expires_at": 1796300644
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
