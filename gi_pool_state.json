@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300207,
+  "last_updated": 1796300214,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:10288": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10288,
-          "tag": "Mayiladuthurai/Peravoor",
-          "step": "Village Outline",
-          "started_at": 1796300179,
-          "expires_at": 1796301079
-        },
         "DESKTOP-D37H4JB:13412": {
           "host": "DESKTOP-D37H4JB",
           "pid": 13412,
