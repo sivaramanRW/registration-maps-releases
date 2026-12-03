@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796288191,
+  "last_updated": 1796288195,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796288180,
           "expires_at": 1796289080
-        },
-        "DESKTOP-D37H4JB:17188": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17188,
-          "tag": "The Nilgiris/Kadanad 2",
-          "step": "Village Outline",
-          "started_at": 1796288190,
-          "expires_at": 1796289090
         }
       },
       "currently_logged_in": true
