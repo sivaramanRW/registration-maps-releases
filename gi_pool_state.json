@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296968,
+  "last_updated": 1796296967,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796296827,
           "expires_at": 1796297727
-        },
-        "DEMOPC:6716": {
-          "host": "DEMOPC",
-          "pid": 6716,
-          "tag": "Perambalur/Neikuppai",
-          "step": "Village Outline",
-          "started_at": 1796296933,
-          "expires_at": 1796297833
         },
         "DESKTOP-D37H4JB:13764": {
           "host": "DESKTOP-D37H4JB",
