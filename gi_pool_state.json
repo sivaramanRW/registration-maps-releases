@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796280843,
+  "last_updated": 1796280852,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,17 +459,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:13000": {
-          "host": "DEMOPC",
-          "pid": 13000,
-          "tag": "Perambalur/Athanur(N)",
-          "step": "Village Outline",
-          "started_at": 1796280817,
-          "expires_at": 1796281717
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
