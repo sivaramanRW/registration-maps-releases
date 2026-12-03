@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796302584,
+  "last_updated": 1796302617,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796302522,
           "expires_at": 1796303422
-        },
-        "DESKTOP-D37H4JB:5756": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 5756,
-          "tag": "Mayiladuthurai/Sethirabalapuram",
-          "step": "Village Outline",
-          "started_at": 1796302583,
-          "expires_at": 1796303483
         }
       },
       "currently_logged_in": true
