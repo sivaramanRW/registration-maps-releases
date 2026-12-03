@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796274221,
+  "last_updated": 1796274231,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796274202,
           "expires_at": 1796275102
-        },
-        "DESKTOP-MG31BA3:15912": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 15912,
-          "tag": "Erode/Olagadam",
-          "step": "Village Outline",
-          "started_at": 1796274220,
-          "expires_at": 1796275120
         }
       },
       "currently_logged_in": true
