@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796277220,
+  "last_updated": 1796277232,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796277032,
           "expires_at": 1796277932
-        },
-        "DESKTOP-D37H4JB:12396": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12396,
-          "tag": "The Nilgiris/Moonnad 1",
-          "step": "Village Outline",
-          "started_at": 1796277219,
-          "expires_at": 1796278119
         }
       },
       "currently_logged_in": true
