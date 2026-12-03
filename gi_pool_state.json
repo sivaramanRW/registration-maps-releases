@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796289776,
+  "last_updated": 1796289782,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -433,14 +433,6 @@
           "pid": 16316,
           "tag": "village-map-of--thenilgiris-udhagai-masinagudi",
           "step": "Step 1: Screenshots",
-          "started_at": 1796289776,
-          "expires_at": 1796290676
-        },
-        "DESKTOP-B9KG3R7:17880": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 17880,
-          "tag": "Pudukkottai/Kulathur",
-          "step": "Village Outline",
           "started_at": 1796289776,
           "expires_at": 1796290676
         }
