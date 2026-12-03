@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796280873,
+  "last_updated": 1796280884,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Village Outline",
           "started_at": 1796280423,
           "expires_at": 1796281323
-        },
-        "DESKTOP-B9KG3R7:22116": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 22116,
-          "tag": "Pudukkottai/Maathur",
-          "step": "Village Outline",
-          "started_at": 1796280872,
-          "expires_at": 1796281772
         }
       },
       "currently_logged_in": true
