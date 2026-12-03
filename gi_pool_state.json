@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796298023,
+  "last_updated": 1796298028,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796297937,
           "expires_at": 1796298837
-        },
-        "DEMOPC:14020": {
-          "host": "DEMOPC",
-          "pid": 14020,
-          "tag": "Perambalur/Pillankulam",
-          "step": "Village Outline",
-          "started_at": 1796298023,
-          "expires_at": 1796298923
         }
       },
       "currently_logged_in": true
