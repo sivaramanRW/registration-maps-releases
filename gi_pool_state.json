@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796282571,
+  "last_updated": 1796282576,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796282206,
           "expires_at": 1796283106
-        },
-        "DEMOPC:14256": {
-          "host": "DEMOPC",
-          "pid": 14256,
-          "tag": "Perambalur/J. Athur",
-          "step": "Village Outline",
-          "started_at": 1796282571,
-          "expires_at": 1796283471
         }
       },
       "currently_logged_in": true
