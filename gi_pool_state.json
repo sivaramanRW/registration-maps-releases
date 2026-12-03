@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796299744,
+  "last_updated": 1796299760,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:12824": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12824,
-          "tag": "village-map-of--mayiladuthurai-kuthalam-melahalangan",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796299716,
-          "expires_at": 1796300616
-        },
         "DESKTOP-D37H4JB:20272": {
           "host": "DESKTOP-D37H4JB",
           "pid": 20272,
