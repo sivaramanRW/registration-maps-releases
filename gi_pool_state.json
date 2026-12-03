@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296949,
+  "last_updated": 1796296957,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796296827,
           "expires_at": 1796297727
-        },
-        "DESKTOP-D37H4JB:532": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 532,
-          "tag": "Mayiladuthurai/Kadalangudi",
-          "step": "Village Outline",
-          "started_at": 1796296922,
-          "expires_at": 1796297822
         },
         "DEMOPC:6716": {
           "host": "DEMOPC",
