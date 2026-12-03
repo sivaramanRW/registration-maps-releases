@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296080,
+  "last_updated": 1796296103,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796295750,
           "expires_at": 1796296650
-        },
-        "DESKTOP-D37H4JB:8104": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8104,
-          "tag": "Mayiladuthurai/Enam Kuttalam",
-          "step": "Village Outline",
-          "started_at": 1796296096,
-          "expires_at": 1796296996
         },
         "DESKTOP-MG31BA3:18888": {
           "host": "DESKTOP-MG31BA3",
