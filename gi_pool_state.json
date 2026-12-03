@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796292536,
+  "last_updated": 1796292540,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796292123,
           "expires_at": 1796293023
-        },
-        "DESKTOP-MG31BA3:24356": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 24356,
-          "tag": "Perambalur/Noothapur(S)",
-          "step": "Village Outline",
-          "started_at": 1796292535,
-          "expires_at": 1796293435
         }
       },
       "currently_logged_in": true
