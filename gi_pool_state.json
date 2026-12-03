@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297291,
+  "last_updated": 1796297304,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796297162,
           "expires_at": 1796298062
-        },
-        "DESKTOP-D37H4JB:7504": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 7504,
-          "tag": "Mayiladuthurai/Karuppur",
-          "step": "Village Outline",
-          "started_at": 1796297269,
-          "expires_at": 1796298169
         },
         "DESKTOP-D37H4JB:16624": {
           "host": "DESKTOP-D37H4JB",
