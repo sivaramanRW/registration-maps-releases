@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796299435,
+  "last_updated": 1796299440,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:2428": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 2428,
-          "tag": "Mayiladuthurai/Melaparuthikudi",
-          "step": "Village Outline",
-          "started_at": 1796299435,
-          "expires_at": 1796300335
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
