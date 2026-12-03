@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796279367,
+  "last_updated": 1796279372,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:12984": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 12984,
-          "tag": "Pudukkottai/Padipatti",
-          "step": "Village Outline",
-          "started_at": 1796279366,
-          "expires_at": 1796280266
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
