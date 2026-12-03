@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796276634,
+  "last_updated": 1796276813,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796276604,
+      "last_used": 1796276812,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -435,6 +435,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796276604,
           "expires_at": 1796277504
+        },
+        "DESKTOP-D37H4JB:1696": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 1696,
+          "tag": "The Nilgiris/Moonanad-2jenmam",
+          "step": "Village Outline",
+          "started_at": 1796276812,
+          "expires_at": 1796277712
         }
       },
       "currently_logged_in": true
