@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796278028,
+  "last_updated": 1796278033,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796277987,
           "expires_at": 1796278887
-        },
-        "DEMOPC:8204": {
-          "host": "DEMOPC",
-          "pid": 8204,
-          "tag": "Coimbatore/Pannimadai.",
-          "step": "Village Outline",
-          "started_at": 1796278027,
-          "expires_at": 1796278927
         }
       },
       "currently_logged_in": true
