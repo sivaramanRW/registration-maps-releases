@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796273588,
+  "last_updated": 1796273611,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -434,16 +434,25 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796110783,
+      "last_used": 1796273610,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-02",
+      "today_date": "2026-12-03",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:13396": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 13396,
+          "tag": "Erode/Maylambadi",
+          "step": "Village Outline",
+          "started_at": 1796273610,
+          "expires_at": 1796274510
+        }
+      },
+      "currently_logged_in": true
     },
     "9677412358": {
       "index": 26,
