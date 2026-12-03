@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796277178,
+  "last_updated": 1796277183,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796276405,
           "expires_at": 1796277305
-        },
-        "DESKTOP-MG31BA3:15856": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 15856,
-          "tag": "Erode/Urachikottai",
-          "step": "Village Outline",
-          "started_at": 1796277177,
-          "expires_at": 1796278077
         }
       },
       "currently_logged_in": true
