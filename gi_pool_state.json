@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796297159,
+  "last_updated": 1796297163,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796297175,
+      "last_used": 1796297162,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -451,6 +451,14 @@
           "step": "Village Outline",
           "started_at": 1796297175,
           "expires_at": 1796298075
+        },
+        "DESKTOP-MG31BA3:4088": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 4088,
+          "tag": "village-map-of--perambalur-veppanthattai-eraiyur",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796297162,
+          "expires_at": 1796298062
         }
       },
       "currently_logged_in": true
