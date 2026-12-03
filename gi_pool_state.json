@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796274358,
+  "last_updated": 1796274363,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796274202,
           "expires_at": 1796275102
-        },
-        "DESKTOP-MG31BA3:17400": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 17400,
-          "tag": "Erode/Oricheri",
-          "step": "Village Outline",
-          "started_at": 1796274358,
-          "expires_at": 1796275258
         }
       },
       "currently_logged_in": true
