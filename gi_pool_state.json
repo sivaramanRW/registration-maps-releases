@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796284879,
+  "last_updated": 1796284883,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:3336": {
-          "host": "DEMOPC",
-          "pid": 3336,
-          "tag": "Perambalur/Kudalore",
-          "step": "Village Outline",
-          "started_at": 1796284879,
-          "expires_at": 1796285779
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
