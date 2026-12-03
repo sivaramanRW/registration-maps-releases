@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796295687,
+  "last_updated": 1796295711,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -434,7 +434,7 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796295642,
+      "last_used": 1796295710,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -450,6 +450,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796295642,
           "expires_at": 1796296542
+        },
+        "DESKTOP-D37H4JB:20088": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 20088,
+          "tag": "Mayiladuthurai/Alangudi",
+          "step": "Village Outline",
+          "started_at": 1796295710,
+          "expires_at": 1796296610
         }
       },
       "currently_logged_in": true
