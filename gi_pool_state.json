@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300044,
+  "last_updated": 1796300056,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:11920": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 11920,
-          "tag": "village-map-of--mayiladuthurai-kuthalam-melaparuthikudi",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796299981,
-          "expires_at": 1796300881
-        },
         "DESKTOP-D37H4JB:6588": {
           "host": "DESKTOP-D37H4JB",
           "pid": 6588,
