@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796277088,
+  "last_updated": 1796277093,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796276405,
           "expires_at": 1796277305
-        },
-        "DESKTOP-MG31BA3:11872": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 11872,
-          "tag": "Erode/Thalakulam",
-          "step": "Village Outline",
-          "started_at": 1796277087,
-          "expires_at": 1796277987
         }
       },
       "currently_logged_in": true
