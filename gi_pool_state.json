@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796300379,
+  "last_updated": 1796300411,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:9924": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 9924,
-          "tag": "village-map-of--mayiladuthurai-kuthalam-paalaiyur",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796300318,
-          "expires_at": 1796301218
-        },
         "DESKTOP-D37H4JB:2212": {
           "host": "DESKTOP-D37H4JB",
           "pid": 2212,
