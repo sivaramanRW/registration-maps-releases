@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796290342,
+  "last_updated": 1796290323,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796289776,
           "expires_at": 1796290676
-        },
-        "DESKTOP-B9KG3R7:10396": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 10396,
-          "tag": "Pudukkottai/Maruthur",
-          "step": "Village Outline",
-          "started_at": 1796290315,
-          "expires_at": 1796291215
         },
         "DESKTOP-D37H4JB:17384": {
           "host": "DESKTOP-D37H4JB",
