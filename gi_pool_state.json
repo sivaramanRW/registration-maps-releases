@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796288302,
+  "last_updated": 1796288307,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796288180,
           "expires_at": 1796289080
-        },
-        "DEMOPC:1136": {
-          "host": "DEMOPC",
-          "pid": 1136,
-          "tag": "Perambalur/Sathanur",
-          "step": "Village Outline",
-          "started_at": 1796288301,
-          "expires_at": 1796289201
         }
       },
       "currently_logged_in": true
