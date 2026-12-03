@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296668,
+  "last_updated": 1796296673,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:20792": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 20792,
-          "tag": "Perambalur/Thondamanthurai-E",
-          "step": "Village Outline",
-          "started_at": 1796296638,
-          "expires_at": 1796297538
-        },
         "DEMOPC:17220": {
           "host": "DEMOPC",
           "pid": 17220,
