@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796284930,
+  "last_updated": 1796284964,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796284850,
           "expires_at": 1796285750
-        },
-        "DESKTOP-MG31BA3:6268": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 6268,
-          "tag": "Perambalur/Pommanapadi",
-          "step": "Village Outline",
-          "started_at": 1796284930,
-          "expires_at": 1796285830
         }
       },
       "currently_logged_in": true
