@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796288480,
+  "last_updated": 1796288485,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796288180,
           "expires_at": 1796289080
-        },
-        "DESKTOP-D37H4JB:13464": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 13464,
-          "tag": "The Nilgiris/Kagguchi 2",
-          "step": "Village Outline",
-          "started_at": 1796288480,
-          "expires_at": 1796289380
         }
       },
       "currently_logged_in": true
