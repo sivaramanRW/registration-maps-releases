@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796290534,
+  "last_updated": 1796290765,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796290451,
+      "last_used": 1796290764,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -428,13 +428,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:16316": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 16316,
-          "tag": "village-map-of--thenilgiris-udhagai-masinagudi",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796289776,
-          "expires_at": 1796290676
+        "DEMOPC:8376": {
+          "host": "DEMOPC",
+          "pid": 8376,
+          "tag": "Perambalur/Timmur",
+          "step": "Village Outline",
+          "started_at": 1796290764,
+          "expires_at": 1796291664
         }
       },
       "currently_logged_in": true
