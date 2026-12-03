@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796282217,
+  "last_updated": 1796282212,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:21392": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 21392,
-          "tag": "Perambalur/Kalarampatti",
-          "step": "Village Outline",
-          "started_at": 1796282201,
-          "expires_at": 1796283101
-        },
         "DESKTOP-MG31BA3:18740": {
           "host": "DESKTOP-MG31BA3",
           "pid": 18740,
