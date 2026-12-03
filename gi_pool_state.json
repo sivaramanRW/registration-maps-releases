@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796271583,
+  "last_updated": 1796271588,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796271554,
           "expires_at": 1796272454
-        },
-        "DESKTOP-MG31BA3:20148": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 20148,
-          "tag": "Erode/Chinnapuliyur",
-          "step": "Village Outline",
-          "started_at": 1796271582,
-          "expires_at": 1796272482
         }
       },
       "currently_logged_in": true
