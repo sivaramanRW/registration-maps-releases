@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796296488,
+  "last_updated": 1796296492,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796296439,
           "expires_at": 1796297339
-        },
-        "DESKTOP-D37H4JB:11496": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 11496,
-          "tag": "Mayiladuthurai/Ezhumagalur",
-          "step": "Village Outline",
-          "started_at": 1796296487,
-          "expires_at": 1796297387
         }
       },
       "currently_logged_in": true
