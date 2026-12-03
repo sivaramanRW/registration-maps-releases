@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796288415,
+  "last_updated": 1796288426,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796288180,
           "expires_at": 1796289080
-        },
-        "DEMOPC:3572": {
-          "host": "DEMOPC",
-          "pid": 3572,
-          "tag": "Perambalur/Sillakudi(N)",
-          "step": "Village Outline",
-          "started_at": 1796288420,
-          "expires_at": 1796289320
         }
       },
       "currently_logged_in": true
