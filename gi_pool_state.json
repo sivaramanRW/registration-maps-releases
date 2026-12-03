@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796282529,
+  "last_updated": 1796282533,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -466,17 +466,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:12408": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12408,
-          "tag": "The Nilgiris/Kadanad 1",
-          "step": "Village Outline",
-          "started_at": 1796282528,
-          "expires_at": 1796283428
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9963785214": {
       "index": 27,
