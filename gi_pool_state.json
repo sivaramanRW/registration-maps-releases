@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796385853,
+  "last_updated": 1796385895,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-2U0CMOH:21460": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 21460,
-          "tag": "village-map-of--chengalpattu-maduranthagam-baburayanpettai",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796385808,
-          "expires_at": 1796386708
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
