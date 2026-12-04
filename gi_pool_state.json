@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366453,
+  "last_updated": 1796366484,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Village Outline",
           "started_at": 1796366133,
           "expires_at": 1796367033
-        },
-        "DESKTOP-D37H4JB:10560": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10560,
-          "tag": "Mayiladuthurai/Anaimelagaram",
-          "step": "Village Outline",
-          "started_at": 1796366450,
-          "expires_at": 1796367350
         },
         "DEMOPC:4316": {
           "host": "DEMOPC",
