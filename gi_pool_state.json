@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796386937,
+  "last_updated": 1796386952,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:13384": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 13384,
-          "tag": "village-map-of--chengalpattu-maduranthagam-chidanthi",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796386905,
-          "expires_at": 1796387805
-        },
         "DESKTOP-2U0CMOH:17592": {
           "host": "DESKTOP-2U0CMOH",
           "pid": 17592,
