@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796372399,
+  "last_updated": 1796372403,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -474,14 +474,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796372331,
           "expires_at": 1796373231
-        },
-        "DESKTOP-MG31BA3:2748": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 2748,
-          "tag": "Erode/Arakkankottai",
-          "step": "Village Outline",
-          "started_at": 1796372398,
-          "expires_at": 1796373298
         }
       },
       "currently_logged_in": true
