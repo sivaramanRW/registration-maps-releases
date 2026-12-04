@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796365445,
+  "last_updated": 1796365463,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796365090,
           "expires_at": 1796365990
-        },
-        "DESKTOP-MG31BA3:23992": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23992,
-          "tag": "Perambalur/Othiyam",
-          "step": "Village Outline",
-          "started_at": 1796365426,
-          "expires_at": 1796366326
         }
       },
       "currently_logged_in": true
