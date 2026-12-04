@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380545,
+  "last_updated": 1796380497,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796380407,
           "expires_at": 1796381307
-        },
-        "DESKTOP-2U0CMOH:15144": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 15144,
-          "tag": "Chengalpattu/Avirimedu",
-          "step": "Village Outline",
-          "started_at": 1796380481,
-          "expires_at": 1796381381
         }
       },
       "currently_logged_in": true
