@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369100,
+  "last_updated": 1796369080,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796368981,
           "expires_at": 1796369881
-        },
-        "DESKTOP-B9KG3R7:11476": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 11476,
-          "tag": "Pudukkottai/Muthukkadu",
-          "step": "Village Outline",
-          "started_at": 1796369046,
-          "expires_at": 1796369946
         }
       },
       "currently_logged_in": true
