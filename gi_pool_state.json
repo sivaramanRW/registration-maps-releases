@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796374064,
+  "last_updated": 1796374086,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796374023,
+      "last_used": 1796374085,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -427,8 +427,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:4592": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 4592,
+          "tag": "Mayiladuthurai/Thalaignayaru - 2",
+          "step": "Village Outline",
+          "started_at": 1796374085,
+          "expires_at": 1796374985
+        }
+      },
+      "currently_logged_in": true
     },
     "9845947216": {
       "index": 25,
