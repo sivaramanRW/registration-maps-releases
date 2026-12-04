@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796378436,
+  "last_updated": 1796378378,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -491,14 +491,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796378272,
           "expires_at": 1796379172
-        },
-        "DESKTOP-2U0CMOH:19864": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 19864,
-          "tag": "Chengalpattu/Anddavakkam",
-          "step": "Village Outline",
-          "started_at": 1796378368,
-          "expires_at": 1796379268
         }
       },
       "currently_logged_in": true
