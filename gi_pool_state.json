@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796377943,
+  "last_updated": 1796377945,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -893,16 +893,25 @@
       "index": 55,
       "mobile": "9842125637",
       "requests": [],
-      "last_used": 1796201101,
+      "last_used": 1796377943,
       "bad": false,
       "total_requests": 6,
-      "requests_today": 6,
-      "today_date": "2026-12-02",
-      "rate_limited_today": true,
-      "rate_limited_at": 1796201100,
+      "requests_today": 0,
+      "today_date": "2026-12-04",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-2U0CMOH:16724": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 16724,
+          "tag": "village-map-of--chengalpattu-maduranthagam-agili",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796377943,
+          "expires_at": 1796378843
+        }
+      },
+      "currently_logged_in": true
     },
     "9894012756": {
       "index": 56,
