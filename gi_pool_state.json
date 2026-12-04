@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796364857,
+  "last_updated": 1796364859,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:7196": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 7196,
-          "tag": "Pudukkottai/Lakshmananpatti",
-          "step": "Village Outline",
-          "started_at": 1796364819,
-          "expires_at": 1796365719
-        },
         "DESKTOP-MG31BA3:21260": {
           "host": "DESKTOP-MG31BA3",
           "pid": 21260,
