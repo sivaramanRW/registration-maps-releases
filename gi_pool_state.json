@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367731,
+  "last_updated": 1796367757,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,17 +459,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:19824": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 19824,
-          "tag": "Mayiladuthurai/Dharumadhanapuram",
-          "step": "Village Outline",
-          "started_at": 1796367722,
-          "expires_at": 1796368622
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
