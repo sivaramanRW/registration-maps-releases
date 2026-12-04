@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796386045,
+  "last_updated": 1796386052,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796386006,
           "expires_at": 1796386906
-        },
-        "DESKTOP-2U0CMOH:26960": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 26960,
-          "tag": "Chengalpattu/Kattudavathur",
-          "step": "Village Outline",
-          "started_at": 1796386044,
-          "expires_at": 1796386944
         }
       },
       "currently_logged_in": true
