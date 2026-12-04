@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796385625,
+  "last_updated": 1796385705,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -457,17 +457,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-2U0CMOH:34704": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 34704,
-          "tag": "village-map-of--chengalpattu-maduranthagam-attimanam",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796385322,
-          "expires_at": 1796386222
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9963785214": {
       "index": 27,
