@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796364382,
+  "last_updated": 1796364416,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:5072": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 5072,
-          "tag": "Mayiladuthurai/Thozhudalangudi",
-          "step": "Village Outline",
-          "started_at": 1796364381,
-          "expires_at": 1796365281
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
