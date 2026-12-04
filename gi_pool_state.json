@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796370471,
+  "last_updated": 1796370474,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796370273,
           "expires_at": 1796371173
-        },
-        "DESKTOP-B9KG3R7:9740": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 9740,
-          "tag": "Pudukkottai/Paalaandanpatti",
-          "step": "Village Outline",
-          "started_at": 1796370437,
-          "expires_at": 1796371337
         }
       },
       "currently_logged_in": true
