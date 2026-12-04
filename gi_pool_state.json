@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796362004,
+  "last_updated": 1796362009,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -465,14 +465,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796361817,
           "expires_at": 1796362717
-        },
-        "DESKTOP-MG31BA3:23764": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23764,
-          "tag": "Perambalur/Kelapuliyur(N)",
-          "step": "Village Outline",
-          "started_at": 1796362004,
-          "expires_at": 1796362904
         }
       },
       "currently_logged_in": true
