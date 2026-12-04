@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796372422,
+  "last_updated": 1796372474,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -442,17 +442,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:11500": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 11500,
-          "tag": "Mayiladuthurai/Pattavarthi",
-          "step": "Village Outline",
-          "started_at": 1796372440,
-          "expires_at": 1796373340
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
