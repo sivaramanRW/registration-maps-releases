@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368043,
+  "last_updated": 1796368036,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796367982,
           "expires_at": 1796368882
-        },
-        "DEMOPC:19584": {
-          "host": "DEMOPC",
-          "pid": 19584,
-          "tag": "Coimbatore/Pilisinampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796367999,
-          "expires_at": 1796368899
         }
       },
       "currently_logged_in": true
