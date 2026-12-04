@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380860,
+  "last_updated": 1796380802,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796380407,
           "expires_at": 1796381307
-        },
-        "DESKTOP-2U0CMOH:18792": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 18792,
-          "tag": "Chengalpattu/Cheeinthamani",
-          "step": "Village Outline",
-          "started_at": 1796380796,
-          "expires_at": 1796381696
         },
         "DESKTOP-MG31BA3:26800": {
           "host": "DESKTOP-MG31BA3",
