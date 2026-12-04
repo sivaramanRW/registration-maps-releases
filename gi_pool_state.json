@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368455,
+  "last_updated": 1796368460,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -475,14 +475,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:177625": {
-          "host": "sivaramans-llin",
-          "pid": 177625,
-          "tag": "village-map-of--chengalpattu-maduranthagam-kaznipakkam",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796368408,
-          "expires_at": 1796369308
-        },
         "DESKTOP-B9KG3R7:8820": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 8820,
