@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366213,
+  "last_updated": 1796366263,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Village Outline",
           "started_at": 1796366133,
           "expires_at": 1796367033
-        },
-        "DESKTOP-D37H4JB:20436": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 20436,
-          "tag": "Mayiladuthurai/Agarakeerangudi",
-          "step": "Village Outline",
-          "started_at": 1796366229,
-          "expires_at": 1796367129
         },
         "DESKTOP-MG31BA3:24752": {
           "host": "DESKTOP-MG31BA3",
