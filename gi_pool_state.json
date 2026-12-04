@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369285,
+  "last_updated": 1796369295,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:19532": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 19532,
-          "tag": "village-map-of--pudukkottai-kulathur-muthukkadu",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796368981,
-          "expires_at": 1796369881
-        },
         "DESKTOP-B9KG3R7:23100": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 23100,
