@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368096,
+  "last_updated": 1796368102,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -498,14 +498,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796368036,
           "expires_at": 1796368936
-        },
-        "sivaramans-llin:174927": {
-          "host": "sivaramans-llin",
-          "pid": 174927,
-          "tag": "Chengalpattu/Kadamalaiputhur",
-          "step": "Village Outline",
-          "started_at": 1796368095,
-          "expires_at": 1796368995
         }
       },
       "currently_logged_in": true
