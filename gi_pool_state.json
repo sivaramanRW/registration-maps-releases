@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366475,
+  "last_updated": 1796366493,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Village Outline",
           "started_at": 1796366133,
           "expires_at": 1796367033
-        },
-        "DEMOPC:4316": {
-          "host": "DEMOPC",
-          "pid": 4316,
-          "tag": "Coimbatore/Nallur.",
-          "step": "Village Outline",
-          "started_at": 1796366458,
-          "expires_at": 1796367358
         },
         "DESKTOP-MG31BA3:24688": {
           "host": "DESKTOP-MG31BA3",
