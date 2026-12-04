@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796381504,
+  "last_updated": 1796381573,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -474,14 +474,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796381477,
           "expires_at": 1796382377
-        },
-        "DEMOPC:19772": {
-          "host": "DEMOPC",
-          "pid": 19772,
-          "tag": "Coimbatore/Masagoundenchettipalayam",
-          "step": "Village Outline",
-          "started_at": 1796381567,
-          "expires_at": 1796382467
         },
         "DESKTOP-2U0CMOH:31296": {
           "host": "DESKTOP-2U0CMOH",
