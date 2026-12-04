@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796382018,
+  "last_updated": 1796382032,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:31296": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 31296,
-          "tag": "village-map-of--chengalpattu-maduranthagam-anddavakkam",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796381503,
-          "expires_at": 1796382403
-        },
         "DESKTOP-2U0CMOH:34440": {
           "host": "DESKTOP-2U0CMOH",
           "pid": 34440,
