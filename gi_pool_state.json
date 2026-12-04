@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796365686,
+  "last_updated": 1796365719,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796365090,
           "expires_at": 1796365990
-        },
-        "DESKTOP-MG31BA3:23500": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23500,
-          "tag": "Perambalur/Paravai(E)",
-          "step": "Village Outline",
-          "started_at": 1796365685,
-          "expires_at": 1796366585
         }
       },
       "currently_logged_in": true
