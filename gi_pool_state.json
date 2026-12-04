@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796376865,
+  "last_updated": 1796376886,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:10828": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 10828,
-          "tag": "Erode/Koogaloor",
-          "step": "Village Outline",
-          "started_at": 1796376852,
-          "expires_at": 1796377752
-        },
         "DESKTOP-MG31BA3:27240": {
           "host": "DESKTOP-MG31BA3",
           "pid": 27240,
