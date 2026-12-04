@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367000,
+  "last_updated": 1796367002,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -488,6 +488,14 @@
           "host": "DESKTOP-MG31BA3",
           "pid": 26216,
           "tag": "village-map-of--perambalur-veppanthattai-poolambadi(e)",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796367000,
+          "expires_at": 1796367900
+        },
+        "DESKTOP-MG31BA3:12876": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 12876,
+          "tag": "village-map-of--perambalur-kunnam-periyammapalayam",
           "step": "Step 1: Screenshots",
           "started_at": 1796367000,
           "expires_at": 1796367900
