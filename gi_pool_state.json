@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369268,
+  "last_updated": 1796369275,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796369165,
           "expires_at": 1796370065
-        },
-        "sivaramans-llin:183796": {
-          "host": "sivaramans-llin",
-          "pid": 183796,
-          "tag": "Chengalpattu/Kattugudalur",
-          "step": "Village Outline",
-          "started_at": 1796369240,
-          "expires_at": 1796370140
         }
       },
       "currently_logged_in": true
