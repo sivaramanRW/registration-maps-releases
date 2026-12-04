@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367723,
+  "last_updated": 1796367714,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:27588": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 27588,
-          "tag": "Perambalur/Perumathur(S)",
-          "step": "Village Outline",
-          "started_at": 1796367680,
-          "expires_at": 1796368580
-        },
         "DESKTOP-D37H4JB:19824": {
           "host": "DESKTOP-D37H4JB",
           "pid": 19824,
