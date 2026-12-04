@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796384130,
+  "last_updated": 1796384136,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796384130,
+      "last_used": 1796384135,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -451,6 +451,14 @@
           "step": "Village Outline",
           "started_at": 1796384130,
           "expires_at": 1796385030
+        },
+        "DESKTOP-2U0CMOH:25320": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 25320,
+          "tag": "village-map-of--chengalpattu-maduranthagam-athivakkam(170)",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796384135,
+          "expires_at": 1796385035
         }
       },
       "currently_logged_in": true
