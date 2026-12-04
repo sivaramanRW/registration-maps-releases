@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366830,
+  "last_updated": 1796366835,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -482,14 +482,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796366802,
           "expires_at": 1796367702
-        },
-        "DESKTOP-MG31BA3:15840": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 15840,
-          "tag": "Perambalur/Perali(N)",
-          "step": "Village Outline",
-          "started_at": 1796366830,
-          "expires_at": 1796367730
         }
       },
       "currently_logged_in": true
