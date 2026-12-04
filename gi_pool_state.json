@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368232,
+  "last_updated": 1796368238,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -499,14 +499,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796368164,
           "expires_at": 1796369064
-        },
-        "sivaramans-llin:176178": {
-          "host": "sivaramans-llin",
-          "pid": 176178,
-          "tag": "Chengalpattu/Janakipuram",
-          "step": "Village Outline",
-          "started_at": 1796368231,
-          "expires_at": 1796369131
         }
       },
       "currently_logged_in": true
