@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796363310,
+  "last_updated": 1796363335,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:3572": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 3572,
-          "tag": "Pudukkottai/Chettipatti",
-          "step": "Village Outline",
-          "started_at": 1796363300,
-          "expires_at": 1796364200
-        },
         "DESKTOP-D37H4JB:19280": {
           "host": "DESKTOP-D37H4JB",
           "pid": 19280,
