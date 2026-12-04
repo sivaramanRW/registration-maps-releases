@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796363524,
+  "last_updated": 1796363517,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:14896": {
-          "host": "DEMOPC",
-          "pid": 14896,
-          "tag": "Coimbatore/Arthanaripalayam.",
-          "step": "Village Outline",
-          "started_at": 1796363483,
-          "expires_at": 1796364383
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
