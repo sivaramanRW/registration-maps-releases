@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796381684,
+  "last_updated": 1796381630,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -482,14 +482,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796381503,
           "expires_at": 1796382403
-        },
-        "DESKTOP-2U0CMOH:22520": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 22520,
-          "tag": "Chengalpattu/Chirunagaloor",
-          "step": "Village Outline",
-          "started_at": 1796381621,
-          "expires_at": 1796382521
         }
       },
       "currently_logged_in": true
