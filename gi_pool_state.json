@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368412,
+  "last_updated": 1796368418,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -499,14 +499,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796368408,
           "expires_at": 1796369308
-        },
-        "sivaramans-llin:177594": {
-          "host": "sivaramans-llin",
-          "pid": 177594,
-          "tag": "Chengalpattu/Chithamur    (016)",
-          "step": "Village Outline",
-          "started_at": 1796368411,
-          "expires_at": 1796369311
         }
       },
       "currently_logged_in": true
