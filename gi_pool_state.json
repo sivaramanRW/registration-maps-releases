@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796379582,
+  "last_updated": 1796379542,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796379469,
           "expires_at": 1796380369
-        },
-        "DESKTOP-2U0CMOH:22276": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 22276,
-          "tag": "Chengalpattu/Athiur",
-          "step": "Village Outline",
-          "started_at": 1796379508,
-          "expires_at": 1796380408
         }
       },
       "currently_logged_in": true
