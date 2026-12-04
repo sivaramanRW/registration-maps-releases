@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369023,
+  "last_updated": 1796369007,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,17 +459,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:180902": {
-          "host": "sivaramans-llin",
-          "pid": 180902,
-          "tag": "village-map-of--chengalpattu-maduranthagam-attimanam",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796368836,
-          "expires_at": 1796369736
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
