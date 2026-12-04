@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796382960,
+  "last_updated": 1796383037,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -481,7 +481,7 @@
       "index": 27,
       "mobile": "9963785214",
       "requests": [],
-      "last_used": 1796382936,
+      "last_used": 1796383036,
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
@@ -489,8 +489,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:7460": {
+          "host": "DEMOPC",
+          "pid": 7460,
+          "tag": "Coimbatore/Vellamadai.",
+          "step": "Village Outline",
+          "started_at": 1796383036,
+          "expires_at": 1796383936
+        }
+      },
+      "currently_logged_in": true
     },
     "9894621357": {
       "index": 28,
