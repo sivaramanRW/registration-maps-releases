@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796385154,
+  "last_updated": 1796385159,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -474,14 +474,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796384780,
           "expires_at": 1796385680
-        },
-        "DESKTOP-2U0CMOH:31632": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 31632,
-          "tag": "Chengalpattu/Karasangal",
-          "step": "Village Outline",
-          "started_at": 1796385154,
-          "expires_at": 1796386054
         }
       },
       "currently_logged_in": true
