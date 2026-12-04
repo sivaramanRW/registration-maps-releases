@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796384136,
+  "last_updated": 1796384138,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796384087,
           "expires_at": 1796384987
-        },
-        "DESKTOP-2U0CMOH:36560": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 36560,
-          "tag": "Chengalpattu/Jamin Endathur",
-          "step": "Village Outline",
-          "started_at": 1796384130,
-          "expires_at": 1796385030
         },
         "DESKTOP-2U0CMOH:25320": {
           "host": "DESKTOP-2U0CMOH",
