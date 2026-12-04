@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796378701,
+  "last_updated": 1796378706,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -483,14 +483,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796378691,
           "expires_at": 1796379591
-        },
-        "DESKTOP-2U0CMOH:25996": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 25996,
-          "tag": "Chengalpattu/Annankkal",
-          "step": "Village Outline",
-          "started_at": 1796378701,
-          "expires_at": 1796379601
         }
       },
       "currently_logged_in": true
