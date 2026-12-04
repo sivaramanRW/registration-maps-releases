@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796362972,
+  "last_updated": 1796363014,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:20156": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 20156,
-          "tag": "Mayiladuthurai/Sivanaraharam",
-          "step": "Village Outline",
-          "started_at": 1796362979,
-          "expires_at": 1796363879
-        },
         "DESKTOP-B9KG3R7:8908": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 8908,
