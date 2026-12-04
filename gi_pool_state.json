@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796373413,
+  "last_updated": 1796373400,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:10208": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 10208,
-          "tag": "Erode/Kadukkampalayam",
-          "step": "Village Outline",
-          "started_at": 1796373366,
-          "expires_at": 1796374266
-        },
         "DESKTOP-MG31BA3:23780": {
           "host": "DESKTOP-MG31BA3",
           "pid": 23780,
