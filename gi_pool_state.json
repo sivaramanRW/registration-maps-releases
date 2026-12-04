@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796363276,
+  "last_updated": 1796363316,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:9364": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 9364,
-          "tag": "Mayiladuthurai/Thathangudi",
-          "step": "Village Outline",
-          "started_at": 1796363281,
-          "expires_at": 1796364181
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
