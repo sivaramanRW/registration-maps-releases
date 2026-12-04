@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796383050,
+  "last_updated": 1796383149,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -481,7 +481,7 @@
       "index": 27,
       "mobile": "9963785214",
       "requests": [],
-      "last_used": 1796383036,
+      "last_used": 1796383148,
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
@@ -489,8 +489,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:3464": {
+          "host": "DEMOPC",
+          "pid": 3464,
+          "tag": "Coimbatore/Vellanaipatty.",
+          "step": "Village Outline",
+          "started_at": 1796383148,
+          "expires_at": 1796384048
+        }
+      },
+      "currently_logged_in": true
     },
     "9894621357": {
       "index": 28,
