@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796384291,
+  "last_updated": 1796384314,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796384087,
           "expires_at": 1796384987
-        },
-        "DESKTOP-2U0CMOH:28784": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 28784,
-          "tag": "village-map-of--chengalpattu-maduranthagam-athivakkam(170)",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796384290,
-          "expires_at": 1796385190
         }
       },
       "currently_logged_in": true
