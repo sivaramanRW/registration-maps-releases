@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796375562,
+  "last_updated": 1796375601,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:17728": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17728,
-          "tag": "Mayiladuthurai/Vellalagaram",
-          "step": "Village Outline",
-          "started_at": 1796375567,
-          "expires_at": 1796376467
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
