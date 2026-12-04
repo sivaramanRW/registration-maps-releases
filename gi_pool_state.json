@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796378041,
+  "last_updated": 1796378066,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -464,7 +464,7 @@
       "index": 27,
       "mobile": "9963785214",
       "requests": [],
-      "last_used": 1796378032,
+      "last_used": 1796378066,
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
@@ -472,8 +472,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:14480": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 14480,
+          "tag": "village-map-of--perambalur-kunnam-paravai(e)",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796378066,
+          "expires_at": 1796378966
+        }
+      },
+      "currently_logged_in": true
     },
     "9894621357": {
       "index": 28,
