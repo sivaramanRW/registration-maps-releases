@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796383794,
+  "last_updated": 1796383799,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796383779,
           "expires_at": 1796384679
-        },
-        "DESKTOP-2U0CMOH:35020": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 35020,
-          "tag": "Chengalpattu/Irumbedu",
-          "step": "Village Outline",
-          "started_at": 1796383793,
-          "expires_at": 1796384693
         }
       },
       "currently_logged_in": true
