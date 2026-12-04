@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796302625,
+  "last_updated": 1796357987,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1036,16 +1036,25 @@
       "index": 64,
       "mobile": "9894713528",
       "requests": [],
-      "last_used": 1796201394,
+      "last_used": 1796357987,
       "bad": false,
       "total_requests": 6,
-      "requests_today": 6,
-      "today_date": "2026-12-02",
-      "rate_limited_today": true,
-      "rate_limited_at": 1796201392,
+      "requests_today": 0,
+      "today_date": "2026-12-04",
+      "rate_limited_today": false,
+      "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:15880": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 15880,
+          "tag": "village-map-of--perambalur-veppanthattai-malayalapatti",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796357987,
+          "expires_at": 1796358887
+        }
+      },
+      "currently_logged_in": true
     },
     "9985632147": {
       "index": 65,
