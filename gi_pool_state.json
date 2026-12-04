@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369495,
+  "last_updated": 1796369499,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796369165,
           "expires_at": 1796370065
-        },
-        "sivaramans-llin:184912": {
-          "host": "sivaramans-llin",
-          "pid": 184912,
-          "tag": "Chengalpattu/Karikkilli",
-          "step": "Village Outline",
-          "started_at": 1796369463,
-          "expires_at": 1796370363
         }
       },
       "currently_logged_in": true
