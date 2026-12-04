@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368626,
+  "last_updated": 1796368662,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:179189": {
-          "host": "sivaramans-llin",
-          "pid": 179189,
-          "tag": "village-map-of--chengalpattu-maduranthagam-chithalamangalm",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796368604,
-          "expires_at": 1796369504
-        },
         "sivaramans-llin:179193": {
           "host": "sivaramans-llin",
           "pid": 179193,
