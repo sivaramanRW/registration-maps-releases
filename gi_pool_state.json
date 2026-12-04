@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796379404,
+  "last_updated": 1796379353,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,7 +443,7 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796379339,
+      "last_used": 1796379353,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -459,6 +459,14 @@
           "step": "Village Outline",
           "started_at": 1796379339,
           "expires_at": 1796380239
+        },
+        "DESKTOP-2U0CMOH:26256": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 26256,
+          "tag": "village-map-of--chengalpattu-maduranthagam-allur",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796379353,
+          "expires_at": 1796380253
         }
       },
       "currently_logged_in": true
