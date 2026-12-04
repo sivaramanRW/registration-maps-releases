@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369634,
+  "last_updated": 1796369656,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796369452,
           "expires_at": 1796370352
-        },
-        "DESKTOP-B9KG3R7:4004": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 4004,
-          "tag": "Pudukkottai/Narangiyanpatti",
-          "step": "Village Outline",
-          "started_at": 1796369616,
-          "expires_at": 1796370516
         }
       },
       "currently_logged_in": true
