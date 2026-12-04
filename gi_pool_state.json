@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796384797,
+  "last_updated": 1796384802,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -474,14 +474,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796384780,
           "expires_at": 1796385680
-        },
-        "DESKTOP-2U0CMOH:23708": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 23708,
-          "tag": "Chengalpattu/Kadambur",
-          "step": "Village Outline",
-          "started_at": 1796384796,
-          "expires_at": 1796385696
         }
       },
       "currently_logged_in": true
