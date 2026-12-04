@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369673,
+  "last_updated": 1796369703,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796369452,
           "expires_at": 1796370352
-        },
-        "DEMOPC:19208": {
-          "host": "DEMOPC",
-          "pid": 19208,
-          "tag": "Coimbatore/Thensangampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796369667,
-          "expires_at": 1796370567
         },
         "DESKTOP-B9KG3R7:18828": {
           "host": "DESKTOP-B9KG3R7",
