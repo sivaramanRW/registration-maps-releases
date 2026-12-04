@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796365821,
+  "last_updated": 1796365831,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:15848": {
-          "host": "DEMOPC",
-          "pid": 15848,
-          "tag": "Coimbatore/Marchanaickenpalayam.",
-          "step": "Village Outline",
-          "started_at": 1796365796,
-          "expires_at": 1796366696
-        },
         "DESKTOP-MG31BA3:13760": {
           "host": "DESKTOP-MG31BA3",
           "pid": 13760,
