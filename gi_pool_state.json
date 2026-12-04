@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796385383,
+  "last_updated": 1796385389,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -474,14 +474,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796385322,
           "expires_at": 1796386222
-        },
-        "DESKTOP-2U0CMOH:18128": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 18128,
-          "tag": "Chengalpattu/Karunagarachcheery",
-          "step": "Village Outline",
-          "started_at": 1796385382,
-          "expires_at": 1796386282
         }
       },
       "currently_logged_in": true
