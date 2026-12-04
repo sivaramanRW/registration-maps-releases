@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796364871,
+  "last_updated": 1796364893,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:21260": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 21260,
-          "tag": "Perambalur/Olaipadi(E)",
-          "step": "Village Outline",
-          "started_at": 1796364856,
-          "expires_at": 1796365756
-        },
         "DESKTOP-B9KG3R7:10896": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 10896,
