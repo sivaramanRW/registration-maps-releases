@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380588,
+  "last_updated": 1796380592,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796380407,
           "expires_at": 1796381307
-        },
-        "DESKTOP-MG31BA3:26824": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 26824,
-          "tag": "Erode/Savandapur (B)",
-          "step": "Village Outline",
-          "started_at": 1796380587,
-          "expires_at": 1796381487
         }
       },
       "currently_logged_in": true
