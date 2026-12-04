@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796371710,
+  "last_updated": 1796371734,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,7 +443,7 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796370574,
+      "last_used": 1796371733,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -452,21 +452,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:2664": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 2664,
-          "tag": "village-map-of--pudukkottai-kulathur-naanjur",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796370273,
-          "expires_at": 1796371173
-        },
-        "DESKTOP-B9KG3R7:21200": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 21200,
-          "tag": "Pudukkottai/Piragathambalpuram",
+        "DESKTOP-D37H4JB:4832": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 4832,
+          "tag": "Mayiladuthurai/Nidur",
           "step": "Village Outline",
-          "started_at": 1796370574,
-          "expires_at": 1796371474
+          "started_at": 1796371733,
+          "expires_at": 1796372633
         }
       },
       "currently_logged_in": true
