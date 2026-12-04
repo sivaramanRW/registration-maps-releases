@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796360762,
+  "last_updated": 1796360796,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796360696,
           "expires_at": 1796361596
-        },
-        "DESKTOP-MG31BA3:22176": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 22176,
-          "tag": "Perambalur/Athiyur(N)",
-          "step": "Village Outline",
-          "started_at": 1796360761,
-          "expires_at": 1796361661
         }
       },
       "currently_logged_in": true
