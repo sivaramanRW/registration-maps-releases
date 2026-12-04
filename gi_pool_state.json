@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796362081,
+  "last_updated": 1796362116,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:12584": {
-          "host": "DEMOPC",
-          "pid": 12584,
-          "tag": "Coimbatore/Ambarampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796362080,
-          "expires_at": 1796362980
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
