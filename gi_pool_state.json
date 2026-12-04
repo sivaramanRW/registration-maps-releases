@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796370524,
+  "last_updated": 1796370558,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,7 +467,7 @@
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
-      "last_used": 1796370383,
+      "last_used": 1796370557,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -483,6 +483,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796370191,
           "expires_at": 1796371091
+        },
+        "DESKTOP-D37H4JB:15532": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 15532,
+          "tag": "Mayiladuthurai/Manalmedu",
+          "step": "Village Outline",
+          "started_at": 1796370557,
+          "expires_at": 1796371457
         }
       },
       "currently_logged_in": true
