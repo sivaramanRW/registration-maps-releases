@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380102,
+  "last_updated": 1796380124,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -449,7 +449,7 @@
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
-      "last_used": 1796379953,
+      "last_used": 1796380123,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -457,8 +457,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:17924": {
+          "host": "DEMOPC",
+          "pid": 17924,
+          "tag": "Coimbatore/Kariyampalayam.",
+          "step": "Village Outline",
+          "started_at": 1796380123,
+          "expires_at": 1796381023
+        }
+      },
+      "currently_logged_in": true
     },
     "9963785214": {
       "index": 27,
