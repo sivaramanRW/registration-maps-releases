@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796361787,
+  "last_updated": 1796361810,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:7480": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 7480,
-          "tag": "Pudukkottai/Padipatti",
-          "step": "Village Outline",
-          "started_at": 1796361776,
-          "expires_at": 1796362676
-        },
         "DEMOPC:11928": {
           "host": "DEMOPC",
           "pid": 11928,
