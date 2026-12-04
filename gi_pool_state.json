@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380097,
+  "last_updated": 1796380039,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-2U0CMOH:9784": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 9784,
-          "tag": "village-map-of--chengalpattu-maduranthagam-athiur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796379778,
-          "expires_at": 1796380678
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
