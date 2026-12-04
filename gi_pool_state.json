@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796382077,
+  "last_updated": 1796382084,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:34440": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 34440,
-          "tag": "Chengalpattu/Chozhanthangal",
-          "step": "Village Outline",
-          "started_at": 1796382015,
-          "expires_at": 1796382915
-        },
         "DESKTOP-2U0CMOH:24264": {
           "host": "DESKTOP-2U0CMOH",
           "pid": 24264,
