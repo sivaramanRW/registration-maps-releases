@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796370966,
+  "last_updated": 1796370983,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -498,17 +498,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:1036": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 1036,
-          "tag": "Mayiladuthurai/Mayiladuthurai",
-          "step": "Village Outline",
-          "started_at": 1796370966,
-          "expires_at": 1796371866
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894621357": {
       "index": 28,
