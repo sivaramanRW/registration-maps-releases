@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367641,
+  "last_updated": 1796367631,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:1048": {
-          "host": "DEMOPC",
-          "pid": 1048,
-          "tag": "Coimbatore/Periyapodu.",
-          "step": "Village Outline",
-          "started_at": 1796367591,
-          "expires_at": 1796368491
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
