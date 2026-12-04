@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796373624,
+  "last_updated": 1796373662,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:6880": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 6880,
-          "tag": "Mayiladuthurai/Sithamalli",
-          "step": "Village Outline",
-          "started_at": 1796373627,
-          "expires_at": 1796374527
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
