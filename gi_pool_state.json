@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796365191,
+  "last_updated": 1796365193,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796365090,
           "expires_at": 1796365990
-        },
-        "DESKTOP-B9KG3R7:17856": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 17856,
-          "tag": "Pudukkottai/Mandaiyur",
-          "step": "Village Outline",
-          "started_at": 1796365158,
-          "expires_at": 1796366058
         }
       },
       "currently_logged_in": true
