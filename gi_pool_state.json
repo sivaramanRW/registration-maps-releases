@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380610,
+  "last_updated": 1796380615,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796380407,
           "expires_at": 1796381307
-        },
-        "DESKTOP-2U0CMOH:35784": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 35784,
-          "tag": "Chengalpattu/Baburayanpettai",
-          "step": "Village Outline",
-          "started_at": 1796380609,
-          "expires_at": 1796381509
         }
       },
       "currently_logged_in": true
