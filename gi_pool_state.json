@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380351,
+  "last_updated": 1796380298,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-2U0CMOH:31552": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 31552,
-          "tag": "village-map-of--chengalpattu-maduranthagam-ananthamangalam",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796380186,
-          "expires_at": 1796381086
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
