@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796385524,
+  "last_updated": 1796385534,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -474,14 +474,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796385322,
           "expires_at": 1796386222
-        },
-        "DESKTOP-2U0CMOH:7464": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 7464,
-          "tag": "Chengalpattu/Karunagaravilagam",
-          "step": "Village Outline",
-          "started_at": 1796385523,
-          "expires_at": 1796386423
         }
       },
       "currently_logged_in": true
