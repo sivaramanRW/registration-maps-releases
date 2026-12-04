@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796383899,
+  "last_updated": 1796383904,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796383779,
           "expires_at": 1796384679
-        },
-        "DESKTOP-2U0CMOH:32368": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 32368,
-          "tag": "Chengalpattu/Irusama Nallur",
-          "step": "Village Outline",
-          "started_at": 1796383898,
-          "expires_at": 1796384798
         }
       },
       "currently_logged_in": true
