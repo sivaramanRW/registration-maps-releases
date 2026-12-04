@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367863,
+  "last_updated": 1796367901,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
           "step": "Village Outline",
           "started_at": 1796367784,
           "expires_at": 1796368684
-        },
-        "DEMOPC:7100": {
-          "host": "DEMOPC",
-          "pid": 7100,
-          "tag": "Coimbatore/Pethanaickenur.",
-          "step": "Village Outline",
-          "started_at": 1796367862,
-          "expires_at": 1796368762
         }
       },
       "currently_logged_in": true
