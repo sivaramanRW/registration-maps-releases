@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796364521,
+  "last_updated": 1796364511,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:22476": {
-          "host": "DEMOPC",
-          "pid": 22476,
-          "tag": "Coimbatore/Kambalapatty.",
-          "step": "Village Outline",
-          "started_at": 1796364477,
-          "expires_at": 1796365377
-        },
         "DESKTOP-MG31BA3:27356": {
           "host": "DESKTOP-MG31BA3",
           "pid": 27356,
