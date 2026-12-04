@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366095,
+  "last_updated": 1796366128,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Village Outline",
           "started_at": 1796366073,
           "expires_at": 1796366973
-        },
-        "DESKTOP-D37H4JB:10080": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10080,
-          "tag": "Mayiladuthurai/Aathur",
-          "step": "Village Outline",
-          "started_at": 1796366094,
-          "expires_at": 1796366994
         }
       },
       "currently_logged_in": true
