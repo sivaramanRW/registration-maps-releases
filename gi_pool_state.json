@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368771,
+  "last_updated": 1796368754,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -476,14 +476,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:179193": {
-          "host": "sivaramans-llin",
-          "pid": 179193,
-          "tag": "village-map-of--chengalpattu-maduranthagam-kattudavathur",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796368607,
-          "expires_at": 1796369507
-        },
         "DESKTOP-D37H4JB:12388": {
           "host": "DESKTOP-D37H4JB",
           "pid": 12388,
