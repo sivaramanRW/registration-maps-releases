@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796379087,
+  "last_updated": 1796379092,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -465,14 +465,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796379004,
           "expires_at": 1796379904
-        },
-        "DESKTOP-2U0CMOH:30008": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 30008,
-          "tag": "Chengalpattu/Ariyapakkam",
-          "step": "Village Outline",
-          "started_at": 1796379086,
-          "expires_at": 1796379986
         }
       },
       "currently_logged_in": true
