@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380254,
+  "last_updated": 1796380263,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -475,17 +475,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:14400": {
-          "host": "DEMOPC",
-          "pid": 14400,
-          "tag": "Coimbatore/Kattampatty.",
-          "step": "Village Outline",
-          "started_at": 1796380257,
-          "expires_at": 1796381157
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9963785214": {
       "index": 27,
