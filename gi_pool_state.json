@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368186,
+  "last_updated": 1796368198,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -482,14 +482,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796368164,
           "expires_at": 1796369064
-        },
-        "DESKTOP-B9KG3R7:3888": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 3888,
-          "tag": "Pudukkottai/Mettuppatti",
-          "step": "Village Outline",
-          "started_at": 1796368185,
-          "expires_at": 1796369085
         }
       },
       "currently_logged_in": true
