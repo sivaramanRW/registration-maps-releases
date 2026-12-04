@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796362641,
+  "last_updated": 1796362650,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -434,7 +434,7 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796362617,
+      "last_used": 1796362649,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -450,6 +450,14 @@
           "step": "Village Outline",
           "started_at": 1796362617,
           "expires_at": 1796363517
+        },
+        "DESKTOP-MG31BA3:10676": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 10676,
+          "tag": "village-map-of--perambalur-veppanthattai-noothapur(s)",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796362649,
+          "expires_at": 1796363549
         }
       },
       "currently_logged_in": true
