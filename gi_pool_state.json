@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796382135,
+  "last_updated": 1796382138,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:24264": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 24264,
-          "tag": "village-map-of--chengalpattu-maduranthagam-annankkal",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796382076,
-          "expires_at": 1796382976
-        },
         "DESKTOP-2U0CMOH:26348": {
           "host": "DESKTOP-2U0CMOH",
           "pid": 26348,
