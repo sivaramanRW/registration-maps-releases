@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368770,
+  "last_updated": 1796368787,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:18628": {
-          "host": "DEMOPC",
-          "pid": 18628,
-          "tag": "Coimbatore/Singanallur.",
-          "step": "Village Outline",
-          "started_at": 1796368752,
-          "expires_at": 1796369652
-        },
         "sivaramans-llin:180338": {
           "host": "sivaramans-llin",
           "pid": 180338,
