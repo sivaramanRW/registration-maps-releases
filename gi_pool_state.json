@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796386211,
+  "last_updated": 1796386216,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796386128,
           "expires_at": 1796387028
-        },
-        "DESKTOP-2U0CMOH:3284": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 3284,
-          "tag": "Chengalpattu/Kattugudalur",
-          "step": "Village Outline",
-          "started_at": 1796386211,
-          "expires_at": 1796387111
         }
       },
       "currently_logged_in": true
