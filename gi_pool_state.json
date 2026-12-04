@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796386287,
+  "last_updated": 1796386295,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796386128,
           "expires_at": 1796387028
-        },
-        "DESKTOP-2U0CMOH:25480": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 25480,
-          "tag": "Chengalpattu/Kattuk Karanai",
-          "step": "Village Outline",
-          "started_at": 1796386286,
-          "expires_at": 1796387186
         }
       },
       "currently_logged_in": true
