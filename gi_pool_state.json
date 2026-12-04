@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796365856,
+  "last_updated": 1796365862,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:25244": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 25244,
-          "tag": "village-map-of--perambalur-veppanthattai-pasumbalur(s)",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796365090,
-          "expires_at": 1796365990
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
