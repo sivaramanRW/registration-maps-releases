@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366164,
+  "last_updated": 1796366183,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -466,14 +466,6 @@
           "step": "Village Outline",
           "started_at": 1796366133,
           "expires_at": 1796367033
-        },
-        "DEMOPC:9520": {
-          "host": "DEMOPC",
-          "pid": 9520,
-          "tag": "Coimbatore/Naickenpalayam.",
-          "step": "Village Outline",
-          "started_at": 1796366148,
-          "expires_at": 1796367048
         },
         "DESKTOP-MG31BA3:25700": {
           "host": "DESKTOP-MG31BA3",
