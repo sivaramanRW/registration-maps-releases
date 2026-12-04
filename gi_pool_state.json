@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796364281,
+  "last_updated": 1796364315,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796364135,
           "expires_at": 1796365035
-        },
-        "DEMOPC:15040": {
-          "host": "DEMOPC",
-          "pid": 15040,
-          "tag": "Coimbatore/Kaliyapuram.",
-          "step": "Village Outline",
-          "started_at": 1796364281,
-          "expires_at": 1796365181
         }
       },
       "currently_logged_in": true
