@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796378244,
+  "last_updated": 1796378261,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:21052": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 21052,
-          "tag": "Erode/Nagadevampalayam",
-          "step": "Village Outline",
-          "started_at": 1796378227,
-          "expires_at": 1796379127
-        },
         "DESKTOP-MG31BA3:25028": {
           "host": "DESKTOP-MG31BA3",
           "pid": 25028,
