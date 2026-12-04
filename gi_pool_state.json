@@ -467,14 +467,6 @@
           "started_at": 1796366210,
           "expires_at": 1796367110
         },
-        "DESKTOP-MG31BA3:2472": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 2472,
-          "tag": "Perambalur/Pennakonam(N)",
-          "step": "Village Outline",
-          "started_at": 1796366361,
-          "expires_at": 1796367261
-        },
         "DESKTOP-D37H4JB:7272": {
           "host": "DESKTOP-D37H4JB",
           "pid": 7272,
