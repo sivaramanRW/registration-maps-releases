@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796377256,
+  "last_updated": 1796377221,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796377027,
           "expires_at": 1796377927
-        },
-        "DESKTOP-2U0CMOH:6996": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 6996,
-          "tag": "Chengalpattu/Alapakkam",
-          "step": "Village Outline",
-          "started_at": 1796377186,
-          "expires_at": 1796378086
         },
         "DEMOPC:19116": {
           "host": "DEMOPC",
