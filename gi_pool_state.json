@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796376351,
+  "last_updated": 1796376377,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,7 +443,7 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796376065,
+      "last_used": 1796376376,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -451,8 +451,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:12968": {
+          "host": "DEMOPC",
+          "pid": 12968,
+          "tag": "Coimbatore/Annur Mettupalayam.",
+          "step": "Village Outline",
+          "started_at": 1796376376,
+          "expires_at": 1796377276
+        }
+      },
+      "currently_logged_in": true
     },
     "9677412358": {
       "index": 26,
