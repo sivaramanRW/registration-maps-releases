@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796386597,
+  "last_updated": 1796386602,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796386128,
           "expires_at": 1796387028
-        },
-        "DESKTOP-2U0CMOH:36444": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 36444,
-          "tag": "Chengalpattu/Keelapattu",
-          "step": "Village Outline",
-          "started_at": 1796386596,
-          "expires_at": 1796387496
         }
       },
       "currently_logged_in": true
