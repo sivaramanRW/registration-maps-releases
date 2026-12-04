@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796377221,
+  "last_updated": 1796377291,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796377027,
           "expires_at": 1796377927
-        },
-        "DEMOPC:19116": {
-          "host": "DEMOPC",
-          "pid": 19116,
-          "tag": "Coimbatore/Idikarai.",
-          "step": "Village Outline",
-          "started_at": 1796377253,
-          "expires_at": 1796378153
         }
       },
       "currently_logged_in": true
