@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796380276,
+  "last_updated": 1796380288,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:29516": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 29516,
-          "tag": "village-map-of--perambalur-kunnam-sithali(e)",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796380254,
-          "expires_at": 1796381154
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
