@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796370291,
+  "last_updated": 1796370327,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:15068": {
-          "host": "DEMOPC",
-          "pid": 15068,
-          "tag": "Coimbatore/Thuraiyur.",
-          "step": "Village Outline",
-          "started_at": 1796370290,
-          "expires_at": 1796371190
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
