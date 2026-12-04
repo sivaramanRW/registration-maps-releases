@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369165,
+  "last_updated": 1796369185,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:14192": {
-          "host": "DEMOPC",
-          "pid": 14192,
-          "tag": "Coimbatore/Thalavaipalayam.",
-          "step": "Village Outline",
-          "started_at": 1796369150,
-          "expires_at": 1796370050
-        },
         "sivaramans-llin:183336": {
           "host": "sivaramans-llin",
           "pid": 183336,
