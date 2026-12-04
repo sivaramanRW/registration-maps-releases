@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796373231,
+  "last_updated": 1796373234,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:13196": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 13196,
-          "tag": "Erode/Chozhamathevi Karai",
-          "step": "Village Outline",
-          "started_at": 1796373199,
-          "expires_at": 1796374099
-        },
         "DESKTOP-MG31BA3:22804": {
           "host": "DESKTOP-MG31BA3",
           "pid": 22804,
