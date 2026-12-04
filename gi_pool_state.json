@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796363868,
+  "last_updated": 1796363852,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,7 +458,7 @@
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
-      "last_used": 1796363762,
+      "last_used": 1796363852,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -466,8 +466,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-B9KG3R7:22576": {
+          "host": "DESKTOP-B9KG3R7",
+          "pid": 22576,
+          "tag": "Pudukkottai/Kannangudi",
+          "step": "Village Outline",
+          "started_at": 1796363852,
+          "expires_at": 1796364752
+        }
+      },
+      "currently_logged_in": true
     },
     "9963785214": {
       "index": 27,
