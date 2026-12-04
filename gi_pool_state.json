@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796371055,
+  "last_updated": 1796371063,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -489,17 +489,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:9496": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 9496,
-          "tag": "Mayiladuthurai/Melanallur",
-          "step": "Village Outline",
-          "started_at": 1796371054,
-          "expires_at": 1796371954
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894621357": {
       "index": 28,
