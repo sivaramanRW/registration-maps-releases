@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796379904,
+  "last_updated": 1796379938,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796379882,
           "expires_at": 1796380782
-        },
-        "DESKTOP-MG31BA3:6340": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 6340,
-          "tag": "Erode/Pettaikara",
-          "step": "Village Outline",
-          "started_at": 1796379904,
-          "expires_at": 1796380804
         }
       },
       "currently_logged_in": true
