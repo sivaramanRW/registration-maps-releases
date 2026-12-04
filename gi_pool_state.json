@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366693,
+  "last_updated": 1796366745,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:12880": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12880,
-          "tag": "Mayiladuthurai/Anathandavapuram",
-          "step": "Village Outline",
-          "started_at": 1796366710,
-          "expires_at": 1796367610
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
