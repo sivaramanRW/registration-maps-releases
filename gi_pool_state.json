@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796375524,
+  "last_updated": 1796375514,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:19724": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 19724,
-          "tag": "village-map-of--perambalur-kunnam-kelapuliyur(n)",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796375329,
-          "expires_at": 1796376229
-        },
         "DESKTOP-MG31BA3:19608": {
           "host": "DESKTOP-MG31BA3",
           "pid": 19608,
