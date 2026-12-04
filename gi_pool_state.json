@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796364120,
+  "last_updated": 1796364105,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -457,17 +457,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:17620": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 17620,
-          "tag": "Pudukkottai/Keezhaiyur",
-          "step": "Village Outline",
-          "started_at": 1796364093,
-          "expires_at": 1796364993
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9963785214": {
       "index": 27,
