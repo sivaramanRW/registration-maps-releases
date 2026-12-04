@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796379983,
+  "last_updated": 1796379936,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796379778,
           "expires_at": 1796380678
-        },
-        "DESKTOP-2U0CMOH:9776": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 9776,
-          "tag": "Chengalpattu/Athivakkam   (170)",
-          "step": "Village Outline",
-          "started_at": 1796379901,
-          "expires_at": 1796380801
         }
       },
       "currently_logged_in": true
