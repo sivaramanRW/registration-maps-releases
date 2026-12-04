@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368798,
+  "last_updated": 1796368805,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:180338": {
-          "host": "sivaramans-llin",
-          "pid": 180338,
-          "tag": "Chengalpattu/Chithalamangalm",
-          "step": "Village Outline",
-          "started_at": 1796368770,
-          "expires_at": 1796369670
-        },
         "DEMOPC:20104": {
           "host": "DEMOPC",
           "pid": 20104,
