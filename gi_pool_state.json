@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796379000,
+  "last_updated": 1796379005,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -466,7 +466,7 @@
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
-      "last_used": 1796378998,
+      "last_used": 1796379004,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -482,6 +482,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796378998,
           "expires_at": 1796379898
+        },
+        "DESKTOP-2U0CMOH:22652": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 22652,
+          "tag": "village-map-of--chengalpattu-maduranthagam-allanur",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796379004,
+          "expires_at": 1796379904
         }
       },
       "currently_logged_in": true
