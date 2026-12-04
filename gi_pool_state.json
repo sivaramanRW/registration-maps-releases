@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796382712,
+  "last_updated": 1796382726,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -491,7 +491,7 @@
       "index": 27,
       "mobile": "9963785214",
       "requests": [],
-      "last_used": 1796378066,
+      "last_used": 1796382724,
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
@@ -499,8 +499,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:10440": {
+          "host": "DEMOPC",
+          "pid": 10440,
+          "tag": "Coimbatore/Vadakkalur.",
+          "step": "Village Outline",
+          "started_at": 1796382724,
+          "expires_at": 1796383624
+        }
+      },
+      "currently_logged_in": true
     },
     "9894621357": {
       "index": 28,
