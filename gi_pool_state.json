@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796384703,
+  "last_updated": 1796384642,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:335832": {
-          "host": "sivaramans-llin",
-          "pid": 335832,
-          "tag": "village-map-of--ranipet-walajah-chettithangal",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796383690,
-          "expires_at": 1796384590
-        },
         "sivaramans-llin:337576": {
           "host": "sivaramans-llin",
           "pid": 337576,
@@ -443,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796384087,
           "expires_at": 1796384987
-        },
-        "DESKTOP-2U0CMOH:13820": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 13820,
-          "tag": "village-map-of--chengalpattu-maduranthagam-athur",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796384360,
-          "expires_at": 1796385260
         }
       },
       "currently_logged_in": true
