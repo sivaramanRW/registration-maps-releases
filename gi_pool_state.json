@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796383271,
+  "last_updated": 1796383305,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796383181,
           "expires_at": 1796384081
-        },
-        "DESKTOP-2U0CMOH:22168": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 22168,
-          "tag": "Chengalpattu/Eesur",
-          "step": "Village Outline",
-          "started_at": 1796383270,
-          "expires_at": 1796384170
         }
       },
       "currently_logged_in": true
