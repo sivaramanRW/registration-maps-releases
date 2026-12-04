@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796364906,
+  "last_updated": 1796364995,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -449,7 +449,7 @@
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
-      "last_used": 1796364868,
+      "last_used": 1796364994,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -457,8 +457,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:19172": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 19172,
+          "tag": "Mayiladuthurai/Villiyanallur",
+          "step": "Village Outline",
+          "started_at": 1796364994,
+          "expires_at": 1796365894
+        }
+      },
+      "currently_logged_in": true
     },
     "9963785214": {
       "index": 27,
