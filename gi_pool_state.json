@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796363096,
+  "last_updated": 1796363117,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:4280": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4280,
-          "tag": "Mayiladuthurai/Sri Kandapuram",
-          "step": "Village Outline",
-          "started_at": 1796363084,
-          "expires_at": 1796363984
-        },
         "DEMOPC:21396": {
           "host": "DEMOPC",
           "pid": 21396,
