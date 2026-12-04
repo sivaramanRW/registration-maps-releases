@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796362650,
+  "last_updated": 1796362652,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:27460": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 27460,
-          "tag": "Perambalur/Kilumathur(S)",
-          "step": "Village Outline",
-          "started_at": 1796362617,
-          "expires_at": 1796363517
-        },
         "DESKTOP-MG31BA3:10676": {
           "host": "DESKTOP-MG31BA3",
           "pid": 10676,
