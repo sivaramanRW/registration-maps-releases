@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367157,
+  "last_updated": 1796367179,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:17760": {
-          "host": "DEMOPC",
-          "pid": 17760,
-          "tag": "Coimbatore/Pazhayur",
-          "step": "Village Outline",
-          "started_at": 1796367144,
-          "expires_at": 1796368044
-        },
         "DESKTOP-D37H4JB:11348": {
           "host": "DESKTOP-D37H4JB",
           "pid": 11348,
