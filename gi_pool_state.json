@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796362962,
+  "last_updated": 1796362980,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -419,7 +419,7 @@
       "index": 24,
       "mobile": "9985037412",
       "requests": [],
-      "last_used": 1796362927,
+      "last_used": 1796362979,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -427,8 +427,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:20156": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 20156,
+          "tag": "Mayiladuthurai/Sivanaraharam",
+          "step": "Village Outline",
+          "started_at": 1796362979,
+          "expires_at": 1796363879
+        }
+      },
+      "currently_logged_in": true
     },
     "9845947216": {
       "index": 25,
