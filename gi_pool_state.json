@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796379711,
+  "last_updated": 1796379714,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -433,6 +433,14 @@
           "pid": 13448,
           "tag": "village-map-of--perambalur-kunnam-perumathur(s)",
           "step": "Step 1: Screenshots",
+          "started_at": 1796379710,
+          "expires_at": 1796380610
+        },
+        "DESKTOP-MG31BA3:29860": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 29860,
+          "tag": "Erode/Perumugai (B)",
+          "step": "Village Outline",
           "started_at": 1796379710,
           "expires_at": 1796380610
         }
