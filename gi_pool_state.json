@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796381101,
+  "last_updated": 1796381111,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -466,17 +466,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:5944": {
-          "host": "DEMOPC",
-          "pid": 5944,
-          "tag": "Coimbatore/Kuppanur.",
-          "step": "Village Outline",
-          "started_at": 1796381105,
-          "expires_at": 1796382005
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9963785214": {
       "index": 27,
