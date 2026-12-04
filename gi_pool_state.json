@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796383154,
+  "last_updated": 1796383118,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796382868,
           "expires_at": 1796383768
-        },
-        "DESKTOP-2U0CMOH:18232": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 18232,
-          "tag": "village-map-of--chengalpattu-maduranthagam-ariyanur",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796383032,
-          "expires_at": 1796383932
         }
       },
       "currently_logged_in": true
