@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369618,
+  "last_updated": 1796369617,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -452,14 +452,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:186299": {
-          "host": "sivaramans-llin",
-          "pid": 186299,
-          "tag": "Chengalpattu/Keelapattu",
-          "step": "Village Outline",
-          "started_at": 1796369581,
-          "expires_at": 1796370481
-        },
         "sivaramans-llin:186421": {
           "host": "sivaramans-llin",
           "pid": 186421,
