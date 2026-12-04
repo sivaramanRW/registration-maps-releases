@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796378433,
+  "last_updated": 1796378436,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -457,6 +457,14 @@
           "pid": 4564,
           "tag": "Erode/Nanjai Gobichetti Pm",
           "step": "Village Outline",
+          "started_at": 1796378433,
+          "expires_at": 1796379333
+        },
+        "DESKTOP-MG31BA3:22256": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 22256,
+          "tag": "village-map-of--perambalur-kunnam-pennakonam(n)",
+          "step": "Step 1: Screenshots",
           "started_at": 1796378433,
           "expires_at": 1796379333
         }
