@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796385848,
+  "last_updated": 1796385853,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796385808,
           "expires_at": 1796386708
-        },
-        "DESKTOP-2U0CMOH:19992": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 19992,
-          "tag": "Chengalpattu/Kathiricheri",
-          "step": "Village Outline",
-          "started_at": 1796385848,
-          "expires_at": 1796386748
         }
       },
       "currently_logged_in": true
