@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796363131,
+  "last_updated": 1796363146,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:21396": {
-          "host": "DEMOPC",
-          "pid": 21396,
-          "tag": "Coimbatore/Angalakurichi.",
-          "step": "Village Outline",
-          "started_at": 1796363096,
-          "expires_at": 1796363996
-        },
         "DESKTOP-D37H4JB:18876": {
           "host": "DESKTOP-D37H4JB",
           "pid": 18876,
