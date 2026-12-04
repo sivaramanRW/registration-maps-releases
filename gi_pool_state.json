@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796382869,
+  "last_updated": 1796382824,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:30964": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 30964,
-          "tag": "Chengalpattu/Duraiyur",
-          "step": "Village Outline",
-          "started_at": 1796382778,
-          "expires_at": 1796383678
-        },
         "DESKTOP-MG31BA3:20028": {
           "host": "DESKTOP-MG31BA3",
           "pid": 20028,
