@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796368394,
+  "last_updated": 1796368405,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,17 +467,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:7184": {
-          "host": "DEMOPC",
-          "pid": 7184,
-          "tag": "Coimbatore/S. Ponnapuram.",
-          "step": "Village Outline",
-          "started_at": 1796368369,
-          "expires_at": 1796369269
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
