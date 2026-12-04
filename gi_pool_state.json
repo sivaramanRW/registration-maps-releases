@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367785,
+  "last_updated": 1796367806,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -466,7 +466,7 @@
       "index": 26,
       "mobile": "9677412358",
       "requests": [],
-      "last_used": 1796367730,
+      "last_used": 1796367804,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -482,6 +482,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796367730,
           "expires_at": 1796368630
+        },
+        "DESKTOP-B9KG3R7:11400": {
+          "host": "DESKTOP-B9KG3R7",
+          "pid": 11400,
+          "tag": "village-map-of--pudukkottai-kulathur-melur",
+          "step": "Step 1: Screenshots",
+          "started_at": 1796367804,
+          "expires_at": 1796368704
         }
       },
       "currently_logged_in": true
