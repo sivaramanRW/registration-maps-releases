@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369488,
+  "last_updated": 1796369471,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -506,7 +506,7 @@
       "index": 27,
       "mobile": "9963785214",
       "requests": [],
-      "last_used": 1796369420,
+      "last_used": 1796369470,
       "bad": false,
       "total_requests": 0,
       "requests_today": 0,
@@ -522,6 +522,14 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796369420,
           "expires_at": 1796370320
+        },
+        "DESKTOP-MG31BA3:6776": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 6776,
+          "tag": "Perambalur/Vadakkalur",
+          "step": "Village Outline",
+          "started_at": 1796369470,
+          "expires_at": 1796370370
         }
       },
       "currently_logged_in": true
