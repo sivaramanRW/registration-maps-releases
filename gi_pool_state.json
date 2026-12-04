@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796384323,
+  "last_updated": 1796384328,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796384087,
           "expires_at": 1796384987
-        },
-        "DESKTOP-2U0CMOH:17932": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 17932,
-          "tag": "Chengalpattu/Jamin Puthur    (193)",
-          "step": "Village Outline",
-          "started_at": 1796384323,
-          "expires_at": 1796385223
         }
       },
       "currently_logged_in": true
