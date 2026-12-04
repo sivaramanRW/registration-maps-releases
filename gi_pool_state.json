@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796367818,
+  "last_updated": 1796367823,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -490,14 +490,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796367804,
           "expires_at": 1796368704
-        },
-        "sivaramans-llin:173159": {
-          "host": "sivaramans-llin",
-          "pid": 173159,
-          "tag": "Chengalpattu/Keezvasalai",
-          "step": "Village Outline",
-          "started_at": 1796367817,
-          "expires_at": 1796368717
         }
       },
       "currently_logged_in": true
