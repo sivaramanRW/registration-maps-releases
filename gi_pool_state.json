@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796370051,
+  "last_updated": 1796370076,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -490,14 +490,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796370001,
           "expires_at": 1796370901
-        },
-        "DESKTOP-D37H4JB:8324": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8324,
-          "tag": "Mayiladuthurai/Kulichar",
-          "step": "Village Outline",
-          "started_at": 1796370069,
-          "expires_at": 1796370969
         }
       },
       "currently_logged_in": true
