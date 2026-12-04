@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366957,
+  "last_updated": 1796366960,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
           "step": "Village Outline",
           "started_at": 1796366133,
           "expires_at": 1796367033
-        },
-        "DEMOPC:20688": {
-          "host": "DEMOPC",
-          "pid": 20688,
-          "tag": "Coimbatore/Odayakulam.",
-          "step": "Village Outline",
-          "started_at": 1796366926,
-          "expires_at": 1796367826
         }
       },
       "currently_logged_in": true
