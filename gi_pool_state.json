@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796362557,
+  "last_updated": 1796362560,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -428,14 +428,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:2468": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 2468,
-          "tag": "Pudukkottai/Lekkanapatti",
-          "step": "Village Outline",
-          "started_at": 1796362525,
-          "expires_at": 1796363425
-        },
         "DEMOPC:8856": {
           "host": "DEMOPC",
           "pid": 8856,
