@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369983,
+  "last_updated": 1796370005,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -467,14 +467,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:2824": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 2824,
-          "tag": "Mayiladuthurai/Kovangudi",
-          "step": "Village Outline",
-          "started_at": 1796369998,
-          "expires_at": 1796370898
-        },
         "sivaramans-llin:190236": {
           "host": "sivaramans-llin",
           "pid": 190236,
