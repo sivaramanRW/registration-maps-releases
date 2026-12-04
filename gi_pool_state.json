@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796377393,
+  "last_updated": 1796377330,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796377027,
           "expires_at": 1796377927
-        },
-        "DESKTOP-2U0CMOH:15244": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 15244,
-          "tag": "Chengalpattu/Allanur",
-          "step": "Village Outline",
-          "started_at": 1796377294,
-          "expires_at": 1796378194
         }
       },
       "currently_logged_in": true
