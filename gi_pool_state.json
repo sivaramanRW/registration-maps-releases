@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366528,
+  "last_updated": 1796366543,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -466,14 +466,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796366452,
           "expires_at": 1796367352
-        },
-        "DEMOPC:10508": {
-          "host": "DEMOPC",
-          "pid": 10508,
-          "tag": "Coimbatore/Nallur.",
-          "step": "Village Outline",
-          "started_at": 1796366507,
-          "expires_at": 1796367407
         }
       },
       "currently_logged_in": true
