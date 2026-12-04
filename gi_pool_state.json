@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796369899,
+  "last_updated": 1796369919,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796369452,
           "expires_at": 1796370352
-        },
-        "DEMOPC:22364": {
-          "host": "DEMOPC",
-          "pid": 22364,
-          "tag": "Coimbatore/Thensittor.",
-          "step": "Village Outline",
-          "started_at": 1796369883,
-          "expires_at": 1796370783
         },
         "DESKTOP-B9KG3R7:1872": {
           "host": "DESKTOP-B9KG3R7",
