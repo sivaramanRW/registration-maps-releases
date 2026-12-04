@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796365325,
+  "last_updated": 1796365361,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796365090,
           "expires_at": 1796365990
-        },
-        "DESKTOP-B9KG3R7:4172": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 4172,
-          "tag": "Pudukkottai/Mangathevanpatti",
-          "step": "Village Outline",
-          "started_at": 1796365324,
-          "expires_at": 1796366224
         }
       },
       "currently_logged_in": true
