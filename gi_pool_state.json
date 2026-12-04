@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796371808,
+  "last_updated": 1796371801,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 1: Screenshots",
           "started_at": 1796371709,
           "expires_at": 1796372609
-        },
-        "DESKTOP-MG31BA3:6068": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 6068,
-          "tag": "Erode/Alahu Kizhi",
-          "step": "Village Outline",
-          "started_at": 1796371766,
-          "expires_at": 1796372666
         }
       },
       "currently_logged_in": true
