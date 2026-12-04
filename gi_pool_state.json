@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796366179,
+  "last_updated": 1796366197,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Village Outline",
           "started_at": 1796366133,
           "expires_at": 1796367033
-        },
-        "DESKTOP-MG31BA3:25700": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 25700,
-          "tag": "Perambalur/Paravai(W)",
-          "step": "Village Outline",
-          "started_at": 1796366163,
-          "expires_at": 1796367063
         }
       },
       "currently_logged_in": true
