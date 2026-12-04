@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796370082,
+  "last_updated": 1796370085,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796369452,
           "expires_at": 1796370352
-        },
-        "DESKTOP-B9KG3R7:7952": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 7952,
-          "tag": "Pudukkottai/Odukkur",
-          "step": "Village Outline",
-          "started_at": 1796370048,
-          "expires_at": 1796370948
         }
       },
       "currently_logged_in": true
