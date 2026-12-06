@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 40,
-  "last_updated": 1796587138,
+  "last_updated": 1796587140,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -705,11 +705,18 @@
     "9900547218": {
       "index": 39,
       "mobile": "9900547218",
-      "requests": [],
-      "last_used": 1796192382,
+      "requests": [
+        1796587139.6569905,
+        1796587139.6569905,
+        1796587139.6569905,
+        1796587139.6569905,
+        1796587139.6569905,
+        1796587139.6569905
+      ],
+      "last_used": 1796587139,
       "bad": false,
-      "total_requests": 6,
-      "requests_today": 0,
+      "total_requests": 12,
+      "requests_today": 6,
       "today_date": "2026-12-07",
       "rate_limited_today": true,
       "rate_limited_at": 1796587137,
