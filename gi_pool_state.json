@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 44,
-  "last_updated": 1796587278,
+  "last_updated": 1796587280,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -793,11 +793,18 @@
     "9843017265": {
       "index": 43,
       "mobile": "9843017265",
-      "requests": [],
-      "last_used": 1796192483,
+      "requests": [
+        1796587279.8004575,
+        1796587279.8004575,
+        1796587279.8004575,
+        1796587279.8004575,
+        1796587279.8004575,
+        1796587279.8004575
+      ],
+      "last_used": 1796587279,
       "bad": false,
-      "total_requests": 6,
-      "requests_today": 0,
+      "total_requests": 12,
+      "requests_today": 6,
       "today_date": "2026-12-07",
       "rate_limited_today": true,
       "rate_limited_at": 1796587276,
