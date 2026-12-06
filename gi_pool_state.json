@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 39,
-  "last_updated": 1796587088,
+  "last_updated": 1796587090,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -683,11 +683,18 @@
     "9845421763": {
       "index": 38,
       "mobile": "9845421763",
-      "requests": [],
-      "last_used": 1796192350,
+      "requests": [
+        1796587090.119818,
+        1796587090.119818,
+        1796587090.119818,
+        1796587090.119818,
+        1796587090.119818,
+        1796587090.119818
+      ],
+      "last_used": 1796587090,
       "bad": false,
-      "total_requests": 6,
-      "requests_today": 0,
+      "total_requests": 12,
+      "requests_today": 6,
       "today_date": "2026-12-07",
       "rate_limited_today": true,
       "rate_limited_at": 1796587087,
