@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796586262,
+  "last_updated": 1796586279,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -451,17 +451,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:333195": {
-          "host": "sivaramans-llin",
-          "pid": 333195,
-          "tag": "Chengalpattu/Anddavakkam",
-          "step": "Village Outline",
-          "started_at": 1796586261,
-          "expires_at": 1796587161
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9677412358": {
       "index": 26,
