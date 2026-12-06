@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 42,
-  "last_updated": 1796587168,
+  "last_updated": 1796587196,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -755,20 +755,11 @@
       "total_requests": 6,
       "requests_today": 0,
       "today_date": "2026-12-07",
-      "rate_limited_today": false,
-      "rate_limited_at": 0,
-      "reset_at": 0,
-      "active_sessions": {
-        "SHYAM:23320": {
-          "host": "SHYAM",
-          "pid": 23320,
-          "tag": "village-map-of--ranipet-walajah-chettithangal",
-          "step": "Step 4: TNGIS API",
-          "started_at": 1796587168,
-          "expires_at": 1796588068
-        }
-      },
-      "currently_logged_in": true
+      "rate_limited_today": true,
+      "rate_limited_at": 1796587195,
+      "reset_at": 1796587255,
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9360527841": {
       "index": 42,
