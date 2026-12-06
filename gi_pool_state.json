@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796537959,
+  "last_updated": 1796538323,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,16 +443,25 @@
       "index": 25,
       "mobile": "9845947216",
       "requests": [],
-      "last_used": 1796385302,
+      "last_used": 1796538317,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-04",
+      "today_date": "2026-12-06",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "sivaramans-llin:118246": {
+          "host": "sivaramans-llin",
+          "pid": 118246,
+          "tag": "Pudukkottai/Kathalur",
+          "step": "Village Outline",
+          "started_at": 1796538317,
+          "expires_at": 1796539217
+        }
+      },
+      "currently_logged_in": true
     },
     "9677412358": {
       "index": 26,
