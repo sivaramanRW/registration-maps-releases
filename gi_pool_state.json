@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 44,
-  "last_updated": 1796587253,
+  "last_updated": 1796587272,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -787,17 +787,8 @@
       "rate_limited_today": true,
       "rate_limited_at": 1796587226,
       "reset_at": 1796587286,
-      "active_sessions": {
-        "SHYAM:20272": {
-          "host": "SHYAM",
-          "pid": 20272,
-          "tag": "Pudukkottai/Athangaraividuthi",
-          "step": "Village Outline",
-          "started_at": 1796587252,
-          "expires_at": 1796588152
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9843017265": {
       "index": 43,
