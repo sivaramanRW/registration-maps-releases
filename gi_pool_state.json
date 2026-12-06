@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796585479,
+  "last_updated": 1796585487,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796585055,
           "expires_at": 1796585955
-        },
-        "sivaramans-llin:329557": {
-          "host": "sivaramans-llin",
-          "pid": 329557,
-          "tag": "Pudukkottai/Nathampannai",
-          "step": "Village Outline",
-          "started_at": 1796585478,
-          "expires_at": 1796586378
         }
       },
       "currently_logged_in": true
