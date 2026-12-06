@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796578134,
+  "last_updated": 1796578170,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:252671": {
-          "host": "sivaramans-llin",
-          "pid": 252671,
-          "tag": "village-map-of--chengalpattu-maduranthagam-chiruthamoor",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796577896,
-          "expires_at": 1796578796
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
