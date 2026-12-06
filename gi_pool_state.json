@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796584933,
+  "last_updated": 1796584951,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -459,14 +459,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796584928,
           "expires_at": 1796585828
-        },
-        "sivaramans-llin:328006": {
-          "host": "sivaramans-llin",
-          "pid": 328006,
-          "tag": "Pudukkottai/Mookampatti",
-          "step": "Village Outline",
-          "started_at": 1796584931,
-          "expires_at": 1796585831
         }
       },
       "currently_logged_in": true
