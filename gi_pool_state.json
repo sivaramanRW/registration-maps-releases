@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796537112,
+  "last_updated": 1796537118,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -427,17 +427,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:81821": {
-          "host": "sivaramans-llin",
-          "pid": 81821,
-          "tag": "Ranipet/Chettithangal",
-          "step": "Village Outline",
-          "started_at": 1796537111,
-          "expires_at": 1796538011
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9845947216": {
       "index": 25,
