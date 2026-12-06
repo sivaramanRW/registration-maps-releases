@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796580080,
+  "last_updated": 1796580385,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -450,14 +450,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796579675,
           "expires_at": 1796580575
-        },
-        "sivaramans-llin:288413": {
-          "host": "sivaramans-llin",
-          "pid": 288413,
-          "tag": "village-map-of--karur-kulithalai-suriyanur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796580020,
-          "expires_at": 1796580920
         },
         "sivaramans-llin:287127": {
           "host": "sivaramans-llin",
