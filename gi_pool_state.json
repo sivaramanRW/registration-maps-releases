@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796580021,
+  "last_updated": 1796580059,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -443,14 +443,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:287127": {
-          "host": "sivaramans-llin",
-          "pid": 287127,
-          "tag": "kathalur-map",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796579523,
-          "expires_at": 1796580423
-        },
         "sivaramans-llin:285017": {
           "host": "sivaramans-llin",
           "pid": 285017,
