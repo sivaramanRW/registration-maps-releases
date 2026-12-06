@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 43,
-  "last_updated": 1796587227,
+  "last_updated": 1796587230,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -771,11 +771,18 @@
     "9360527841": {
       "index": 42,
       "mobile": "9360527841",
-      "requests": [],
-      "last_used": 1796192462,
+      "requests": [
+        1796587229.528042,
+        1796587229.528042,
+        1796587229.528042,
+        1796587229.528042,
+        1796587229.528042,
+        1796587229.528042
+      ],
+      "last_used": 1796587229,
       "bad": false,
-      "total_requests": 6,
-      "requests_today": 0,
+      "total_requests": 12,
+      "requests_today": 6,
       "today_date": "2026-12-07",
       "rate_limited_today": true,
       "rate_limited_at": 1796587226,
