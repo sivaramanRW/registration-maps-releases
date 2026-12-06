@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 34,
-  "last_updated": 1796586809,
+  "last_updated": 1796586816,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -567,17 +567,8 @@
       "rate_limited_today": true,
       "rate_limited_at": 1796586788,
       "reset_at": 1796586848,
-      "active_sessions": {
-        "SHYAM:10520": {
-          "host": "SHYAM",
-          "pid": 10520,
-          "tag": "Pudukkottai/Ariyanipatti",
-          "step": "Village Outline",
-          "started_at": 1796586809,
-          "expires_at": 1796587709
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894671253": {
       "index": 33,
