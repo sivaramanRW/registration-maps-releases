@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 30,
-  "last_updated": 1796586702,
+  "last_updated": 1796586705,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -485,11 +485,18 @@
     "9840112567": {
       "index": 29,
       "mobile": "9840112567",
-      "requests": [],
-      "last_used": 0,
+      "requests": [
+        1796586704.4186442,
+        1796586704.4186442,
+        1796586704.4186442,
+        1796586704.4186442,
+        1796586704.4186442,
+        1796586704.4186442
+      ],
+      "last_used": 1796586704,
       "bad": false,
-      "total_requests": 0,
-      "requests_today": 0,
+      "total_requests": 6,
+      "requests_today": 6,
       "today_date": "2026-12-07",
       "rate_limited_today": true,
       "rate_limited_at": 1796586701,
