@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796582797,
+  "last_updated": 1796582812,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -435,14 +435,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796582351,
           "expires_at": 1796583251
-        },
-        "sivaramans-llin:303147": {
-          "host": "sivaramans-llin",
-          "pid": 303147,
-          "tag": "Pudukkottai/Chokanathampatti",
-          "step": "Village Outline",
-          "started_at": 1796582797,
-          "expires_at": 1796583697
         }
       },
       "currently_logged_in": true
