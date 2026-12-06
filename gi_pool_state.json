@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 24,
-  "last_updated": 1796585364,
+  "last_updated": 1796585370,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -458,14 +458,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796585055,
           "expires_at": 1796585955
-        },
-        "sivaramans-llin:329318": {
-          "host": "sivaramans-llin",
-          "pid": 329318,
-          "tag": "Pudukkottai/Mullur",
-          "step": "Village Outline",
-          "started_at": 1796585363,
-          "expires_at": 1796586263
         }
       },
       "currently_logged_in": true
