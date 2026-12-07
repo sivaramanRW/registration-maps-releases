@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796636578,
+  "last_updated": 1796636583,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:4392": {
-          "host": "DEMOPC",
-          "pid": 4392,
-          "tag": "Coimbatore/Mullipadi.",
-          "step": "Village Outline",
-          "started_at": 1796636578,
-          "expires_at": 1796637478
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
