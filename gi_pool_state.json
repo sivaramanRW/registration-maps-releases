@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796641486,
+  "last_updated": 1796641483,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796641400,
           "expires_at": 1796642300
-        },
-        "DESKTOP-MG31BA3:25348": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 25348,
-          "tag": "Erode/Puthupeerkadavu",
-          "step": "Village Outline",
-          "started_at": 1796641448,
-          "expires_at": 1796642348
         }
       },
       "currently_logged_in": true
