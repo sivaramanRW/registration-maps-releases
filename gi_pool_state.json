@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796625225,
+  "last_updated": 1796625535,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796624338,
+      "last_used": 1796625534,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -933,21 +933,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:704854": {
-          "host": "sivaramans-llin",
-          "pid": 704854,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796623961,
-          "expires_at": 1796624861
-        },
-        "DESKTOP-2U0CMOH:24500": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 24500,
-          "tag": "village-map-of--pudukkottai-kulathur-ammachathiram",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796623974,
-          "expires_at": 1796624874
+        "DESKTOP-MG31BA3:2016": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 2016,
+          "tag": "Erode/Murungatholu",
+          "step": "Village Outline",
+          "started_at": 1796625534,
+          "expires_at": 1796626434
         }
       },
       "currently_logged_in": true
