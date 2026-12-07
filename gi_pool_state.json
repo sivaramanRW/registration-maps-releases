@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796622863,
+  "last_updated": 1796622869,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796622094,
           "expires_at": 1796622994
-        },
-        "DESKTOP-MG31BA3:4328": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 4328,
-          "tag": "Erode/Karukkampalayam",
-          "step": "Village Outline",
-          "started_at": 1796622862,
-          "expires_at": 1796623762
         }
       },
       "currently_logged_in": true
