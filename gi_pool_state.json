@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796635085,
+  "last_updated": 1796635091,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Village Outline",
           "started_at": 1796635075,
           "expires_at": 1796635975
-        },
-        "DEMOPC:10680": {
-          "host": "DEMOPC",
-          "pid": 10680,
-          "tag": "Coimbatore/Devanampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796635083,
-          "expires_at": 1796635983
         }
       },
       "currently_logged_in": true
