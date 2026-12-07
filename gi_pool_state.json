@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796613660,
+  "last_updated": 1796613683,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796613337,
           "expires_at": 1796614237
-        },
-        "sivaramans-llin:504641": {
-          "host": "sivaramans-llin",
-          "pid": 504641,
-          "tag": "village-map-of--pudukkottai-pudukkottai-mookampatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796613350,
-          "expires_at": 1796614250
         }
       },
       "currently_logged_in": true
