@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796617299,
+  "last_updated": 1796617305,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796616807,
           "expires_at": 1796617707
-        },
-        "sivaramans-llin:600117": {
-          "host": "sivaramans-llin",
-          "pid": 600117,
-          "tag": "Pudukkottai/Mullur",
-          "step": "Village Outline",
-          "started_at": 1796617298,
-          "expires_at": 1796618198
         }
       },
       "currently_logged_in": true
