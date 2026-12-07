@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796625707,
+  "last_updated": 1796625704,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-2U0CMOH:27720": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 27720,
-          "tag": "village-map-of--ranipet-walajah-chettithangal3",
-          "step": "Step 1: Screenshots",
-          "started_at": 1796625224,
-          "expires_at": 1796626124
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
