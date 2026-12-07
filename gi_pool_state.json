@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796615741,
+  "last_updated": 1796615747,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:573202": {
-          "host": "sivaramans-llin",
-          "pid": 573202,
-          "tag": "Pudukkottai/Nemmelipatti",
-          "step": "Village Outline",
-          "started_at": 1796615741,
-          "expires_at": 1796616641
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
