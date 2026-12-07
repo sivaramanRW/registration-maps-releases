@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796640094,
+  "last_updated": 1796640202,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:83795": {
-          "host": "sivaramans-llin",
-          "pid": 83795,
-          "tag": "village-map-of--cuddalore-bhuvanagiri-manikollai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796639375,
-          "expires_at": 1796640275
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
