@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796642273,
+  "last_updated": 1796642279,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -923,17 +923,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:13792": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 13792,
-          "tag": "Tiruppur/Mambadi",
-          "step": "Village Outline",
-          "started_at": 1796642271,
-          "expires_at": 1796643171
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
