@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796625798,
+  "last_updated": 1796625804,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -923,17 +923,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:23824": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23824,
-          "tag": "Erode/Namittipalayam",
-          "step": "Village Outline",
-          "started_at": 1796625797,
-          "expires_at": 1796626697
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
