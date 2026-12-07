@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796618015,
+  "last_updated": 1796618627,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796617559,
+      "last_used": 1796618626,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:592233": {
-          "host": "sivaramans-llin",
-          "pid": 592233,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796617438,
-          "expires_at": 1796618338
+        "DESKTOP-U7AU5QD:412": {
+          "host": "DESKTOP-U7AU5QD",
+          "pid": 412,
+          "tag": "Pudukkottai/Mullur",
+          "step": "Village Outline",
+          "started_at": 1796618626,
+          "expires_at": 1796619526
         }
       },
       "currently_logged_in": true
