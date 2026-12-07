@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796633139,
+  "last_updated": 1796633145,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:5744": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 5744,
-          "tag": "Erode/Avataiyaparai",
-          "step": "Village Outline",
-          "started_at": 1796633139,
-          "expires_at": 1796634039
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
