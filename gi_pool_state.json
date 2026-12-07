@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796624121,
+  "last_updated": 1796624127,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796623974,
           "expires_at": 1796624874
-        },
-        "sivaramans-llin:755783": {
-          "host": "sivaramans-llin",
-          "pid": 755783,
-          "tag": "Pudukkottai/Kulavaipatti",
-          "step": "Village Outline",
-          "started_at": 1796624120,
-          "expires_at": 1796625020
         }
       },
       "currently_logged_in": true
