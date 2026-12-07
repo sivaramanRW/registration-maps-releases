@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796640372,
+  "last_updated": 1796640384,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:12992": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12992,
-          "tag": "Tiruppur/Kokkampalayam",
-          "step": "Village Outline",
-          "started_at": 1796640372,
-          "expires_at": 1796641272
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
