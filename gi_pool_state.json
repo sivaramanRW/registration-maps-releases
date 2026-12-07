@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796638070,
+  "last_updated": 1796638075,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -923,17 +923,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:20140": {
-          "host": "DEMOPC",
-          "pid": 20140,
-          "tag": "Coimbatore/Vadachittor.",
-          "step": "Village Outline",
-          "started_at": 1796638069,
-          "expires_at": 1796638969
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
