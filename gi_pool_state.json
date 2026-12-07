@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796619314,
+  "last_updated": 1796619320,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796619261,
           "expires_at": 1796620161
-        },
-        "DESKTOP-U7AU5QD:3448": {
-          "host": "DESKTOP-U7AU5QD",
-          "pid": 3448,
-          "tag": "Pudukkottai/Perimkondanviduthi",
-          "step": "Village Outline",
-          "started_at": 1796619313,
-          "expires_at": 1796620213
         }
       },
       "currently_logged_in": true
