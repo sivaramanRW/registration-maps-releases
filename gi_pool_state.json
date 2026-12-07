@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796637150,
+  "last_updated": 1796637140,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:13308": {
-          "host": "DEMOPC",
-          "pid": 13308,
-          "tag": "Coimbatore/Pottayandipurampu.",
-          "step": "Village Outline",
-          "started_at": 1796637133,
-          "expires_at": 1796638033
-        },
         "DESKTOP-D37H4JB:3304": {
           "host": "DESKTOP-D37H4JB",
           "pid": 3304,
