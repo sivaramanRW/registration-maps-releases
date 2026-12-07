@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796641256,
+  "last_updated": 1796641291,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796641196,
           "expires_at": 1796642096
-        },
-        "DESKTOP-MG31BA3:7252": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 7252,
-          "tag": "Erode/Puthukalaiyanur",
-          "step": "Village Outline",
-          "started_at": 1796641255,
-          "expires_at": 1796642155
         }
       },
       "currently_logged_in": true
