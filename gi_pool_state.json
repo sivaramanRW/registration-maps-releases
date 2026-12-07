@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796642127,
+  "last_updated": 1796642161,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796641400,
           "expires_at": 1796642300
-        },
-        "DESKTOP-MG31BA3:14468": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 14468,
-          "tag": "Erode/Senbagapudur (B)",
-          "step": "Village Outline",
-          "started_at": 1796642126,
-          "expires_at": 1796643026
         }
       },
       "currently_logged_in": true
