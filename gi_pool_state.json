@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796639541,
+  "last_updated": 1796639550,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:21352": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 21352,
-          "tag": "Erode/Maakanangombai",
-          "step": "Village Outline",
-          "started_at": 1796639540,
-          "expires_at": 1796640440
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
