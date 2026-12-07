@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796623962,
+  "last_updated": 1796623966,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:22884": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 22884,
-          "tag": "Erode/Madathupalayam",
-          "step": "Village Outline",
-          "started_at": 1796623953,
-          "expires_at": 1796624853
-        },
         "sivaramans-llin:704854": {
           "host": "sivaramans-llin",
           "pid": 704854,
