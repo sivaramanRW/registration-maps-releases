@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796624016,
+  "last_updated": 1796624022,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796623974,
           "expires_at": 1796624874
-        },
-        "DESKTOP-2U0CMOH:12044": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 12044,
-          "tag": "Ranipet/Chettithangal",
-          "step": "Village Outline",
-          "started_at": 1796624016,
-          "expires_at": 1796624916
         }
       },
       "currently_logged_in": true
