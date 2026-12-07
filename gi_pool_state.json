@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796624285,
+  "last_updated": 1796624295,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796623974,
           "expires_at": 1796624874
-        },
-        "sivaramans-llin:759236": {
-          "host": "sivaramans-llin",
-          "pid": 759236,
-          "tag": "Pudukkottai/Kallukaranpatti",
-          "step": "Village Outline",
-          "started_at": 1796624284,
-          "expires_at": 1796625184
         }
       },
       "currently_logged_in": true
