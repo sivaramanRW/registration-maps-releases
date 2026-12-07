@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796641946,
+  "last_updated": 1796641952,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,17 +940,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:15204": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 15204,
-          "tag": "Tiruppur/Kundadam",
-          "step": "Village Outline",
-          "started_at": 1796641945,
-          "expires_at": 1796642845
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
