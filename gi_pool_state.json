@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796623433,
+  "last_updated": 1796623440,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:19888": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 19888,
-          "tag": "Erode/Kovilpalayam",
-          "step": "Village Outline",
-          "started_at": 1796623433,
-          "expires_at": 1796624333
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
