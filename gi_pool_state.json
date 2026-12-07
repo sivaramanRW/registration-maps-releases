@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796623139,
+  "last_updated": 1796623145,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796622370,
           "expires_at": 1796623270
-        },
-        "sivaramans-llin:729203": {
-          "host": "sivaramans-llin",
-          "pid": 729203,
-          "tag": "Pudukkottai/Ichadi I Bit",
-          "step": "Village Outline",
-          "started_at": 1796623139,
-          "expires_at": 1796624039
         }
       },
       "currently_logged_in": true
