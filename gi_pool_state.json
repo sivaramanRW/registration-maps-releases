@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796635905,
+  "last_updated": 1796635887,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:6944": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 6944,
-          "tag": "Erode/Akkaraithathapalli",
-          "step": "Village Outline",
-          "started_at": 1796635879,
-          "expires_at": 1796636779
-        },
         "DESKTOP-D37H4JB:9316": {
           "host": "DESKTOP-D37H4JB",
           "pid": 9316,
