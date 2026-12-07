@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796621443,
+  "last_updated": 1796621458,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:667941": {
-          "host": "sivaramans-llin",
-          "pid": 667941,
-          "tag": "village-map-of--pudukkottai-pudukkottai-nemmelipatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796620994,
-          "expires_at": 1796621894
-        },
         "sivaramans-llin:663747": {
           "host": "sivaramans-llin",
           "pid": 663747,
