@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796627782,
+  "last_updated": 1796627787,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:17032": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17032,
-          "tag": "Tiruppur/Kaniampundi",
-          "step": "Village Outline",
-          "started_at": 1796627781,
-          "expires_at": 1796628681
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
