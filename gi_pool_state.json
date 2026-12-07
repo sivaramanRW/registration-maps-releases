@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796640202,
+  "last_updated": 1796640232,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -915,7 +915,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796640088,
+      "last_used": 1796640232,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -923,8 +923,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:1872": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 1872,
+          "tag": "Tiruppur/Kilangundal",
+          "step": "Village Outline",
+          "started_at": 1796640232,
+          "expires_at": 1796641132
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
