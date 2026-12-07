@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796643018,
+  "last_updated": 1796643052,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796642276,
           "expires_at": 1796643176
-        },
-        "DESKTOP-MG31BA3:16984": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 16984,
-          "tag": "Erode/Thasaripalayam",
-          "step": "Village Outline",
-          "started_at": 1796643017,
-          "expires_at": 1796643917
         }
       },
       "currently_logged_in": true
