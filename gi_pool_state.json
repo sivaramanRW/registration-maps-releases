@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796624339,
+  "last_updated": 1796624344,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796623974,
           "expires_at": 1796624874
-        },
-        "sivaramans-llin:760137": {
-          "host": "sivaramans-llin",
-          "pid": 760137,
-          "tag": "Pudukkottai/Iyyavayal",
-          "step": "Village Outline",
-          "started_at": 1796624338,
-          "expires_at": 1796625238
         }
       },
       "currently_logged_in": true
