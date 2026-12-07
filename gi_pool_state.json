@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796639068,
+  "last_updated": 1796639050,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:19780": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 19780,
-          "tag": "Erode/Kondappanaickanpalayam",
-          "step": "Village Outline",
-          "started_at": 1796639044,
-          "expires_at": 1796639944
-        },
         "DESKTOP-D37H4JB:7132": {
           "host": "DESKTOP-D37H4JB",
           "pid": 7132,
