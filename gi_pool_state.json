@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796636663,
+  "last_updated": 1796636668,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:4608": {
-          "host": "DEMOPC",
-          "pid": 4608,
-          "tag": "Coimbatore/Muthur.",
-          "step": "Village Outline",
-          "started_at": 1796636662,
-          "expires_at": 1796637562
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
