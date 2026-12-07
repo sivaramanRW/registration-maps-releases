@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796617834,
+  "last_updated": 1796617840,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796617538,
           "expires_at": 1796618438
-        },
-        "DESKTOP-U7AU5QD:30004": {
-          "host": "DESKTOP-U7AU5QD",
-          "pid": 30004,
-          "tag": "Pudukkottai/Mookampatti",
-          "step": "Village Outline",
-          "started_at": 1796617833,
-          "expires_at": 1796618733
         }
       },
       "currently_logged_in": true
