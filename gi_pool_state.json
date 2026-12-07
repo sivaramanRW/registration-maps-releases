@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796639655,
+  "last_updated": 1796639678,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:11584": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 11584,
-          "tag": "Tiruppur/Kasilingampalayam",
-          "step": "Village Outline",
-          "started_at": 1796639665,
-          "expires_at": 1796640565
-        },
         "DESKTOP-MG31BA3:23076": {
           "host": "DESKTOP-MG31BA3",
           "pid": 23076,
