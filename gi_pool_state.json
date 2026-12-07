@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796641962,
+  "last_updated": 1796641996,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796641400,
           "expires_at": 1796642300
-        },
-        "DESKTOP-MG31BA3:23540": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23540,
-          "tag": "Erode/Sellipalayam",
-          "step": "Village Outline",
-          "started_at": 1796641961,
-          "expires_at": 1796642861
         }
       },
       "currently_logged_in": true
