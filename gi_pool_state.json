@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796624020,
+  "last_updated": 1796624032,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Village Outline",
           "started_at": 1796623918,
           "expires_at": 1796624818
-        },
-        "sivaramans-llin:753049": {
-          "host": "sivaramans-llin",
-          "pid": 753049,
-          "tag": "Pudukkottai/Perimkondanviduthi",
-          "step": "Village Outline",
-          "started_at": 1796624019,
-          "expires_at": 1796624919
         }
       },
       "currently_logged_in": true
