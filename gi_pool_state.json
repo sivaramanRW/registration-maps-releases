@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796628744,
+  "last_updated": 1796628750,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -923,17 +923,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:12380": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 12380,
-          "tag": "Erode/Singanallur - A",
-          "step": "Village Outline",
-          "started_at": 1796628744,
-          "expires_at": 1796629644
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
