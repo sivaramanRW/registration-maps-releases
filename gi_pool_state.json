@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796624919,
+  "last_updated": 1796624996,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796623421,
+      "last_used": 1796624995,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-U7AU5QD:10852": {
-          "host": "DESKTOP-U7AU5QD",
-          "pid": 10852,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796623421,
-          "expires_at": 1796624321
+        "DESKTOP-2U0CMOH:18184": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 18184,
+          "tag": "Ranipet/Chettithangal",
+          "step": "Village Outline",
+          "started_at": 1796624995,
+          "expires_at": 1796625895
         }
       },
       "currently_logged_in": true
