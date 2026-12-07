@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796629827,
+  "last_updated": 1796629850,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:2920": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 2920,
-          "tag": "Tiruppur/Pudupalayam (N S)",
-          "step": "Village Outline",
-          "started_at": 1796629843,
-          "expires_at": 1796630743
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
