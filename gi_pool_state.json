@@ -916,6 +916,14 @@
           "step": "Village Outline",
           "started_at": 1796647961,
           "expires_at": 1796648861
+        },
+        "sivaramans-llin:309678": {
+          "host": "sivaramans-llin",
+          "pid": 309678,
+          "tag": "village-map-of--cuddalore-chidambaram-erukkankattupadukai",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796647961,
+          "expires_at": 1796648861
         }
       },
       "currently_logged_in": true
