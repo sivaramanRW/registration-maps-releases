@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796638257,
+  "last_updated": 1796638262,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:13692": {
-          "host": "DEMOPC",
-          "pid": 13692,
-          "tag": "Coimbatore/Vakuthampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796638256,
-          "expires_at": 1796639156
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
