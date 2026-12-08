@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707862,
+  "last_updated": 1796707897,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796707242,
           "expires_at": 1796708142
-        },
-        "DEMOPC:19804": {
-          "host": "DEMOPC",
-          "pid": 19804,
-          "tag": "Coimbatore/Seerapalayam.",
-          "step": "Village Outline",
-          "started_at": 1796707861,
-          "expires_at": 1796708761
         }
       },
       "currently_logged_in": true
