@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796725823,
+  "last_updated": 1796725858,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796725531,
           "expires_at": 1796726431
-        },
-        "DESKTOP-MG31BA3:4632": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 4632,
-          "tag": "Virudhunagar/Pelampatti",
-          "step": "Village Outline",
-          "started_at": 1796725823,
-          "expires_at": 1796726723
         }
       },
       "currently_logged_in": true
