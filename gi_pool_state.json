@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796727458,
+  "last_updated": 1796727493,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796727296,
           "expires_at": 1796728196
-        },
-        "DESKTOP-MG31BA3:20260": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 20260,
-          "tag": "Virudhunagar/Sivagnapuram",
-          "step": "Village Outline",
-          "started_at": 1796727458,
-          "expires_at": 1796728358
         }
       },
       "currently_logged_in": true
