@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726724,
+  "last_updated": 1796726720,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -941,14 +941,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:16772": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 16772,
-          "tag": "Virudhunagar/Seeniyapuram",
-          "step": "Village Outline",
-          "started_at": 1796726712,
-          "expires_at": 1796727612
-        },
         "DEMOPC:12524": {
           "host": "DEMOPC",
           "pid": 12524,
