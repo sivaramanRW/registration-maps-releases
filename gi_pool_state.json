@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796757185,
+  "last_updated": 1796757191,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796756618,
           "expires_at": 1796757518
-        },
-        "sivaramans-llin:166188": {
-          "host": "sivaramans-llin",
-          "pid": 166188,
-          "tag": "Pudukkottai/Ammachathiram",
-          "step": "Village Outline",
-          "started_at": 1796757185,
-          "expires_at": 1796758085
         }
       },
       "currently_logged_in": true
