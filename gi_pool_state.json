@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708024,
+  "last_updated": 1796708029,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:27604": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 27604,
-          "tag": "village-map-of--chengalpattu-maduranthagam-karunkuzi",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796707242,
-          "expires_at": 1796708142
-        },
         "DESKTOP-2U0CMOH:35540": {
           "host": "DESKTOP-2U0CMOH",
           "pid": 35540,
