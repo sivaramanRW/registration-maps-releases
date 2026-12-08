@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796729385,
+  "last_updated": 1796729391,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796728956,
           "expires_at": 1796729856
-        },
-        "DESKTOP-MG31BA3:12300": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 12300,
-          "tag": "Virudhunagar/Virudhunagar",
-          "step": "Village Outline",
-          "started_at": 1796729384,
-          "expires_at": 1796730284
         }
       },
       "currently_logged_in": true
