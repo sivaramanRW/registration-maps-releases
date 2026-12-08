@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708988,
+  "last_updated": 1796708995,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796708579,
           "expires_at": 1796709479
-        },
-        "DESKTOP-MG31BA3:10540": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 10540,
-          "tag": "Erode/Punchai Kilampadi (B)",
-          "step": "Village Outline",
-          "started_at": 1796708987,
-          "expires_at": 1796709887
         }
       },
       "currently_logged_in": true
