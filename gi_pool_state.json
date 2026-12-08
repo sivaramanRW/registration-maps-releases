@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796727159,
+  "last_updated": 1796727165,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796727128,
           "expires_at": 1796728028
-        },
-        "DEMOPC:15936": {
-          "host": "DEMOPC",
-          "pid": 15936,
-          "tag": "Coimbatore/Vellalapalayam.",
-          "step": "Village Outline",
-          "started_at": 1796727159,
-          "expires_at": 1796728059
         }
       },
       "currently_logged_in": true
