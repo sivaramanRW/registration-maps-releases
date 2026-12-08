@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796716998,
+  "last_updated": 1796717014,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,7 +932,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796716963,
+      "last_used": 1796717013,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -940,8 +940,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:22332": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 22332,
+          "tag": "Erode/Kanagapuram (B)",
+          "step": "Village Outline",
+          "started_at": 1796717013,
+          "expires_at": 1796717913
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
