@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796728417,
+  "last_updated": 1796728424,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796728035,
           "expires_at": 1796728935
-        },
-        "DESKTOP-MG31BA3:9392": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 9392,
-          "tag": "Virudhunagar/V.Sundaralingapuram",
-          "step": "Village Outline",
-          "started_at": 1796728416,
-          "expires_at": 1796729316
         }
       },
       "currently_logged_in": true
