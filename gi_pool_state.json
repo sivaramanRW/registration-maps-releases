@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726443,
+  "last_updated": 1796726463,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,14 +932,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796726406,
           "expires_at": 1796727306
-        },
-        "DEMOPC:10784": {
-          "host": "DEMOPC",
-          "pid": 10784,
-          "tag": "Coimbatore/Solapalayam.",
-          "step": "Village Outline",
-          "started_at": 1796726426,
-          "expires_at": 1796727326
         },
         "DESKTOP-MG31BA3:7280": {
           "host": "DESKTOP-MG31BA3",
