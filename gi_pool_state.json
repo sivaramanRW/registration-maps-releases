@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796727906,
+  "last_updated": 1796727913,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796727185,
           "expires_at": 1796728085
-        },
-        "DESKTOP-D37H4JB:4924": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4924,
-          "tag": "Ramanathapuram/Melakidaram",
-          "step": "Village Outline",
-          "started_at": 1796727905,
-          "expires_at": 1796728805
         }
       },
       "currently_logged_in": true
