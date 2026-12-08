@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796717047,
+  "last_updated": 1796717093,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,7 +932,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796717041,
+      "last_used": 1796717092,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -940,8 +940,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:18744": {
+          "host": "DEMOPC",
+          "pid": 18744,
+          "tag": "Coimbatore/Kuniamuthur",
+          "step": "Village Outline",
+          "started_at": 1796717092,
+          "expires_at": 1796717992
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
