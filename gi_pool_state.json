@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796754275,
+  "last_updated": 1796754281,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796754089,
           "expires_at": 1796754989
-        },
-        "sivaramans-llin:156970": {
-          "host": "sivaramans-llin",
-          "pid": 156970,
-          "tag": "Pudukkottai/Kadamba Vayal",
-          "step": "Village Outline",
-          "started_at": 1796754275,
-          "expires_at": 1796755175
         }
       },
       "currently_logged_in": true
