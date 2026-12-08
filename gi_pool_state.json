@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796710325,
+  "last_updated": 1796710309,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:1622071": {
-          "host": "sivaramans-llin",
-          "pid": 1622071,
-          "tag": "village-map-of--pudukkottai-pudukkottai-ichadiibit",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796710199,
-          "expires_at": 1796711099
-        },
         "DESKTOP-MG31BA3:12024": {
           "host": "DESKTOP-MG31BA3",
           "pid": 12024,
