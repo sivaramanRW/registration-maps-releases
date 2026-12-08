@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706347,
+  "last_updated": 1796706377,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,7 +939,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796706286,
+      "last_used": 1796706377,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -947,8 +947,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-2U0CMOH:26124": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 26124,
+          "tag": "",
+          "step": "Step 3: ULPIN",
+          "started_at": 1796706377,
+          "expires_at": 1796707277
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
