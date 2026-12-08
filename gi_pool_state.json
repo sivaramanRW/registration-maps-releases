@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706572,
+  "last_updated": 1796706606,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796706266,
           "expires_at": 1796707166
-        },
-        "DESKTOP-MG31BA3:14728": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 14728,
-          "tag": "Erode/Punjaikolanalli (B)",
-          "step": "Village Outline",
-          "started_at": 1796706572,
-          "expires_at": 1796707472
         }
       },
       "currently_logged_in": true
