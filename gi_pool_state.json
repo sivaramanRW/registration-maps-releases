@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706936,
+  "last_updated": 1796706971,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796706266,
           "expires_at": 1796707166
-        },
-        "DEMOPC:12696": {
-          "host": "DEMOPC",
-          "pid": 12696,
-          "tag": "Coimbatore/Oorattukuppai.",
-          "step": "Village Outline",
-          "started_at": 1796706936,
-          "expires_at": 1796707836
         }
       },
       "currently_logged_in": true
