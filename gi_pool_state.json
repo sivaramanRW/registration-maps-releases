@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726299,
+  "last_updated": 1796726304,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,14 +932,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796726099,
           "expires_at": 1796726999
-        },
-        "DEMOPC:17916": {
-          "host": "DEMOPC",
-          "pid": 17916,
-          "tag": "Coimbatore/Sinjuvadi.",
-          "step": "Village Outline",
-          "started_at": 1796726298,
-          "expires_at": 1796727198
         }
       },
       "currently_logged_in": true
