@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708260,
+  "last_updated": 1796708263,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796708061,
           "expires_at": 1796708961
-        },
-        "DEMOPC:19976": {
-          "host": "DEMOPC",
-          "pid": 19976,
-          "tag": "Coimbatore/Thirumalayampalayam (N)",
-          "step": "Village Outline",
-          "started_at": 1796708227,
-          "expires_at": 1796709127
         }
       },
       "currently_logged_in": true
