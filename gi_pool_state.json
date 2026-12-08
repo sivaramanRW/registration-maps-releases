@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708255,
+  "last_updated": 1796708260,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -972,17 +972,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:19176": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 19176,
-          "tag": "Tiruppur/Kampiliyampatti",
-          "step": "Village Outline",
-          "started_at": 1796708254,
-          "expires_at": 1796709154
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
