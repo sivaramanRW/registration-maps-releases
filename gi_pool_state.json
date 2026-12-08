@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796710791,
+  "last_updated": 1796710781,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796710299,
           "expires_at": 1796711199
-        },
-        "sivaramans-llin:1622071": {
-          "host": "sivaramans-llin",
-          "pid": 1622071,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796710331,
-          "expires_at": 1796711231
         }
       },
       "currently_logged_in": true
