@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708912,
+  "last_updated": 1796708899,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -972,14 +972,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796708579,
           "expires_at": 1796709479
-        },
-        "DESKTOP-MG31BA3:24672": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 24672,
-          "tag": "Erode/Passur",
-          "step": "Village Outline",
-          "started_at": 1796708891,
-          "expires_at": 1796709791
         }
       },
       "currently_logged_in": true
