@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796709320,
+  "last_updated": 1796709323,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,17 +940,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:1582995": {
-          "host": "sivaramans-llin",
-          "pid": 1582995,
-          "tag": "village-map-of--pudukkottai-pudukkottai-chokanathampatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796708811,
-          "expires_at": 1796709711
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
