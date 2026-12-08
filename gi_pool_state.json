@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707232,
+  "last_updated": 1796707240,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796707097,
           "expires_at": 1796707997
-        },
-        "DESKTOP-MG31BA3:3172": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 3172,
-          "tag": "Erode/Sivakiri",
-          "step": "Village Outline",
-          "started_at": 1796707231,
-          "expires_at": 1796708131
         }
       },
       "currently_logged_in": true
