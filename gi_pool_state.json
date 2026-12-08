@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796710376,
+  "last_updated": 1796710366,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796710331,
           "expires_at": 1796711231
-        },
-        "DESKTOP-MG31BA3:24664": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 24664,
-          "tag": "Erode/Venkamboor (B)",
-          "step": "Village Outline",
-          "started_at": 1796710354,
-          "expires_at": 1796711254
         }
       },
       "currently_logged_in": true
