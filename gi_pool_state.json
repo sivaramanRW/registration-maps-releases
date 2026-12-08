@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796727311,
+  "last_updated": 1796727319,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796727296,
           "expires_at": 1796728196
-        },
-        "DEMOPC:11036": {
-          "host": "DEMOPC",
-          "pid": 11036,
-          "tag": "Coimbatore/Zamin Kottamppatty.",
-          "step": "Village Outline",
-          "started_at": 1796727313,
-          "expires_at": 1796728213
         }
       },
       "currently_logged_in": true
