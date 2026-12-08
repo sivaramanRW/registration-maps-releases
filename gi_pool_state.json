@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796725967,
+  "last_updated": 1796726054,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796725531,
           "expires_at": 1796726431
-        },
-        "DESKTOP-D37H4JB:7976": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 7976,
-          "tag": "village-map-of--ramanathapuram-kadaladi-kurichikulam",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796725945,
-          "expires_at": 1796726845
         }
       },
       "currently_logged_in": true
