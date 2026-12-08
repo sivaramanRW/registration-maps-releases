@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726548,
+  "last_updated": 1796726554,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,17 +948,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:20856": {
-          "host": "DEMOPC",
-          "pid": 20856,
-          "tag": "Coimbatore/Solapalayam.",
-          "step": "Village Outline",
-          "started_at": 1796726548,
-          "expires_at": 1796727448
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
