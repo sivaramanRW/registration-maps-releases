@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796713844,
+  "last_updated": 1796713855,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:4988": {
-          "host": "DEMOPC",
-          "pid": 4988,
-          "tag": "Coimbatore/Sikkarampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796713820,
-          "expires_at": 1796714720
-        },
         "DESKTOP-MG31BA3:2864": {
           "host": "DESKTOP-MG31BA3",
           "pid": 2864,
