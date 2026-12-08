@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706166,
+  "last_updated": 1796706172,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -938,17 +938,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:17528": {
-          "host": "DEMOPC",
-          "pid": 17528,
-          "tag": "Coimbatore/Malumichampatty.",
-          "step": "Village Outline",
-          "started_at": 1796706166,
-          "expires_at": 1796707066
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
