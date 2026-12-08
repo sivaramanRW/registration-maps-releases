@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708585,
+  "last_updated": 1796708580,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -947,7 +947,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796708529,
+      "last_used": 1796708579,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -955,8 +955,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:18652": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 18652,
+          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai(1)",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796708579,
+          "expires_at": 1796709479
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
