@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796709167,
+  "last_updated": 1796709174,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -980,17 +980,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:24784": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 24784,
-          "tag": "Erode/Punchai Kilampadi",
-          "step": "Village Outline",
-          "started_at": 1796709166,
-          "expires_at": 1796710066
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842436175": {
       "index": 53,
