@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796711471,
+  "last_updated": 1796711479,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796711315,
           "expires_at": 1796712215
-        },
-        "DEMOPC:9056": {
-          "host": "DEMOPC",
-          "pid": 9056,
-          "tag": "Coimbatore/Jadayampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796711471,
-          "expires_at": 1796712371
         }
       },
       "currently_logged_in": true
