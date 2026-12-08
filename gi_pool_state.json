@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796727055,
+  "last_updated": 1796727061,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,17 +940,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:17080": {
-          "host": "DEMOPC",
-          "pid": 17080,
-          "tag": "Coimbatore/Vadakipalayam.",
-          "step": "Village Outline",
-          "started_at": 1796727054,
-          "expires_at": 1796727954
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
