@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708511,
+  "last_updated": 1796708513,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -930,7 +930,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796708415,
+      "last_used": 1796708511,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -938,8 +938,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:25960": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 25960,
+          "tag": "Erode/Nagamanayakanpalayam",
+          "step": "Village Outline",
+          "started_at": 1796708511,
+          "expires_at": 1796709411
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
