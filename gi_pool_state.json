@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796711085,
+  "last_updated": 1796711076,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:12936": {
-          "host": "DEMOPC",
-          "pid": 12936,
-          "tag": "Coimbatore/Iluppanatham.",
-          "step": "Village Outline",
-          "started_at": 1796711066,
-          "expires_at": 1796711966
-        },
         "DESKTOP-D37H4JB:12400": {
           "host": "DESKTOP-D37H4JB",
           "pid": 12400,
