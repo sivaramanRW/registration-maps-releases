@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796716658,
+  "last_updated": 1796716664,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,17 +940,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:17256": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17256,
-          "tag": "Tiruppur/Uthiyur",
-          "step": "Village Outline",
-          "started_at": 1796716657,
-          "expires_at": 1796717557
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
