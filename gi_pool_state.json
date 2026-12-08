@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796753394,
+  "last_updated": 1796753400,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:153169": {
-          "host": "sivaramans-llin",
-          "pid": 153169,
-          "tag": "Pudukkottai/Mathayanaippatti",
-          "step": "Village Outline",
-          "started_at": 1796753394,
-          "expires_at": 1796754294
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
