@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796705598,
+  "last_updated": 1796705606,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,17 +964,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:20864": {
-          "host": "DEMOPC",
-          "pid": 20864,
-          "tag": "Coimbatore/Chettypalayam.",
-          "step": "Village Outline",
-          "started_at": 1796705599,
-          "expires_at": 1796706499
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
