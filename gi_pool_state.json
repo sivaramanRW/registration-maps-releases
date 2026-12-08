@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796711239,
+  "last_updated": 1796711302,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796711230,
+      "last_used": 1796711301,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -932,8 +932,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:8184": {
+          "host": "DEMOPC",
+          "pid": 8184,
+          "tag": "Coimbatore/Irumburai.",
+          "step": "Village Outline",
+          "started_at": 1796711301,
+          "expires_at": 1796712201
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
