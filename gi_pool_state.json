@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796712910,
+  "last_updated": 1796712923,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796712437,
           "expires_at": 1796713337
-        },
-        "DESKTOP-MG31BA3:22852": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 22852,
-          "tag": "Erode/Attavanaianumanpalli (B)",
-          "step": "Village Outline",
-          "started_at": 1796712888,
-          "expires_at": 1796713788
         }
       },
       "currently_logged_in": true
