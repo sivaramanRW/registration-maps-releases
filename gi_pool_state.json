@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707611,
+  "last_updated": 1796707631,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796707242,
           "expires_at": 1796708142
-        },
-        "DEMOPC:17488": {
-          "host": "DEMOPC",
-          "pid": 17488,
-          "tag": "Coimbatore/Pichanur.",
-          "step": "Village Outline",
-          "started_at": 1796707595,
-          "expires_at": 1796708495
         }
       },
       "currently_logged_in": true
