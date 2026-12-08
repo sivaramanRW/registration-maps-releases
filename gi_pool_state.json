@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726354,
+  "last_updated": 1796726366,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:23516": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23516,
-          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796725560,
-          "expires_at": 1796726460
-        },
         "DESKTOP-2U0CMOH:15688": {
           "host": "DESKTOP-2U0CMOH",
           "pid": 15688,
