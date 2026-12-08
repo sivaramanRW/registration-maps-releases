@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708426,
+  "last_updated": 1796708387,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-2U0CMOH:31280": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 31280,
-          "tag": "village-map-of--chengalpattu-maduranthagam-kattukkaranai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796708061,
-          "expires_at": 1796708961
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
