@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707320,
+  "last_updated": 1796707407,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796707242,
           "expires_at": 1796708142
-        },
-        "DEMOPC:14296": {
-          "host": "DEMOPC",
-          "pid": 14296,
-          "tag": "Coimbatore/Palathurai.",
-          "step": "Village Outline",
-          "started_at": 1796707372,
-          "expires_at": 1796708272
         }
       },
       "currently_logged_in": true
