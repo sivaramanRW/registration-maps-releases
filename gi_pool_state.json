@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796710150,
+  "last_updated": 1796710172,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796709466,
           "expires_at": 1796710366
-        },
-        "DESKTOP-D37H4JB:17912": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17912,
-          "tag": "Tiruppur/Mangalapatti",
-          "step": "Village Outline",
-          "started_at": 1796710137,
-          "expires_at": 1796711037
         }
       },
       "currently_logged_in": true
