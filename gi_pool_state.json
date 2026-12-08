@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796728184,
+  "last_updated": 1796728190,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796728035,
           "expires_at": 1796728935
-        },
-        "DESKTOP-MG31BA3:15860": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 15860,
-          "tag": "Virudhunagar/Tulukapatti",
-          "step": "Village Outline",
-          "started_at": 1796728183,
-          "expires_at": 1796729083
         }
       },
       "currently_logged_in": true
