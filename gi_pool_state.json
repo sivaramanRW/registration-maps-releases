@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796710506,
+  "last_updated": 1796710512,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796710331,
           "expires_at": 1796711231
-        },
-        "DEMOPC:13652": {
-          "host": "DEMOPC",
-          "pid": 13652,
-          "tag": "Coimbatore/Bellathi.",
-          "step": "Village Outline",
-          "started_at": 1796710505,
-          "expires_at": 1796711405
         }
       },
       "currently_logged_in": true
