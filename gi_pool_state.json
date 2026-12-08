@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726463,
+  "last_updated": 1796726478,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,14 +932,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796726406,
           "expires_at": 1796727306
-        },
-        "DESKTOP-MG31BA3:7280": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 7280,
-          "tag": "Virudhunagar/Rosalpatti",
-          "step": "Village Outline",
-          "started_at": 1796726442,
-          "expires_at": 1796727342
         }
       },
       "currently_logged_in": true
