@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796716111,
+  "last_updated": 1796716147,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Village Outline",
           "started_at": 1796715802,
           "expires_at": 1796716702
-        },
-        "DESKTOP-D37H4JB:4176": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4176,
-          "tag": "Tiruppur/Thammareddipalayam",
-          "step": "Village Outline",
-          "started_at": 1796716110,
-          "expires_at": 1796717010
         }
       },
       "currently_logged_in": true
