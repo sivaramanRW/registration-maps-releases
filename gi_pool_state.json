@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706172,
+  "last_updated": 1796706125,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -930,7 +930,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796706166,
+      "last_used": 1796706125,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -938,8 +938,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-2U0CMOH:19376": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 19376,
+          "tag": "Chengalpattu/Karunagaravilagam",
+          "step": "Village Outline",
+          "started_at": 1796706125,
+          "expires_at": 1796707025
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
