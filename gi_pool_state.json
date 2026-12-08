@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796711684,
+  "last_updated": 1796711755,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -971,7 +971,7 @@
       "index": 52,
       "mobile": "9912874653",
       "requests": [],
-      "last_used": 1796709978,
+      "last_used": 1796711755,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -979,8 +979,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:19268": {
+          "host": "DEMOPC",
+          "pid": 19268,
+          "tag": "Coimbatore/Kalampalayam.",
+          "step": "Village Outline",
+          "started_at": 1796711755,
+          "expires_at": 1796712655
+        }
+      },
+      "currently_logged_in": true
     },
     "9842436175": {
       "index": 53,
