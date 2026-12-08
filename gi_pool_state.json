@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796725729,
+  "last_updated": 1796725733,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796725531,
           "expires_at": 1796726431
-        },
-        "DEMOPC:17816": {
-          "host": "DEMOPC",
-          "pid": 17816,
-          "tag": "Coimbatore/Servakarampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796725698,
-          "expires_at": 1796726598
         },
         "DESKTOP-D37H4JB:11084": {
           "host": "DESKTOP-D37H4JB",
