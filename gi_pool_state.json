@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796709266,
+  "last_updated": 1796709302,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796709095,
           "expires_at": 1796709995
-        },
-        "DESKTOP-D37H4JB:15672": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 15672,
-          "tag": "Tiruppur/Kurukkapalayam",
-          "step": "Village Outline",
-          "started_at": 1796709265,
-          "expires_at": 1796710165
         }
       },
       "currently_logged_in": true
