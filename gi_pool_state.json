@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707429,
+  "last_updated": 1796707436,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796707097,
           "expires_at": 1796707997
-        },
-        "DESKTOP-MG31BA3:21520": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 21520,
-          "tag": "Erode/Vallipuram",
-          "step": "Village Outline",
-          "started_at": 1796707428,
-          "expires_at": 1796708328
         }
       },
       "currently_logged_in": true
