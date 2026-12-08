@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796704880,
+  "last_updated": 1796704886,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796704797,
           "expires_at": 1796705697
-        },
-        "DESKTOP-MG31BA3:6336": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 6336,
-          "tag": "Erode/Konthalam",
-          "step": "Village Outline",
-          "started_at": 1796704879,
-          "expires_at": 1796705779
         }
       },
       "currently_logged_in": true
