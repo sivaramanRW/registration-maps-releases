@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707463,
+  "last_updated": 1796707570,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -956,7 +956,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796707027,
+      "last_used": 1796707569,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -964,8 +964,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:16272": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 16272,
+          "tag": "Tiruppur/Alambadi",
+          "step": "Village Outline",
+          "started_at": 1796707569,
+          "expires_at": 1796708469
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
