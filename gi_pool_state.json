@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796716762,
+  "last_updated": 1796716754,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,17 +940,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:9052": {
-          "host": "DEMOPC",
-          "pid": 9052,
-          "tag": "Coimbatore/Kalikanaiken Palayam.",
-          "step": "Village Outline",
-          "started_at": 1796716747,
-          "expires_at": 1796717647
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
