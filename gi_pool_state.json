@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708839,
+  "last_updated": 1796708846,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796708811,
           "expires_at": 1796709711
-        },
-        "sivaramans-llin:1586334": {
-          "host": "sivaramans-llin",
-          "pid": 1586334,
-          "tag": "Chengalpattu/Kathiricheri",
-          "step": "Village Outline",
-          "started_at": 1796708838,
-          "expires_at": 1796709738
         }
       },
       "currently_logged_in": true
