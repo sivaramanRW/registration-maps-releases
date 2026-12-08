@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796755109,
+  "last_updated": 1796755115,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796754989,
           "expires_at": 1796755889
-        },
-        "sivaramans-llin:160840": {
-          "host": "sivaramans-llin",
-          "pid": 160840,
-          "tag": "Pudukkottai/Chettipatti",
-          "step": "Village Outline",
-          "started_at": 1796755108,
-          "expires_at": 1796756008
         }
       },
       "currently_logged_in": true
