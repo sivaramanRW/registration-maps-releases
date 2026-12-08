@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796729683,
+  "last_updated": 1796729691,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796729611,
           "expires_at": 1796730511
-        },
-        "DESKTOP-D37H4JB:19080": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 19080,
-          "tag": "Ramanathapuram/Peilkulam",
-          "step": "Village Outline",
-          "started_at": 1796729672,
-          "expires_at": 1796730572
         }
       },
       "currently_logged_in": true
