@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796710167,
+  "last_updated": 1796710173,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -947,17 +947,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:1618518": {
-          "host": "sivaramans-llin",
-          "pid": 1618518,
-          "tag": "Chengalpattu/Karunagaravilagam",
-          "step": "Village Outline",
-          "started_at": 1796710166,
-          "expires_at": 1796711066
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
