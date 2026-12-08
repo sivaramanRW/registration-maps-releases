@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707027,
+  "last_updated": 1796707033,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -946,14 +946,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796706377,
           "expires_at": 1796707277
-        },
-        "DESKTOP-2U0CMOH:27320": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 27320,
-          "tag": "Chengalpattu/Kattuk Karanai",
-          "step": "Village Outline",
-          "started_at": 1796707027,
-          "expires_at": 1796707927
         }
       },
       "currently_logged_in": true
