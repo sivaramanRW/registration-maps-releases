@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706690,
+  "last_updated": 1796706696,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796706377,
           "expires_at": 1796707277
-        },
-        "DESKTOP-2U0CMOH:16844": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 16844,
-          "tag": "Chengalpattu/Kattudavathur",
-          "step": "Village Outline",
-          "started_at": 1796706689,
-          "expires_at": 1796707589
         }
       },
       "currently_logged_in": true
