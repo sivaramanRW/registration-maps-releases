@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796753660,
+  "last_updated": 1796753669,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796753604,
           "expires_at": 1796754504
-        },
-        "sivaramans-llin:154207": {
-          "host": "sivaramans-llin",
-          "pid": 154207,
-          "tag": "Pudukkottai/Alangudi",
-          "step": "Village Outline",
-          "started_at": 1796753660,
-          "expires_at": 1796754560
         }
       },
       "currently_logged_in": true
