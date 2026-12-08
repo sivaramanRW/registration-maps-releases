@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796713065,
+  "last_updated": 1796713077,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:17844": {
-          "host": "DEMOPC",
-          "pid": 17844,
-          "tag": "Coimbatore/Nellithurai.",
-          "step": "Village Outline",
-          "started_at": 1796713041,
-          "expires_at": 1796713941
-        },
         "DESKTOP-D37H4JB:22156": {
           "host": "DESKTOP-D37H4JB",
           "pid": 22156,
