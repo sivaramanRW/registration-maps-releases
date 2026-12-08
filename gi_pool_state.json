@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796716411,
+  "last_updated": 1796716446,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Village Outline",
           "started_at": 1796715802,
           "expires_at": 1796716702
-        },
-        "DESKTOP-MG31BA3:26488": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 26488,
-          "tag": "Erode/Elumathur",
-          "step": "Village Outline",
-          "started_at": 1796716411,
-          "expires_at": 1796717311
         }
       },
       "currently_logged_in": true
