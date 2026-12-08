@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796713488,
+  "last_updated": 1796713491,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:26172": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 26172,
-          "tag": "Erode/Aval Poondurai (B)",
-          "step": "Village Outline",
-          "started_at": 1796713457,
-          "expires_at": 1796714357
-        },
         "DESKTOP-D37H4JB:6204": {
           "host": "DESKTOP-D37H4JB",
           "pid": 6204,
