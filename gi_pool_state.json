@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796705259,
+  "last_updated": 1796705334,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,16 +939,25 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796624913,
+      "last_used": 1796705333,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-07",
+      "today_date": "2026-12-08",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:13000": {
+          "host": "DEMOPC",
+          "pid": 13000,
+          "tag": "Coimbatore/Arisipalayam.",
+          "step": "Village Outline",
+          "started_at": 1796705333,
+          "expires_at": 1796706233
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
