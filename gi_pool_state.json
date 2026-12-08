@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706379,
+  "last_updated": 1796706413,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796706266,
           "expires_at": 1796707166
-        },
-        "DEMOPC:8244": {
-          "host": "DEMOPC",
-          "pid": 8244,
-          "tag": "Coimbatore/Mavuthampathy.",
-          "step": "Village Outline",
-          "started_at": 1796706378,
-          "expires_at": 1796707278
         }
       },
       "currently_logged_in": true
