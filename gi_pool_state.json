@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796707402,
+  "last_updated": 1796707436,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796707242,
           "expires_at": 1796708142
-        },
-        "DESKTOP-2U0CMOH:12440": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 12440,
-          "tag": "Chengalpattu/Kaznipakkam",
-          "step": "Village Outline",
-          "started_at": 1796707401,
-          "expires_at": 1796708301
         }
       },
       "currently_logged_in": true
