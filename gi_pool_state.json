@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796716525,
+  "last_updated": 1796716560,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Village Outline",
           "started_at": 1796715802,
           "expires_at": 1796716702
-        },
-        "DESKTOP-MG31BA3:16972": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 16972,
-          "tag": "Erode/Enjampalli (B)",
-          "step": "Village Outline",
-          "started_at": 1796716525,
-          "expires_at": 1796717425
         }
       },
       "currently_logged_in": true
