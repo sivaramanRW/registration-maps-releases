@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796717117,
+  "last_updated": 1796717163,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,7 +932,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796717106,
+      "last_used": 1796717163,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -940,8 +940,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:7944": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 7944,
+          "tag": "Tiruppur/Veeracholapuram",
+          "step": "Village Outline",
+          "started_at": 1796717163,
+          "expires_at": 1796718063
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
