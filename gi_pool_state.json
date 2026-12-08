@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796716748,
+  "last_updated": 1796716762,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -941,14 +941,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:8352": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8352,
-          "tag": "Tiruppur/Vadachinnaripalayam",
-          "step": "Village Outline",
-          "started_at": 1796716757,
-          "expires_at": 1796717657
-        },
         "DEMOPC:9052": {
           "host": "DEMOPC",
           "pid": 9052,
