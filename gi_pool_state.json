@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796712239,
+  "last_updated": 1796712246,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796711494,
           "expires_at": 1796712394
-        },
-        "DESKTOP-MG31BA3:4744": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 4744,
-          "tag": "Erode/Arachalur (B)",
-          "step": "Village Outline",
-          "started_at": 1796712237,
-          "expires_at": 1796713137
         }
       },
       "currently_logged_in": true
