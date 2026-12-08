@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726091,
+  "last_updated": 1796726126,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,14 +932,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796726099,
           "expires_at": 1796726999
-        },
-        "DEMOPC:13708": {
-          "host": "DEMOPC",
-          "pid": 13708,
-          "tag": "Coimbatore/Sikkarayapuram.",
-          "step": "Village Outline",
-          "started_at": 1796726091,
-          "expires_at": 1796726991
         }
       },
       "currently_logged_in": true
