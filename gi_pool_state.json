@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796715326,
+  "last_updated": 1796715379,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:8224": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8224,
-          "tag": "Tiruppur/Senapathipalayam",
-          "step": "Village Outline",
-          "started_at": 1796715341,
-          "expires_at": 1796716241
-        },
         "DESKTOP-MG31BA3:5180": {
           "host": "DESKTOP-MG31BA3",
           "pid": 5180,
