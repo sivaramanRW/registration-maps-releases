@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796728968,
+  "last_updated": 1796728976,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:1750949": {
-          "host": "sivaramans-llin",
-          "pid": 1750949,
-          "tag": "village-map-of--pudukkottai-pudukkottai-kuruchipatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796728885,
-          "expires_at": 1796729785
-        },
         "sivaramans-llin:1736383": {
           "host": "sivaramans-llin",
           "pid": 1736383,
