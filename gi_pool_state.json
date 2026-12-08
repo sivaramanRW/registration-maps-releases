@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796715905,
+  "last_updated": 1796715939,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Village Outline",
           "started_at": 1796715802,
           "expires_at": 1796716702
-        },
-        "DESKTOP-D37H4JB:13344": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 13344,
-          "tag": "Tiruppur/Sivanmalai",
-          "step": "Village Outline",
-          "started_at": 1796715904,
-          "expires_at": 1796716804
         }
       },
       "currently_logged_in": true
