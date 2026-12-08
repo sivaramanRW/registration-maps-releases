@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796703448,
+  "last_updated": 1796704106,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,16 +924,25 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796648576,
+      "last_used": 1796704106,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-07",
+      "today_date": "2026-12-08",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "sivaramans-llin:1455044": {
+          "host": "sivaramans-llin",
+          "pid": 1455044,
+          "tag": "village-map-of--karur-krishnarayapuram-kallapalli",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796704106,
+          "expires_at": 1796705006
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
