@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796755325,
+  "last_updated": 1796755331,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796754989,
           "expires_at": 1796755889
-        },
-        "sivaramans-llin:161499": {
-          "host": "sivaramans-llin",
-          "pid": 161499,
-          "tag": "Pudukkottai/Puliyur",
-          "step": "Village Outline",
-          "started_at": 1796755324,
-          "expires_at": 1796756224
         }
       },
       "currently_logged_in": true
