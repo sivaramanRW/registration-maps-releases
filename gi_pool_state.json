@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796728997,
+  "last_updated": 1796729003,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796728900,
           "expires_at": 1796729800
-        },
-        "DESKTOP-D37H4JB:17888": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17888,
-          "tag": "Ramanathapuram/Narippaiyur",
-          "step": "Village Outline",
-          "started_at": 1796728994,
-          "expires_at": 1796729894
         }
       },
       "currently_logged_in": true
