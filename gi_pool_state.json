@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796725603,
+  "last_updated": 1796725619,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796725560,
           "expires_at": 1796726460
-        },
-        "DEMOPC:13304": {
-          "host": "DEMOPC",
-          "pid": 13304,
-          "tag": "Coimbatore/Seelakampatti.",
-          "step": "Village Outline",
-          "started_at": 1796725583,
-          "expires_at": 1796726483
         },
         "DESKTOP-2U0CMOH:15688": {
           "host": "DESKTOP-2U0CMOH",
