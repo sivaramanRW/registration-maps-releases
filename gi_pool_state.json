@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796712039,
+  "last_updated": 1796712045,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1012,14 +1012,6 @@
           "step": "Village Outline",
           "started_at": 1796711994,
           "expires_at": 1796712894
-        },
-        "DESKTOP-D37H4JB:12344": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12344,
-          "tag": "Tiruppur/Nathakadayur",
-          "step": "Village Outline",
-          "started_at": 1796712038,
-          "expires_at": 1796712938
         }
       },
       "currently_logged_in": true
