@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796726366,
+  "last_updated": 1796726312,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:15688": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 15688,
-          "tag": "village-map-of--chengalpattu-maduranthagam-kattudavathur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796725531,
-          "expires_at": 1796726431
-        },
         "DESKTOP-D37H4JB:7976": {
           "host": "DESKTOP-D37H4JB",
           "pid": 7976,
