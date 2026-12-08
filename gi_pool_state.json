@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796756213,
+  "last_updated": 1796756219,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796755741,
           "expires_at": 1796756641
-        },
-        "sivaramans-llin:163770": {
-          "host": "sivaramans-llin",
-          "pid": 163770,
-          "tag": "Pudukkottai/Perungudipatti",
-          "step": "Village Outline",
-          "started_at": 1796756212,
-          "expires_at": 1796757112
         }
       },
       "currently_logged_in": true
