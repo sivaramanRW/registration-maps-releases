@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796706287,
+  "last_updated": 1796706292,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -971,14 +971,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796706239,
           "expires_at": 1796707139
-        },
-        "DESKTOP-2U0CMOH:32992": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 32992,
-          "tag": "Chengalpattu/Karunkuzi",
-          "step": "Village Outline",
-          "started_at": 1796706286,
-          "expires_at": 1796707186
         }
       },
       "currently_logged_in": true
