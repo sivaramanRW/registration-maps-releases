@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796712273,
+  "last_updated": 1796712286,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1004,14 +1004,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796712236,
           "expires_at": 1796713136
-        },
-        "DEMOPC:1756": {
-          "host": "DEMOPC",
-          "pid": 1756,
-          "tag": "Coimbatore/Kemmaarampalayam.",
-          "step": "Village Outline",
-          "started_at": 1796712272,
-          "expires_at": 1796713172
         }
       },
       "currently_logged_in": true
