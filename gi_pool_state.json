@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796704785,
+  "last_updated": 1796704797,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796704779,
+      "last_used": 1796704797,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -932,8 +932,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:24520": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 24520,
+          "tag": "village-map-of--coimbatore-madukkarai-thammagoundanpalayam",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796704797,
+          "expires_at": 1796705697
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
