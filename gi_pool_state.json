@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796712230,
+  "last_updated": 1796712236,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1004,14 +1004,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796711839,
           "expires_at": 1796712739
-        },
-        "DESKTOP-D37H4JB:7040": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 7040,
-          "tag": "Tiruppur/Nelali",
-          "step": "Village Outline",
-          "started_at": 1796712229,
-          "expires_at": 1796713129
         }
       },
       "currently_logged_in": true
