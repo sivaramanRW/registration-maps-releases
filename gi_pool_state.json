@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708826,
+  "last_updated": 1796708834,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796708579,
           "expires_at": 1796709479
-        },
-        "DEMOPC:11288": {
-          "host": "DEMOPC",
-          "pid": 11288,
-          "tag": "Coimbatore/Vellalur.",
-          "step": "Village Outline",
-          "started_at": 1796708825,
-          "expires_at": 1796709725
         }
       },
       "currently_logged_in": true
