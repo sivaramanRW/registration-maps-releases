@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796728678,
+  "last_updated": 1796728686,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796728228,
           "expires_at": 1796729128
-        },
-        "DESKTOP-D37H4JB:4076": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4076,
-          "tag": "Ramanathapuram/Mookkaiyur",
-          "step": "Village Outline",
-          "started_at": 1796728677,
-          "expires_at": 1796729577
         }
       },
       "currently_logged_in": true
