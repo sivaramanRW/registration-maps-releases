@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708331,
+  "last_updated": 1796708429,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -956,7 +956,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796708325,
+      "last_used": 1796708429,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -964,8 +964,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:12392": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 12392,
+          "tag": "Tiruppur/Kangayam",
+          "step": "Village Outline",
+          "started_at": 1796708429,
+          "expires_at": 1796709329
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
