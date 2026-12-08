@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796708125,
+  "last_updated": 1796708131,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,17 +964,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:4908": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4908,
-          "tag": "Tiruppur/Kadaiyur",
-          "step": "Village Outline",
-          "started_at": 1796708125,
-          "expires_at": 1796709025
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
