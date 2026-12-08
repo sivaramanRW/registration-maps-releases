@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796710976,
+  "last_updated": 1796710986,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -971,14 +971,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796710825,
           "expires_at": 1796711725
-        },
-        "sivaramans-llin:1643798": {
-          "host": "sivaramans-llin",
-          "pid": 1643798,
-          "tag": "Chengalpattu/Acharappakkam",
-          "step": "Village Outline",
-          "started_at": 1796710951,
-          "expires_at": 1796711851
         }
       },
       "currently_logged_in": true
