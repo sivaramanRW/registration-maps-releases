@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796725917,
+  "last_updated": 1796725924,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796725531,
           "expires_at": 1796726431
-        },
-        "DESKTOP-D37H4JB:7280": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 7280,
-          "tag": "Ramanathapuram/Kuthiraimozhi",
-          "step": "Village Outline",
-          "started_at": 1796725917,
-          "expires_at": 1796726817
         }
       },
       "currently_logged_in": true
