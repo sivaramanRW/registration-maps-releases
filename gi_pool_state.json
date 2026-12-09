@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796813440,
+  "last_updated": 1796813476,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -946,14 +946,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796813389,
           "expires_at": 1796814289
-        },
-        "DESKTOP-MG31BA3:21872": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 21872,
-          "tag": "Erode/Vemandampalayam (B)",
-          "step": "Village Outline",
-          "started_at": 1796813439,
-          "expires_at": 1796814339
         }
       },
       "currently_logged_in": true
