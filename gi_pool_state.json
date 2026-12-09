@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811400,
+  "last_updated": 1796811406,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810929,
           "expires_at": 1796811829
-        },
-        "DESKTOP-MG31BA3:25172": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 25172,
-          "tag": "Erode/Mottanam",
-          "step": "Village Outline",
-          "started_at": 1796811399,
-          "expires_at": 1796812299
         }
       },
       "currently_logged_in": true
