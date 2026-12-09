@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796801296,
+  "last_updated": 1796801380,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,30 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:294733": {
-          "host": "sivaramans-llin",
-          "pid": 294733,
-          "tag": "village-map-of--pudukkottai-kulathur-killukkottai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796800403,
-          "expires_at": 1796801303
-        },
-        "DESKTOP-2U0CMOH:24448": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 24448,
-          "tag": "village-map-of--chengalpattu-maduranthagam-keelapattu",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796800432,
-          "expires_at": 1796801332
-        },
-        "DESKTOP-2U0CMOH:12912": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 12912,
-          "tag": "village-map-of--chengalpattu-maduranthagam-keezvasalai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796800603,
-          "expires_at": 1796801503
-        },
         "sivaramans-llin:302083": {
           "host": "sivaramans-llin",
           "pid": 302083,
