@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796807366,
+  "last_updated": 1796807388,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796806312,
+      "last_used": 1796807385,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -933,13 +933,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:37596": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 37596,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796806312,
-          "expires_at": 1796807212
+        "DEMOPC:2664": {
+          "host": "DEMOPC",
+          "pid": 2664,
+          "tag": "Namakkal/Agrahara Manappalli",
+          "step": "Village Outline",
+          "started_at": 1796807385,
+          "expires_at": 1796808285
         }
       },
       "currently_logged_in": true
