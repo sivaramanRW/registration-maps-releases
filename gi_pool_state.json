@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796809361,
+  "last_updated": 1796809378,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -915,7 +915,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796809354,
+      "last_used": 1796809375,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -923,8 +923,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:13944": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 13944,
+          "tag": "Ramanathapuram/Ilanchemboor",
+          "step": "Village Outline",
+          "started_at": 1796809375,
+          "expires_at": 1796810275
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
