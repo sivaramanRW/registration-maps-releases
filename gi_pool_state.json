@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796799084,
+  "last_updated": 1796799107,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -995,14 +995,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796799047,
           "expires_at": 1796799947
-        },
-        "DESKTOP-D37H4JB:17100": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17100,
-          "tag": "Ramanathapuram/Neeravi",
-          "step": "Village Outline",
-          "started_at": 1796799096,
-          "expires_at": 1796799996
         }
       },
       "currently_logged_in": true
