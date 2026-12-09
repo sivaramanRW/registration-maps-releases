@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796798785,
+  "last_updated": 1796798768,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -996,17 +996,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-MG31BA3:17092": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 17092,
-          "tag": "Virudhunagar/Meloorduraisamypuram",
-          "step": "Village Outline",
-          "started_at": 1796798761,
-          "expires_at": 1796799661
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842436175": {
       "index": 53,
