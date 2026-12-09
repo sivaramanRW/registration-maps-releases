@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796812174,
+  "last_updated": 1796812181,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796812124,
           "expires_at": 1796813024
-        },
-        "DESKTOP-D37H4JB:21252": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 21252,
-          "tag": "Ramanathapuram/Keelasirupothu",
-          "step": "Village Outline",
-          "started_at": 1796812173,
-          "expires_at": 1796813073
         }
       },
       "currently_logged_in": true
