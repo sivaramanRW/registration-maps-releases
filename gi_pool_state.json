@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796803003,
+  "last_updated": 1796803009,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:15264": {
-          "host": "DEMOPC",
-          "pid": 15264,
-          "tag": "Namakkal/Kadachanallur",
-          "step": "Village Outline",
-          "started_at": 1796803002,
-          "expires_at": 1796803902
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
