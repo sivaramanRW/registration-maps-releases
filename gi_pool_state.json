@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796795484,
+  "last_updated": 1796795492,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796794913,
           "expires_at": 1796795813
-        },
-        "DESKTOP-D37H4JB:19660": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 19660,
-          "tag": "Ramanathapuram/K.Nedungulam",
-          "step": "Village Outline",
-          "started_at": 1796795483,
-          "expires_at": 1796796383
         }
       },
       "currently_logged_in": true
