@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796810880,
+  "last_updated": 1796810890,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810870,
           "expires_at": 1796811770
-        },
-        "DEMOPC:21496": {
-          "host": "DEMOPC",
-          "pid": 21496,
-          "tag": "Namakkal/Punjai Edaiyar Kelmugam",
-          "step": "Village Outline",
-          "started_at": 1796810880,
-          "expires_at": 1796811780
         }
       },
       "currently_logged_in": true
