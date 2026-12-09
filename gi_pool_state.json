@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796812533,
+  "last_updated": 1796812556,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -946,14 +946,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796812517,
           "expires_at": 1796813417
-        },
-        "DESKTOP-D37H4JB:18692": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 18692,
-          "tag": "Ramanathapuram/Keelathooval",
-          "step": "Village Outline",
-          "started_at": 1796812547,
-          "expires_at": 1796813447
         }
       },
       "currently_logged_in": true
