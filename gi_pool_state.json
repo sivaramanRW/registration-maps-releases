@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811026,
+  "last_updated": 1796811040,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:6052": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 6052,
-          "tag": "village-map-of--karur-manmangalam-achamapuram",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796810870,
-          "expires_at": 1796811770
-        },
         "sivaramans-llin:410958": {
           "host": "sivaramans-llin",
           "pid": 410958,
