@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796798958,
+  "last_updated": 1796798964,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1004,14 +1004,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796798721,
           "expires_at": 1796799621
-        },
-        "DESKTOP-MG31BA3:19992": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 19992,
-          "tag": "Virudhunagar/Mettupatti",
-          "step": "Village Outline",
-          "started_at": 1796798958,
-          "expires_at": 1796799858
         }
       },
       "currently_logged_in": true
