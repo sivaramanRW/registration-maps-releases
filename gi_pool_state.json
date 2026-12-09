@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796796992,
+  "last_updated": 1796797004,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796796427,
           "expires_at": 1796797327
-        },
-        "DESKTOP-MG31BA3:12208": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 12208,
-          "tag": "Virudhunagar/Cholapuram -2",
-          "step": "Village Outline",
-          "started_at": 1796796992,
-          "expires_at": 1796797892
         }
       },
       "currently_logged_in": true
