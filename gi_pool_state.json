@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796794049,
+  "last_updated": 1796794056,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -988,17 +988,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:6516": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 6516,
-          "tag": "Ramanathapuram/Abiramam",
-          "step": "Village Outline",
-          "started_at": 1796794048,
-          "expires_at": 1796794948
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842436175": {
       "index": 53,
