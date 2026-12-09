@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796794868,
+  "last_updated": 1796794859,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796794830,
           "expires_at": 1796795730
-        },
-        "DEMOPC:10352": {
-          "host": "DEMOPC",
-          "pid": 10352,
-          "tag": "Coimbatore/Kaniyur.",
-          "step": "Village Outline",
-          "started_at": 1796794850,
-          "expires_at": 1796795750
         },
         "DESKTOP-D37H4JB:14608": {
           "host": "DESKTOP-D37H4JB",
