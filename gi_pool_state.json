@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796794859,
+  "last_updated": 1796794875,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796794830,
           "expires_at": 1796795730
-        },
-        "DESKTOP-D37H4JB:14608": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 14608,
-          "tag": "Ramanathapuram/D.Punavasal",
-          "step": "Village Outline",
-          "started_at": 1796794867,
-          "expires_at": 1796795767
         }
       },
       "currently_logged_in": true
