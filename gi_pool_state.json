@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811929,
+  "last_updated": 1796811935,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796811914,
           "expires_at": 1796812814
-        },
-        "DEMOPC:7144": {
-          "host": "DEMOPC",
-          "pid": 7144,
-          "tag": "Namakkal/Valavathi Enam",
-          "step": "Village Outline",
-          "started_at": 1796811928,
-          "expires_at": 1796812828
         }
       },
       "currently_logged_in": true
