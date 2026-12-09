@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796799259,
+  "last_updated": 1796799264,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -987,14 +987,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796798721,
           "expires_at": 1796799621
-        },
-        "DESKTOP-MG31BA3:23796": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23796,
-          "tag": "village-map-of--tirunelveli-ambasamudram-esanamadam",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796799047,
-          "expires_at": 1796799947
         }
       },
       "currently_logged_in": true
