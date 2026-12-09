@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796808232,
+  "last_updated": 1796808267,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796808206,
           "expires_at": 1796809106
-        },
-        "DEMOPC:18040": {
-          "host": "DEMOPC",
-          "pid": 18040,
-          "tag": "Namakkal/Ariyur",
-          "step": "Village Outline",
-          "started_at": 1796808232,
-          "expires_at": 1796809132
         }
       },
       "currently_logged_in": true
