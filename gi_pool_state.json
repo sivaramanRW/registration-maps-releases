@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796798964,
+  "last_updated": 1796798986,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -941,14 +941,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:264191": {
-          "host": "sivaramans-llin",
-          "pid": 264191,
-          "tag": "village-map-of--pudukkottai-kulathur-visalur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796798107,
-          "expires_at": 1796799007
-        },
         "sivaramans-llin:271509": {
           "host": "sivaramans-llin",
           "pid": 271509,
