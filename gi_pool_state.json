@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796797777,
+  "last_updated": 1796797787,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,7 +948,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796797743,
+      "last_used": 1796797787,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -956,8 +956,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:19096": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 19096,
+          "tag": "Ramanathapuram/Mavilangai",
+          "step": "Village Outline",
+          "started_at": 1796797787,
+          "expires_at": 1796798687
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
