@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796810430,
+  "last_updated": 1796810446,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796810424,
+      "last_used": 1796810445,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -916,6 +916,14 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810421,
           "expires_at": 1796811321
+        },
+        "DESKTOP-MG31BA3:14568": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 14568,
+          "tag": "Erode/Karattupalayam (B)",
+          "step": "Village Outline",
+          "started_at": 1796810445,
+          "expires_at": 1796811345
         }
       },
       "currently_logged_in": true
