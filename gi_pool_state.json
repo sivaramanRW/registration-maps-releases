@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796806242,
+  "last_updated": 1796806286,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796805691,
           "expires_at": 1796806591
-        },
-        "DESKTOP-2U0CMOH:37596": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 37596,
-          "tag": "village-map-of--chengalpattu-maduranthagam-keezvasalai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796805660,
-          "expires_at": 1796806560
         }
       },
       "currently_logged_in": true
