@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796812832,
+  "last_updated": 1796812863,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796812810,
+      "last_used": 1796812862,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -908,8 +908,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:27348": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 27348,
+          "tag": "village-map-of--karur-manmangalam-achamapuram",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796812862,
+          "expires_at": 1796813762
+        }
+      },
+      "currently_logged_in": true
     },
     "9791652347": {
       "index": 50,
