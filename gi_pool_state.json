@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796793489,
+  "last_updated": 1796793494,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796792950,
           "expires_at": 1796793850
-        },
-        "DEMOPC:6664": {
-          "host": "DEMOPC",
-          "pid": 6664,
-          "tag": "Coimbatore/J.Krisnapuram.",
-          "step": "Village Outline",
-          "started_at": 1796793489,
-          "expires_at": 1796794389
         }
       },
       "currently_logged_in": true
