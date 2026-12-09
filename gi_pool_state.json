@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796799491,
+  "last_updated": 1796799514,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Village Outline",
           "started_at": 1796799489,
           "expires_at": 1796800389
-        },
-        "DESKTOP-D37H4JB:16424": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 16424,
-          "tag": "Ramanathapuram/Neeravikarisalkulam",
-          "step": "Village Outline",
-          "started_at": 1796799502,
-          "expires_at": 1796800402
         }
       },
       "currently_logged_in": true
