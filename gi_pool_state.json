@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796806313,
+  "last_updated": 1796806476,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:13092": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 13092,
-          "tag": "village-map-of--tiruchirappalli-musiri-ayyampalayam",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796805691,
-          "expires_at": 1796806591
-        },
         "DESKTOP-2U0CMOH:37596": {
           "host": "DESKTOP-2U0CMOH",
           "pid": 37596,
