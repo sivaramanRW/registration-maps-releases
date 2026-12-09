@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796816474,
+  "last_updated": 1796816509,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796815864,
           "expires_at": 1796816764
-        },
-        "DESKTOP-D37H4JB:9848": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 9848,
-          "tag": "Ramanathapuram/Puliyankudi",
-          "step": "Village Outline",
-          "started_at": 1796816473,
-          "expires_at": 1796817373
         }
       },
       "currently_logged_in": true
