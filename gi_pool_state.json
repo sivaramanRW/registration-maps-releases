@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796802353,
+  "last_updated": 1796802358,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -971,14 +971,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796801790,
           "expires_at": 1796802690
-        },
-        "DESKTOP-D37H4JB:22600": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 22600,
-          "tag": "Ramanathapuram/Villanendal",
-          "step": "Village Outline",
-          "started_at": 1796802352,
-          "expires_at": 1796803252
         }
       },
       "currently_logged_in": true
