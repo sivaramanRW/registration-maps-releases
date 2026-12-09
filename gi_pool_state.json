@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796810720,
+  "last_updated": 1796810730,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:1056": {
-          "host": "DEMOPC",
-          "pid": 1056,
-          "tag": "Namakkal/Pettapalayam",
-          "step": "Village Outline",
-          "started_at": 1796810691,
-          "expires_at": 1796811591
-        },
         "DESKTOP-MG31BA3:25364": {
           "host": "DESKTOP-MG31BA3",
           "pid": 25364,
