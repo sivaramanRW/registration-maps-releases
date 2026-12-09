@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796808623,
+  "last_updated": 1796808636,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796808412,
           "expires_at": 1796809312
-        },
-        "DESKTOP-D37H4JB:16196": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 16196,
-          "tag": "Ramanathapuram/Enathi",
-          "step": "Village Outline",
-          "started_at": 1796808623,
-          "expires_at": 1796809523
         }
       },
       "currently_logged_in": true
