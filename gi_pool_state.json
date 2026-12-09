@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796794598,
+  "last_updated": 1796794595,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:25272": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 25272,
-          "tag": "Virudhunagar/Ayyankolankondan-1",
-          "step": "Village Outline",
-          "started_at": 1796794579,
-          "expires_at": 1796795479
-        },
         "DEMOPC:12152": {
           "host": "DEMOPC",
           "pid": 12152,
