@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796805746,
+  "last_updated": 1796805752,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796805660,
           "expires_at": 1796806560
-        },
-        "DESKTOP-MG31BA3:13600": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 13600,
-          "tag": "Erode/Velakkathi (B)",
-          "step": "Village Outline",
-          "started_at": 1796805745,
-          "expires_at": 1796806645
         }
       },
       "currently_logged_in": true
