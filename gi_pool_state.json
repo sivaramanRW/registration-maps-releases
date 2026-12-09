@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796793538,
+  "last_updated": 1796793547,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796792950,
           "expires_at": 1796793850
-        },
-        "DEMOPC:21568": {
-          "host": "DEMOPC",
-          "pid": 21568,
-          "tag": "Coimbatore/Jallipatty",
-          "step": "Village Outline",
-          "started_at": 1796793540,
-          "expires_at": 1796794440
         }
       },
       "currently_logged_in": true
