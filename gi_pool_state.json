@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811044,
+  "last_updated": 1796811050,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810929,
           "expires_at": 1796811829
-        },
-        "DESKTOP-MG31BA3:18124": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 18124,
-          "tag": "Erode/Koshanam",
-          "step": "Village Outline",
-          "started_at": 1796811040,
-          "expires_at": 1796811940
         }
       },
       "currently_logged_in": true
