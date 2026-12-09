@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796794605,
+  "last_updated": 1796794622,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -971,7 +971,7 @@
       "index": 52,
       "mobile": "9912874653",
       "requests": [],
-      "last_used": 1796794569,
+      "last_used": 1796794619,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -979,8 +979,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-D37H4JB:15836": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 15836,
+          "tag": "Ramanathapuram/Ariyamangalam",
+          "step": "Village Outline",
+          "started_at": 1796794619,
+          "expires_at": 1796795519
+        }
+      },
+      "currently_logged_in": true
     },
     "9842436175": {
       "index": 53,
