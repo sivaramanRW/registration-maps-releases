@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796812195,
+  "last_updated": 1796812202,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796812124,
           "expires_at": 1796813024
-        },
-        "DESKTOP-MG31BA3:16924": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 16924,
-          "tag": "Erode/Pulavapalayam",
-          "step": "Village Outline",
-          "started_at": 1796812194,
-          "expires_at": 1796813094
         }
       },
       "currently_logged_in": true
