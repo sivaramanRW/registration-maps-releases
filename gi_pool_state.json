@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796798159,
+  "last_updated": 1796798168,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796798074,
           "expires_at": 1796798974
-        },
-        "DESKTOP-MG31BA3:23388": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 23388,
-          "tag": "Virudhunagar/Kovillur",
-          "step": "Village Outline",
-          "started_at": 1796798158,
-          "expires_at": 1796799058
         }
       },
       "currently_logged_in": true
