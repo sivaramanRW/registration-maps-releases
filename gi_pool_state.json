@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796792702,
+  "last_updated": 1796792879,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796790507,
+      "last_used": 1796792879,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -933,13 +933,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:12292": {
+        "DESKTOP-MG31BA3:3664": {
           "host": "DESKTOP-MG31BA3",
-          "pid": 12292,
-          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796790507,
-          "expires_at": 1796791407
+          "pid": 3664,
+          "tag": "Virudhunagar/Appaneri",
+          "step": "Village Outline",
+          "started_at": 1796792879,
+          "expires_at": 1796793779
         }
       },
       "currently_logged_in": true
