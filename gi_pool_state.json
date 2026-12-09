@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796801769,
+  "last_updated": 1796801775,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -971,14 +971,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796801674,
           "expires_at": 1796802574
-        },
-        "DESKTOP-D37H4JB:13400": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 13400,
-          "tag": "Ramanathapuram/Thavasikurichi",
-          "step": "Village Outline",
-          "started_at": 1796801769,
-          "expires_at": 1796802669
         }
       },
       "currently_logged_in": true
