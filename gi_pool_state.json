@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796795946,
+  "last_updated": 1796795952,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -947,17 +947,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:5948": {
-          "host": "DEMOPC",
-          "pid": 5948,
-          "tag": "Coimbatore/Malaipalayam.",
-          "step": "Village Outline",
-          "started_at": 1796795945,
-          "expires_at": 1796796845
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
