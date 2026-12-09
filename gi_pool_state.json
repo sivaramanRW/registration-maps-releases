@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796800758,
+  "last_updated": 1796800764,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796800676,
           "expires_at": 1796801576
-        },
-        "DESKTOP-D37H4JB:12380": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 12380,
-          "tag": "Ramanathapuram/Perunazhi",
-          "step": "Village Outline",
-          "started_at": 1796800757,
-          "expires_at": 1796801657
         }
       },
       "currently_logged_in": true
