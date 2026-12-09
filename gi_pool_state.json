@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811546,
+  "last_updated": 1796811552,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -956,17 +956,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:14500": {
-          "host": "DEMOPC",
-          "pid": 14500,
-          "tag": "Namakkal/Thipramahadevi Agraharam",
-          "step": "Village Outline",
-          "started_at": 1796811546,
-          "expires_at": 1796812446
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
