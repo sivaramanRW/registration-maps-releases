@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796795000,
+  "last_updated": 1796795006,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796794913,
           "expires_at": 1796795813
-        },
-        "DESKTOP-MG31BA3:24428": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 24428,
-          "tag": "Virudhunagar/Ayyankolankondan-2",
-          "step": "Village Outline",
-          "started_at": 1796794999,
-          "expires_at": 1796795899
         }
       },
       "currently_logged_in": true
