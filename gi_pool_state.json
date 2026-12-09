@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796800432,
+  "last_updated": 1796800579,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796800337,
+      "last_used": 1796800578,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,21 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:12264": {
+        "DESKTOP-D37H4JB:15256": {
           "host": "DESKTOP-D37H4JB",
-          "pid": 12264,
-          "tag": "Ramanathapuram/Neeravikarisalkulam",
+          "pid": 15256,
+          "tag": "Ramanathapuram/Periyanaikulam",
           "step": "Village Outline",
-          "started_at": 1796799489,
-          "expires_at": 1796800389
-        },
-        "DESKTOP-MG31BA3:18344": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 18344,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796799553,
-          "expires_at": 1796800453
+          "started_at": 1796800578,
+          "expires_at": 1796801478
         }
       },
       "currently_logged_in": true
