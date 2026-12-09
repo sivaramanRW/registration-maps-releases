@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796800361,
+  "last_updated": 1796800370,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,17 +940,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:9596": {
-          "host": "DEMOPC",
-          "pid": 9596,
-          "tag": "Coimbatore/Sencheripudur.",
-          "step": "Village Outline",
-          "started_at": 1796800360,
-          "expires_at": 1796801260
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
