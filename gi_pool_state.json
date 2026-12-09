@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796808636,
+  "last_updated": 1796808686,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796807495,
+      "last_used": 1796808685,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:374733": {
-          "host": "sivaramans-llin",
-          "pid": 374733,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796807495,
-          "expires_at": 1796808395
+        "DESKTOP-MG31BA3:18168": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 18168,
+          "tag": "Erode/Anchanoor",
+          "step": "Village Outline",
+          "started_at": 1796808685,
+          "expires_at": 1796809585
         }
       },
       "currently_logged_in": true
