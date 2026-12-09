@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796794977,
+  "last_updated": 1796794983,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796794913,
           "expires_at": 1796795813
-        },
-        "DESKTOP-D37H4JB:13052": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 13052,
-          "tag": "Ramanathapuram/D.Valasubbiramaniyapuram",
-          "step": "Village Outline",
-          "started_at": 1796794977,
-          "expires_at": 1796795877
         }
       },
       "currently_logged_in": true
