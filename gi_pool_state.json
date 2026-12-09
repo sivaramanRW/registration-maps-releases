@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811840,
+  "last_updated": 1796811845,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796811726,
           "expires_at": 1796812626
-        },
-        "DEMOPC:21960": {
-          "host": "DEMOPC",
-          "pid": 21960,
-          "tag": "Namakkal/Vadavathur",
-          "step": "Village Outline",
-          "started_at": 1796811839,
-          "expires_at": 1796812739
         }
       },
       "currently_logged_in": true
