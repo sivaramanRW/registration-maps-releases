@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796798804,
+  "last_updated": 1796798810,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -1004,14 +1004,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796798721,
           "expires_at": 1796799621
-        },
-        "DEMOPC:17468": {
-          "host": "DEMOPC",
-          "pid": 17468,
-          "tag": "Coimbatore/Pachapalayam.",
-          "step": "Village Outline",
-          "started_at": 1796798803,
-          "expires_at": 1796799703
         }
       },
       "currently_logged_in": true
