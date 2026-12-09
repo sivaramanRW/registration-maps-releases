@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796803267,
+  "last_updated": 1796803351,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796803229,
+      "last_used": 1796803350,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -932,8 +932,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:21764": {
+          "host": "DEMOPC",
+          "pid": 21764,
+          "tag": "Namakkal/Kokkarayanpettai",
+          "step": "Village Outline",
+          "started_at": 1796803350,
+          "expires_at": 1796804250
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
