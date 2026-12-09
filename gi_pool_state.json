@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796800180,
+  "last_updated": 1796800298,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -994,25 +994,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:264191": {
-          "host": "sivaramans-llin",
-          "pid": 264191,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796799084,
-          "expires_at": 1796799984
-        },
-        "sivaramans-llin:287646": {
-          "host": "sivaramans-llin",
-          "pid": 287646,
-          "tag": "village-map-of--pudukkottai-kulathur-chettipatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796799522,
-          "expires_at": 1796800422
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9966312458": {
       "index": 54,
