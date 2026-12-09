@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796817357,
+  "last_updated": 1796817363,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796816854,
           "expires_at": 1796817754
-        },
-        "DESKTOP-D37H4JB:8340": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8340,
-          "tag": "Ramanathapuram/Sithirankudi",
-          "step": "Village Outline",
-          "started_at": 1796817356,
-          "expires_at": 1796818256
         }
       },
       "currently_logged_in": true
