@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796809967,
+  "last_updated": 1796810011,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -915,7 +915,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796809948,
+      "last_used": 1796810010,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -923,8 +923,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:10604": {
+          "host": "DEMOPC",
+          "pid": 10604,
+          "tag": "Namakkal/Moorthinaickanpatty",
+          "step": "Village Outline",
+          "started_at": 1796810010,
+          "expires_at": 1796810910
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
