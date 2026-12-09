@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796806073,
+  "last_updated": 1796806096,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796805896,
+      "last_used": 1796806095,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -948,6 +948,14 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796805660,
           "expires_at": 1796806560
+        },
+        "DESKTOP-MG31BA3:15892": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 15892,
+          "tag": "Erode/Velampalayam (B)",
+          "step": "Village Outline",
+          "started_at": 1796806095,
+          "expires_at": 1796806995
         }
       },
       "currently_logged_in": true
