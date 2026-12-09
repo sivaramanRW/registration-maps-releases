@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796801084,
+  "last_updated": 1796801090,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796800863,
           "expires_at": 1796801763
-        },
-        "DEMOPC:13432": {
-          "host": "DEMOPC",
-          "pid": 13432,
-          "tag": "Coimbatore/Vadavalli.",
-          "step": "Village Outline",
-          "started_at": 1796801083,
-          "expires_at": 1796801983
         }
       },
       "currently_logged_in": true
