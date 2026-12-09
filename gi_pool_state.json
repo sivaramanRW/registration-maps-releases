@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796793696,
+  "last_updated": 1796793702,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796792950,
           "expires_at": 1796793850
-        },
-        "DEMOPC:21496": {
-          "host": "DEMOPC",
-          "pid": 21496,
-          "tag": "Coimbatore/Kadampadi.",
-          "step": "Village Outline",
-          "started_at": 1796793696,
-          "expires_at": 1796794596
         }
       },
       "currently_logged_in": true
