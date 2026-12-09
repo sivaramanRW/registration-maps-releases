@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796801206,
+  "last_updated": 1796801216,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796800863,
           "expires_at": 1796801763
-        },
-        "DEMOPC:21252": {
-          "host": "DEMOPC",
-          "pid": 21252,
-          "tag": "Coimbatore/Vadavedampatty.",
-          "step": "Village Outline",
-          "started_at": 1796801204,
-          "expires_at": 1796802104
         }
       },
       "currently_logged_in": true
