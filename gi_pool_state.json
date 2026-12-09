@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796797884,
+  "last_updated": 1796797908,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -957,14 +957,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:10016": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10016,
-          "tag": "Ramanathapuram/Melamudimannarkottai",
-          "step": "Village Outline",
-          "started_at": 1796797894,
-          "expires_at": 1796798794
-        },
         "DESKTOP-MG31BA3:25264": {
           "host": "DESKTOP-MG31BA3",
           "pid": 25264,
