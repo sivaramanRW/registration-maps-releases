@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796817026,
+  "last_updated": 1796817032,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796816854,
           "expires_at": 1796817754
-        },
-        "DESKTOP-D37H4JB:7928": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 7928,
-          "tag": "Ramanathapuram/Sathanur",
-          "step": "Village Outline",
-          "started_at": 1796817026,
-          "expires_at": 1796817926
         }
       },
       "currently_logged_in": true
