@@ -956,14 +956,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:11392": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 11392,
-          "tag": "Erode/Olalakoil",
-          "step": "Village Outline",
-          "started_at": 1796812050,
-          "expires_at": 1796812950
-        },
         "DEMOPC:16356": {
           "host": "DEMOPC",
           "pid": 16356,
