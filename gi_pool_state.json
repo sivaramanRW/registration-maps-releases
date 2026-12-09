@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796816283,
+  "last_updated": 1796816319,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796815864,
           "expires_at": 1796816764
-        },
-        "DESKTOP-D37H4JB:4920": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4920,
-          "tag": "Ramanathapuram/Posukudi",
-          "step": "Village Outline",
-          "started_at": 1796816283,
-          "expires_at": 1796817183
         }
       },
       "currently_logged_in": true
