@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796793219,
+  "last_updated": 1796793311,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796792502,
           "expires_at": 1796793402
-        },
-        "sivaramans-llin:128177": {
-          "host": "sivaramans-llin",
-          "pid": 128177,
-          "tag": "village-map-of--pudukkottai-illupur-visalur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796792986,
-          "expires_at": 1796793886
         }
       },
       "currently_logged_in": true
