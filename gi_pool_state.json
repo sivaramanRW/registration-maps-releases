@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796809197,
+  "last_updated": 1796809194,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796809045,
           "expires_at": 1796809945
-        },
-        "DESKTOP-MG31BA3:26200": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 26200,
-          "tag": "Erode/Chinnaaripalayam",
-          "step": "Village Outline",
-          "started_at": 1796809185,
-          "expires_at": 1796810085
         }
       },
       "currently_logged_in": true
