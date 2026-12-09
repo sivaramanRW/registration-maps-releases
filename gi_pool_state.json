@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796810508,
+  "last_updated": 1796810515,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810421,
           "expires_at": 1796811321
-        },
-        "DEMOPC:9004": {
-          "host": "DEMOPC",
-          "pid": 9004,
-          "tag": "Namakkal/Parali",
-          "step": "Village Outline",
-          "started_at": 1796810507,
-          "expires_at": 1796811407
         }
       },
       "currently_logged_in": true
