@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811078,
+  "last_updated": 1796811085,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810894,
           "expires_at": 1796811794
-        },
-        "DESKTOP-D37H4JB:10152": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10152,
-          "tag": "Ramanathapuram/Keelakulam",
-          "step": "Village Outline",
-          "started_at": 1796811077,
-          "expires_at": 1796811977
         }
       },
       "currently_logged_in": true
