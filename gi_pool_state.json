@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811555,
+  "last_updated": 1796811595,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,7 +939,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796811546,
+      "last_used": 1796811594,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -947,8 +947,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:12560": {
+          "host": "DEMOPC",
+          "pid": 12560,
+          "tag": "Namakkal/Thipramahadevi",
+          "step": "Village Outline",
+          "started_at": 1796811594,
+          "expires_at": 1796812494
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
