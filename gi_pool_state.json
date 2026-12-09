@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796815905,
+  "last_updated": 1796815939,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796815864,
           "expires_at": 1796816764
-        },
-        "DESKTOP-D37H4JB:10416": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10416,
-          "tag": "Ramanathapuram/Pooseri",
-          "step": "Village Outline",
-          "started_at": 1796815904,
-          "expires_at": 1796816804
         }
       },
       "currently_logged_in": true
