@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796799013,
+  "last_updated": 1796799031,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -987,14 +987,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796798721,
           "expires_at": 1796799621
-        },
-        "DEMOPC:12120": {
-          "host": "DEMOPC",
-          "pid": 12120,
-          "tag": "Coimbatore/Paduvampalli.",
-          "step": "Village Outline",
-          "started_at": 1796799016,
-          "expires_at": 1796799916
         }
       },
       "currently_logged_in": true
