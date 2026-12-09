@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796816747,
+  "last_updated": 1796816753,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796816503,
           "expires_at": 1796817403
-        },
-        "DESKTOP-D37H4JB:2160": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 2160,
-          "tag": "Ramanathapuram/Pulvoikulam",
-          "step": "Village Outline",
-          "started_at": 1796816747,
-          "expires_at": 1796817647
         }
       },
       "currently_logged_in": true
