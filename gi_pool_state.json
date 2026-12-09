@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796803241,
+  "last_updated": 1796803267,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -947,33 +947,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:294733": {
-          "host": "sivaramans-llin",
-          "pid": 294733,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796801628,
-          "expires_at": 1796802528
-        },
-        "DESKTOP-2U0CMOH:11412": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 11412,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796801790,
-          "expires_at": 1796802690
-        },
-        "sivaramans-llin:313897": {
-          "host": "sivaramans-llin",
-          "pid": 313897,
-          "tag": "village-map-of--pudukkottai-kulathur-puliyur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796802491,
-          "expires_at": 1796803391
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
