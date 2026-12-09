@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796800867,
+  "last_updated": 1796800872,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796800676,
           "expires_at": 1796801576
-        },
-        "DESKTOP-MG31BA3:17544": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 17544,
-          "tag": "Virudhunagar/Sammanthapuram",
-          "step": "Village Outline",
-          "started_at": 1796800866,
-          "expires_at": 1796801766
         }
       },
       "currently_logged_in": true
