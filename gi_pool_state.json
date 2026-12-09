@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796794094,
+  "last_updated": 1796794099,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,25 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:111898": {
-          "host": "sivaramans-llin",
-          "pid": 111898,
-          "tag": "village-map-of--pudukkottai-kulathur-veerakkudi",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796792502,
-          "expires_at": 1796793402
-        },
-        "sivaramans-llin:128177": {
-          "host": "sivaramans-llin",
-          "pid": 128177,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796793329,
-          "expires_at": 1796794229
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
