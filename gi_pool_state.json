@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796811147,
+  "last_updated": 1796811156,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810929,
           "expires_at": 1796811829
-        },
-        "DEMOPC:13704": {
-          "host": "DEMOPC",
-          "pid": 13704,
-          "tag": "Namakkal/Sarkar Valavanthi",
-          "step": "Village Outline",
-          "started_at": 1796811147,
-          "expires_at": 1796812047
         },
         "DESKTOP-MG31BA3:25160": {
           "host": "DESKTOP-MG31BA3",
