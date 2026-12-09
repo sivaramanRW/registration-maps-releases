@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796796061,
+  "last_updated": 1796796208,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -915,7 +915,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796796095,
+      "last_used": 1796796207,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -923,8 +923,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:19044": {
+          "host": "DEMOPC",
+          "pid": 19044,
+          "tag": "Coimbatore/Moppiripalayam.",
+          "step": "Village Outline",
+          "started_at": 1796796207,
+          "expires_at": 1796797107
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
