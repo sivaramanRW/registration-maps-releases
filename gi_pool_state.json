@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796793222,
+  "last_updated": 1796793219,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796792950,
           "expires_at": 1796793850
-        },
-        "DESKTOP-MG31BA3:19496": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 19496,
-          "tag": "Virudhunagar/Arasiyarpatti",
-          "step": "Village Outline",
-          "started_at": 1796793210,
-          "expires_at": 1796794110
         }
       },
       "currently_logged_in": true
