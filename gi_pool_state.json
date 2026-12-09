@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796812783,
+  "last_updated": 1796812789,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -961,14 +961,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796812220,
           "expires_at": 1796813120
-        },
-        "sivaramans-llin:433180": {
-          "host": "sivaramans-llin",
-          "pid": 433180,
-          "tag": "village-map-of--pudukkottai-kulathur-seemanur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796812377,
-          "expires_at": 1796813277
         }
       },
       "currently_logged_in": true
