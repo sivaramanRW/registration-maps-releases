@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796799807,
+  "last_updated": 1796799829,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796799553,
           "expires_at": 1796800453
-        },
-        "DESKTOP-D37H4JB:17424": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 17424,
-          "tag": "Ramanathapuram/P.Muthuramalingapuram",
-          "step": "Village Outline",
-          "started_at": 1796799820,
-          "expires_at": 1796800720
         }
       },
       "currently_logged_in": true
