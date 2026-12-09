@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796799170,
+  "last_updated": 1796799175,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -995,14 +995,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796799047,
           "expires_at": 1796799947
-        },
-        "DESKTOP-MG31BA3:15660": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 15660,
-          "tag": "Virudhunagar/Muthusamypuram",
-          "step": "Village Outline",
-          "started_at": 1796799169,
-          "expires_at": 1796800069
         }
       },
       "currently_logged_in": true
