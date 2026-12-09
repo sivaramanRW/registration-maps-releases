@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796810741,
+  "last_updated": 1796810746,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810720,
           "expires_at": 1796811620
-        },
-        "DEMOPC:15276": {
-          "host": "DEMOPC",
-          "pid": 15276,
-          "tag": "Namakkal/Pettapalayam",
-          "step": "Village Outline",
-          "started_at": 1796810740,
-          "expires_at": 1796811640
         }
       },
       "currently_logged_in": true
