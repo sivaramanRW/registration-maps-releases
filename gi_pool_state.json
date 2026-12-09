@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796810983,
+  "last_updated": 1796810988,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796810929,
           "expires_at": 1796811829
-        },
-        "DEMOPC:2440": {
-          "host": "DEMOPC",
-          "pid": 2440,
-          "tag": "Namakkal/Rasipalayam",
-          "step": "Village Outline",
-          "started_at": 1796810982,
-          "expires_at": 1796811882
         }
       },
       "currently_logged_in": true
