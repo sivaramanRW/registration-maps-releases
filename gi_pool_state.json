@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796925734,
+  "last_updated": 1796925739,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,17 +948,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:244706": {
-          "host": "sivaramans-llin",
-          "pid": 244706,
-          "tag": "Pudukkottai/Sothupallai",
-          "step": "Village Outline",
-          "started_at": 1796925733,
-          "expires_at": 1796926633
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
