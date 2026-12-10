@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796879776,
+  "last_updated": 1796879803,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796879682,
           "expires_at": 1796880582
-        },
-        "sivaramans-llin:3276900": {
-          "host": "sivaramans-llin",
-          "pid": 3276900,
-          "tag": "Pudukkottai/Poruvoi",
-          "step": "Village Outline",
-          "started_at": 1796879767,
-          "expires_at": 1796880667
         },
         "sivaramans-llin:3282187": {
           "host": "sivaramans-llin",
