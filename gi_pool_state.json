@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796874685,
+  "last_updated": 1796874873,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:78826": {
-          "host": "sivaramans-llin",
-          "pid": 78826,
-          "tag": "village-map-of--pudukkottai-kulathur-naanjur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796874179,
-          "expires_at": 1796875079
-        },
         "sivaramans-llin:90661": {
           "host": "sivaramans-llin",
           "pid": 90661,
