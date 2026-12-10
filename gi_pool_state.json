@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796907733,
+  "last_updated": 1796907740,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:109432": {
-          "host": "sivaramans-llin",
-          "pid": 109432,
-          "tag": "Pudukkottai/Kudumiyanmalai",
-          "step": "Village Outline",
-          "started_at": 1796907733,
-          "expires_at": 1796908633
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
