@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796880859,
+  "last_updated": 1796880864,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,14 +964,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796880486,
           "expires_at": 1796881386
-        },
-        "sivaramans-llin:1345342": {
-          "host": "sivaramans-llin",
-          "pid": 1345342,
-          "tag": "Pudukkottai/Thengathinnipatti",
-          "step": "Village Outline",
-          "started_at": 1796880858,
-          "expires_at": 1796881758
         }
       },
       "currently_logged_in": true
