@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796907361,
+  "last_updated": 1796907366,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:99275": {
-          "host": "sivaramans-llin",
-          "pid": 99275,
-          "tag": "Pudukkottai/Kadamparayapatti",
-          "step": "Village Outline",
-          "started_at": 1796907361,
-          "expires_at": 1796908261
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
