@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796899290,
+  "last_updated": 1796899294,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:364163": {
-          "host": "sivaramans-llin",
-          "pid": 364163,
-          "tag": "Pudukkottai/Pulavankadu",
-          "step": "Village Outline",
-          "started_at": 1796899286,
-          "expires_at": 1796900186
-        },
         "sivaramans-llin:375575": {
           "host": "sivaramans-llin",
           "pid": 375575,
