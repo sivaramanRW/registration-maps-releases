@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796904209,
+  "last_updated": 1796904481,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796903980,
           "expires_at": 1796904880
-        },
-        "sivaramans-llin:9682": {
-          "host": "sivaramans-llin",
-          "pid": 9682,
-          "tag": "village-map-of--pudukkottai-viralimalai-thennampadi",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796904208,
-          "expires_at": 1796905108
         }
       },
       "currently_logged_in": true
