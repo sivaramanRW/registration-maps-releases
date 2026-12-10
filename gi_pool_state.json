@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796888298,
+  "last_updated": 1796888305,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796888166,
           "expires_at": 1796889066
-        },
-        "sivaramans-llin:1564526": {
-          "host": "sivaramans-llin",
-          "pid": 1564526,
-          "tag": "Pudukkottai/Melur",
-          "step": "Village Outline",
-          "started_at": 1796888298,
-          "expires_at": 1796889198
         }
       },
       "currently_logged_in": true
