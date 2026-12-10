@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796879961,
+  "last_updated": 1796879996,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796879776,
           "expires_at": 1796880676
-        },
-        "sivaramans-llin:3640036": {
-          "host": "sivaramans-llin",
-          "pid": 3640036,
-          "tag": "Pudukkottai/Thennampadi",
-          "step": "Village Outline",
-          "started_at": 1796879961,
-          "expires_at": 1796880861
         }
       },
       "currently_logged_in": true
