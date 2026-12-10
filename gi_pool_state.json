@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796889551,
+  "last_updated": 1796889586,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796888973,
           "expires_at": 1796889873
-        },
-        "sivaramans-llin:4158": {
-          "host": "sivaramans-llin",
-          "pid": 4158,
-          "tag": "Pudukkottai/Uchchaani",
-          "step": "Village Outline",
-          "started_at": 1796889551,
-          "expires_at": 1796890451
         }
       },
       "currently_logged_in": true
