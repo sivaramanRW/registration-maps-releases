@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796905996,
+  "last_updated": 1796906002,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796905292,
           "expires_at": 1796906192
-        },
-        "sivaramans-llin:60478": {
-          "host": "sivaramans-llin",
-          "pid": 60478,
-          "tag": "Pudukkottai/Kilikkudi",
-          "step": "Village Outline",
-          "started_at": 1796905995,
-          "expires_at": 1796906895
         }
       },
       "currently_logged_in": true
