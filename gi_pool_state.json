@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796880741,
+  "last_updated": 1796880747,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796880486,
           "expires_at": 1796881386
-        },
-        "sivaramans-llin:1138674": {
-          "host": "sivaramans-llin",
-          "pid": 1138674,
-          "tag": "Pudukkottai/Kalgudi",
-          "step": "Village Outline",
-          "started_at": 1796880741,
-          "expires_at": 1796881641
         }
       },
       "currently_logged_in": true
