@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796900908,
+  "last_updated": 1796900914,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796900879,
           "expires_at": 1796901779
-        },
-        "sivaramans-llin:3719038": {
-          "host": "sivaramans-llin",
-          "pid": 3719038,
-          "tag": "Pudukkottai/Ichadi Ii Bit",
-          "step": "Village Outline",
-          "started_at": 1796900908,
-          "expires_at": 1796901808
         }
       },
       "currently_logged_in": true
