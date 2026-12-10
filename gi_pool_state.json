@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796884979,
+  "last_updated": 1796884985,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796884890,
           "expires_at": 1796885790
-        },
-        "sivaramans-llin:3348389": {
-          "host": "sivaramans-llin",
-          "pid": 3348389,
-          "tag": "Pudukkottai/Themmavur",
-          "step": "Village Outline",
-          "started_at": 1796884978,
-          "expires_at": 1796885878
         }
       },
       "currently_logged_in": true
