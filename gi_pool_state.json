@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796903980,
+  "last_updated": 1796904104,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796903701,
           "expires_at": 1796904601
-        },
-        "sivaramans-llin:1554133": {
-          "host": "sivaramans-llin",
-          "pid": 1554133,
-          "tag": "village-map-of--pudukkottai-viralimalai-theravur",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796903744,
-          "expires_at": 1796904644
         },
         "sivaramans-llin:2011382": {
           "host": "sivaramans-llin",
