@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796907059,
+  "last_updated": 1796907064,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796906982,
           "expires_at": 1796907882
-        },
-        "sivaramans-llin:90593": {
-          "host": "sivaramans-llin",
-          "pid": 90593,
-          "tag": "Pudukkottai/Parampur",
-          "step": "Village Outline",
-          "started_at": 1796907058,
-          "expires_at": 1796907958
         }
       },
       "currently_logged_in": true
