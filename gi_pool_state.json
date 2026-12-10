@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796899661,
+  "last_updated": 1796899668,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796899288,
           "expires_at": 1796900188
-        },
-        "sivaramans-llin:1220506": {
-          "host": "sivaramans-llin",
-          "pid": 1220506,
-          "tag": "Pudukkottai/Mangalathupatti",
-          "step": "Village Outline",
-          "started_at": 1796899661,
-          "expires_at": 1796900561
         }
       },
       "currently_logged_in": true
