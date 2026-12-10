@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796880564,
+  "last_updated": 1796880573,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796880486,
           "expires_at": 1796881386
-        },
-        "DEMOPC:18476": {
-          "host": "DEMOPC",
-          "pid": 18476,
-          "tag": "Namakkal/Kondichetty Patty",
-          "step": "Village Outline",
-          "started_at": 1796880566,
-          "expires_at": 1796881466
         },
         "sivaramans-llin:675973": {
           "host": "sivaramans-llin",
