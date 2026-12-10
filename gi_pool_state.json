@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796905364,
+  "last_updated": 1796905371,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796905292,
           "expires_at": 1796906192
-        },
-        "sivaramans-llin:42367": {
-          "host": "sivaramans-llin",
-          "pid": 42367,
-          "tag": "Pudukkottai/Perumanadu",
-          "step": "Village Outline",
-          "started_at": 1796905363,
-          "expires_at": 1796906263
         }
       },
       "currently_logged_in": true
