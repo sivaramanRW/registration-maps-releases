@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796904755,
+  "last_updated": 1796905274,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,25 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:2011382": {
-          "host": "sivaramans-llin",
-          "pid": 2011382,
-          "tag": "village-map-of--pudukkottai-viralimalai-meenaveli",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796903980,
-          "expires_at": 1796904880
-        },
-        "sivaramans-llin:9682": {
-          "host": "sivaramans-llin",
-          "pid": 9682,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796904499,
-          "expires_at": 1796905399
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
