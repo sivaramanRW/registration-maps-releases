@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796885783,
+  "last_updated": 1796885801,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:749476": {
-          "host": "sivaramans-llin",
-          "pid": 749476,
-          "tag": "Pudukkottai/Kalamavur",
-          "step": "Village Outline",
-          "started_at": 1796885766,
-          "expires_at": 1796886666
-        },
         "sivaramans-llin:772575": {
           "host": "sivaramans-llin",
           "pid": 772575,
