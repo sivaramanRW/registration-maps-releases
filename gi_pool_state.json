@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796925220,
+  "last_updated": 1796925226,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796925206,
           "expires_at": 1796926106
-        },
-        "sivaramans-llin:228539": {
-          "host": "sivaramans-llin",
-          "pid": 228539,
-          "tag": "Pudukkottai/Kovilur",
-          "step": "Village Outline",
-          "started_at": 1796925219,
-          "expires_at": 1796926119
         }
       },
       "currently_logged_in": true
