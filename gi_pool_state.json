@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796925739,
+  "last_updated": 1796926475,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796925330,
+      "last_used": 1796926474,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,29 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:227006": {
+        "sivaramans-llin:260381": {
           "host": "sivaramans-llin",
-          "pid": 227006,
-          "tag": "village-map-of--coimbatore-annur-keeranatham.",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796925206,
-          "expires_at": 1796926106
-        },
-        "sivaramans-llin:229817": {
-          "host": "sivaramans-llin",
-          "pid": 229817,
+          "pid": 260381,
           "tag": "village-map-of--coimbatore-sulur-arasur.",
           "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796925245,
-          "expires_at": 1796926145
-        },
-        "sivaramans-llin:232372": {
-          "host": "sivaramans-llin",
-          "pid": 232372,
-          "tag": "village-map-of--coimbatore-sulur-arasur.",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796925330,
-          "expires_at": 1796926230
+          "started_at": 1796926474,
+          "expires_at": 1796927374
         }
       },
       "currently_logged_in": true
