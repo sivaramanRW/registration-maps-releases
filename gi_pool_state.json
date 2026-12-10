@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796880961,
+  "last_updated": 1796880967,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796880486,
           "expires_at": 1796881386
-        },
-        "sivaramans-llin:1619597": {
-          "host": "sivaramans-llin",
-          "pid": 1619597,
-          "tag": "Pudukkottai/Kasavanur",
-          "step": "Village Outline",
-          "started_at": 1796880960,
-          "expires_at": 1796881860
         }
       },
       "currently_logged_in": true
