@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796886035,
+  "last_updated": 1796886070,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796885783,
           "expires_at": 1796886683
-        },
-        "sivaramans-llin:1299765": {
-          "host": "sivaramans-llin",
-          "pid": 1299765,
-          "tag": "Pudukkottai/Vengaivayal",
-          "step": "Village Outline",
-          "started_at": 1796886034,
-          "expires_at": 1796886934
         }
       },
       "currently_logged_in": true
