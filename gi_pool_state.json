@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796890256,
+  "last_updated": 1796890262,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:1534697": {
-          "host": "sivaramans-llin",
-          "pid": 1534697,
-          "tag": "Pudukkottai/Seerangampatti",
-          "step": "Village Outline",
-          "started_at": 1796890255,
-          "expires_at": 1796891155
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
