@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796934032,
+  "last_updated": 1796934101,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796934025,
+      "last_used": 1796934101,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -908,8 +908,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "sivaramans-llin:317325": {
+          "host": "sivaramans-llin",
+          "pid": 317325,
+          "tag": "Pudukkottai/Seerathakudi",
+          "step": "Village Outline",
+          "started_at": 1796934101,
+          "expires_at": 1796935001
+        }
+      },
+      "currently_logged_in": true
     },
     "9791652347": {
       "index": 50,
