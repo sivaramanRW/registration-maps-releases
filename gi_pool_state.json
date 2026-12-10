@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796895723,
+  "last_updated": 1796895758,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796895230,
           "expires_at": 1796896130
-        },
-        "sivaramans-llin:1316987": {
-          "host": "sivaramans-llin",
-          "pid": 1316987,
-          "tag": "Pudukkottai/Kavinadu West",
-          "step": "Village Outline",
-          "started_at": 1796895723,
-          "expires_at": 1796896623
         }
       },
       "currently_logged_in": true
