@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796875361,
+  "last_updated": 1796875835,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,25 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:78826": {
-          "host": "sivaramans-llin",
-          "pid": 78826,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796874896,
-          "expires_at": 1796875796
-        },
-        "sivaramans-llin:373519": {
-          "host": "sivaramans-llin",
-          "pid": 373519,
-          "tag": "village-map-of--pudukkottai-kulathur-ammachathiram",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796875062,
-          "expires_at": 1796875962
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
