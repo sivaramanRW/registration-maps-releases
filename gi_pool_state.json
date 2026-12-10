@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796897804,
+  "last_updated": 1796897816,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -946,14 +946,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796897686,
           "expires_at": 1796898586
-        },
-        "sivaramans-llin:1401001": {
-          "host": "sivaramans-llin",
-          "pid": 1401001,
-          "tag": "Pudukkottai/Puthambur",
-          "step": "Village Outline",
-          "started_at": 1796897803,
-          "expires_at": 1796898703
         }
       },
       "currently_logged_in": true
