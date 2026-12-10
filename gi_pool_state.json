@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796880763,
+  "last_updated": 1796880776,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796880486,
           "expires_at": 1796881386
-        },
-        "DEMOPC:20348": {
-          "host": "DEMOPC",
-          "pid": 20348,
-          "tag": "Namakkal/Lakkapuram",
-          "step": "Village Outline",
-          "started_at": 1796880763,
-          "expires_at": 1796881663
         }
       },
       "currently_logged_in": true
