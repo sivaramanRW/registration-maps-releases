@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796895275,
+  "last_updated": 1796895311,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796895230,
           "expires_at": 1796896130
-        },
-        "sivaramans-llin:465296": {
-          "host": "sivaramans-llin",
-          "pid": 465296,
-          "tag": "Pudukkottai/Sellukudi",
-          "step": "Village Outline",
-          "started_at": 1796895274,
-          "expires_at": 1796896174
         }
       },
       "currently_logged_in": true
