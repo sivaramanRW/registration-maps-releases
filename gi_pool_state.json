@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796898889,
+  "last_updated": 1796898895,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796898483,
           "expires_at": 1796899383
-        },
-        "sivaramans-llin:3676428": {
-          "host": "sivaramans-llin",
-          "pid": 3676428,
-          "tag": "Pudukkottai/Kulavaipatti",
-          "step": "Village Outline",
-          "started_at": 1796898888,
-          "expires_at": 1796899788
         }
       },
       "currently_logged_in": true
