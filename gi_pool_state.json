@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796896376,
+  "last_updated": 1796896384,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796896093,
           "expires_at": 1796896993
-        },
-        "sivaramans-llin:2616865": {
-          "host": "sivaramans-llin",
-          "pid": 2616865,
-          "tag": "Pudukkottai/Varappur",
-          "step": "Village Outline",
-          "started_at": 1796896376,
-          "expires_at": 1796897276
         }
       },
       "currently_logged_in": true
