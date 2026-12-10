@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796889348,
+  "last_updated": 1796889383,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796888973,
           "expires_at": 1796889873
-        },
-        "sivaramans-llin:3798483": {
-          "host": "sivaramans-llin",
-          "pid": 3798483,
-          "tag": "Pudukkottai/Maathur",
-          "step": "Village Outline",
-          "started_at": 1796889347,
-          "expires_at": 1796890247
         }
       },
       "currently_logged_in": true
