@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796898577,
+  "last_updated": 1796898584,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796898483,
           "expires_at": 1796899383
-        },
-        "sivaramans-llin:3039216": {
-          "host": "sivaramans-llin",
-          "pid": 3039216,
-          "tag": "Pudukkottai/Vannarapatti",
-          "step": "Village Outline",
-          "started_at": 1796898577,
-          "expires_at": 1796899477
         }
       },
       "currently_logged_in": true
