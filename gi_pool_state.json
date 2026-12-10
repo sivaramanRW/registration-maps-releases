@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796880687,
+  "last_updated": 1796880694,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796880486,
           "expires_at": 1796881386
-        },
-        "DEMOPC:3960": {
-          "host": "DEMOPC",
-          "pid": 3960,
-          "tag": "Namakkal/Konur",
-          "step": "Village Outline",
-          "started_at": 1796880686,
-          "expires_at": 1796881586
         }
       },
       "currently_logged_in": true
