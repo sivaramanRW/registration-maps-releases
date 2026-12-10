@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796886520,
+  "last_updated": 1796886555,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796885783,
           "expires_at": 1796886683
-        },
-        "sivaramans-llin:2294827": {
-          "host": "sivaramans-llin",
-          "pid": 2294827,
-          "tag": "Pudukkottai/Odukkur",
-          "step": "Village Outline",
-          "started_at": 1796886519,
-          "expires_at": 1796887419
         }
       },
       "currently_logged_in": true
