@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796878646,
+  "last_updated": 1796878643,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796878335,
           "expires_at": 1796879235
-        },
-        "sivaramans-llin:878400": {
-          "host": "sivaramans-llin",
-          "pid": 878400,
-          "tag": "Pudukkottai/Kathalur",
-          "step": "Village Outline",
-          "started_at": 1796878637,
-          "expires_at": 1796879537
         }
       },
       "currently_logged_in": true
