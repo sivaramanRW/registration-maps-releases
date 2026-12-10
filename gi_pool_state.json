@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796888547,
+  "last_updated": 1796888554,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796888166,
           "expires_at": 1796889066
-        },
-        "sivaramans-llin:2101432": {
-          "host": "sivaramans-llin",
-          "pid": 2101432,
-          "tag": "Pudukkottai/Kulathur",
-          "step": "Village Outline",
-          "started_at": 1796888546,
-          "expires_at": 1796889446
         }
       },
       "currently_logged_in": true
