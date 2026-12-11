@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796986844,
+  "last_updated": 1796986846,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:81646": {
-          "host": "sivaramans-llin",
-          "pid": 81646,
-          "tag": "Pudukkottai/Dhandalai",
-          "step": "Village Outline",
-          "started_at": 1796986838,
-          "expires_at": 1796987738
-        },
         "sivaramans-llin:81608": {
           "host": "sivaramans-llin",
           "pid": 81608,
