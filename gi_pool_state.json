@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796993446,
+  "last_updated": 1796993480,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796993303,
           "expires_at": 1796994203
-        },
-        "sivaramans-llin:172583": {
-          "host": "sivaramans-llin",
-          "pid": 172583,
-          "tag": "Pudukkottai/Vellayakavundanpatty",
-          "step": "Village Outline",
-          "started_at": 1796993445,
-          "expires_at": 1796994345
         }
       },
       "currently_logged_in": true
