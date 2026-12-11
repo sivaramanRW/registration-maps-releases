@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984965,
+  "last_updated": 1796984972,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -994,14 +994,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796984956,
           "expires_at": 1796985856
-        },
-        "sivaramans-llin:72096": {
-          "host": "sivaramans-llin",
-          "pid": 72096,
-          "tag": "Pudukkottai/Melasdanam",
-          "step": "Village Outline",
-          "started_at": 1796984964,
-          "expires_at": 1796985864
         }
       },
       "currently_logged_in": true
