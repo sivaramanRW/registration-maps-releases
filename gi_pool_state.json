@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991098,
+  "last_updated": 1796991100,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991064,
           "expires_at": 1796991964
-        },
-        "sivaramans-llin:140317": {
-          "host": "sivaramans-llin",
-          "pid": 140317,
-          "tag": "Pudukkottai/Nerinjikudi",
-          "step": "Village Outline",
-          "started_at": 1796991065,
-          "expires_at": 1796991965
         },
         "DEMOPC:19712": {
           "host": "DEMOPC",
