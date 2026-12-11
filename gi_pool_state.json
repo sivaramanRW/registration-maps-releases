@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796992711,
+  "last_updated": 1796992745,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991910,
           "expires_at": 1796992810
-        },
-        "sivaramans-llin:161084": {
-          "host": "sivaramans-llin",
-          "pid": 161084,
-          "tag": "Pudukkottai/Usilampatty",
-          "step": "Village Outline",
-          "started_at": 1796992711,
-          "expires_at": 1796993611
         }
       },
       "currently_logged_in": true
