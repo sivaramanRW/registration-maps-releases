@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796985171,
+  "last_updated": 1796985154,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -986,14 +986,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796984956,
           "expires_at": 1796985856
-        },
-        "sivaramans-llin:72759": {
-          "host": "sivaramans-llin",
-          "pid": 72759,
-          "tag": "Pudukkottai/Ravuthanvayal",
-          "step": "Village Outline",
-          "started_at": 1796985147,
-          "expires_at": 1796986047
         }
       },
       "currently_logged_in": true
