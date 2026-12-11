@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796980764,
+  "last_updated": 1796980777,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796980345,
           "expires_at": 1796981245
-        },
-        "DESKTOP-B9KG3R7:23836": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 23836,
-          "tag": "Madurai/Pottapanaiyur",
-          "step": "Village Outline",
-          "started_at": 1796980742,
-          "expires_at": 1796981642
         }
       },
       "currently_logged_in": true
