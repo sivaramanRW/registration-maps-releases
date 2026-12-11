@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991601,
+  "last_updated": 1796991623,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Village Outline",
           "started_at": 1796991571,
           "expires_at": 1796992471
-        },
-        "DESKTOP-D37H4JB:6112": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 6112,
-          "tag": "village-map-of--kanniyakumari-vilavamcode-arumanai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796991600,
-          "expires_at": 1796992500
         },
         "DESKTOP-D37H4JB:20336": {
           "host": "DESKTOP-D37H4JB",
