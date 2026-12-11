@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797018224,
+  "last_updated": 1797018258,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797017369,
           "expires_at": 1797018269
-        },
-        "sivaramans-llin:339570": {
-          "host": "sivaramans-llin",
-          "pid": 339570,
-          "tag": "Pudukkottai/Vellalavayal",
-          "step": "Village Outline",
-          "started_at": 1797018223,
-          "expires_at": 1797019123
         }
       },
       "currently_logged_in": true
