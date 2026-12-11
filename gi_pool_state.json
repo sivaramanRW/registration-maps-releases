@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990883,
+  "last_updated": 1796990870,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:19000": {
-          "host": "DEMOPC",
-          "pid": 19000,
-          "tag": "Namakkal/Chithamparapatty",
-          "step": "Village Outline",
-          "started_at": 1796990862,
-          "expires_at": 1796991762
-        },
         "DESKTOP-D37H4JB:13472": {
           "host": "DESKTOP-D37H4JB",
           "pid": 13472,
