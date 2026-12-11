@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991146,
+  "last_updated": 1796991133,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991064,
           "expires_at": 1796991964
-        },
-        "DEMOPC:19712": {
-          "host": "DEMOPC",
-          "pid": 19712,
-          "tag": "Namakkal/Devarayapuram",
-          "step": "Village Outline",
-          "started_at": 1796991097,
-          "expires_at": 1796991997
         },
         "sivaramans-llin:141010": {
           "host": "sivaramans-llin",
