@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796972862,
+  "last_updated": 1796972871,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:18436": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 18436,
-          "tag": "Erode/Athani",
-          "step": "Village Outline",
-          "started_at": 1796972865,
-          "expires_at": 1796973765
-        },
         "DESKTOP-B9KG3R7:10292": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 10292,
