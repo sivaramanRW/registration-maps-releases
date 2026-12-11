@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991476,
+  "last_updated": 1796991487,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "sivaramans-llin:145415": {
-          "host": "sivaramans-llin",
-          "pid": 145415,
-          "tag": "Pudukkottai/Melamelanilai",
-          "step": "Village Outline",
-          "started_at": 1796991452,
-          "expires_at": 1796992352
         }
       },
       "currently_logged_in": true
