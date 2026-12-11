@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796963747,
+  "last_updated": 1796963783,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796962987,
           "expires_at": 1796963887
-        },
-        "sivaramans-llin:376135": {
-          "host": "sivaramans-llin",
-          "pid": 376135,
-          "tag": "Pudukkottai/Mailankonpatti",
-          "step": "Village Outline",
-          "started_at": 1796963747,
-          "expires_at": 1796964647
         }
       },
       "currently_logged_in": true
