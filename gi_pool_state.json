@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796972273,
+  "last_updated": 1796972307,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796972058,
           "expires_at": 1796972958
-        },
-        "DESKTOP-MG31BA3:4716": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 4716,
-          "tag": "Erode/Ammapettai",
-          "step": "Village Outline",
-          "started_at": 1796972273,
-          "expires_at": 1796973173
         }
       },
       "currently_logged_in": true
