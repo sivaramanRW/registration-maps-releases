@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991623,
+  "last_updated": 1796991609,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "DEMOPC:16640": {
-          "host": "DEMOPC",
-          "pid": 16640,
-          "tag": "Namakkal/Gajakombai",
-          "step": "Village Outline",
-          "started_at": 1796991571,
-          "expires_at": 1796992471
         },
         "DESKTOP-D37H4JB:20336": {
           "host": "DESKTOP-D37H4JB",
