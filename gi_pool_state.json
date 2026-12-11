@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796989904,
+  "last_updated": 1796989893,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:9816": {
-          "host": "DEMOPC",
-          "pid": 9816,
-          "tag": "Namakkal/Akkiampatty",
-          "step": "Village Outline",
-          "started_at": 1796989857,
-          "expires_at": 1796990757
-        },
         "sivaramans-llin:125817": {
           "host": "sivaramans-llin",
           "pid": 125817,
