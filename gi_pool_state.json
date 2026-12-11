@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796973449,
+  "last_updated": 1796973483,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796972937,
           "expires_at": 1796973837
-        },
-        "DESKTOP-B9KG3R7:17800": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 17800,
-          "tag": "Madurai/Narasingam Bit 2",
-          "step": "Village Outline",
-          "started_at": 1796973448,
-          "expires_at": 1796974348
         }
       },
       "currently_logged_in": true
