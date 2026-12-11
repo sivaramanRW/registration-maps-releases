@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990253,
+  "last_updated": 1796990261,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796990053,
           "expires_at": 1796990953
-        },
-        "sivaramans-llin:132679": {
-          "host": "sivaramans-llin",
-          "pid": 132679,
-          "tag": "Pudukkottai/Maravamadurai",
-          "step": "Village Outline",
-          "started_at": 1796990226,
-          "expires_at": 1796991126
         },
         "DEMOPC:5896": {
           "host": "DEMOPC",
