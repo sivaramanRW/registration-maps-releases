@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796964420,
+  "last_updated": 1796964425,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796963846,
           "expires_at": 1796964746
-        },
-        "DESKTOP-MG31BA3:20356": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 20356,
-          "tag": "Erode/Ammapettai",
-          "step": "Village Outline",
-          "started_at": 1796964419,
-          "expires_at": 1796965319
         }
       },
       "currently_logged_in": true
