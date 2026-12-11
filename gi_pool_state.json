@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796967248,
+  "last_updated": 1796967271,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:12456": {
-          "host": "DEMOPC",
-          "pid": 12456,
-          "tag": "Namakkal/Kothamangalam",
-          "step": "Village Outline",
-          "started_at": 1796967236,
-          "expires_at": 1796968136
-        },
         "DESKTOP-B9KG3R7:5972": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 5972,
