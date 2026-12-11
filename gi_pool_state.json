@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984596,
+  "last_updated": 1796984608,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -986,14 +986,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796984429,
           "expires_at": 1796985329
-        },
-        "sivaramans-llin:70200": {
-          "host": "sivaramans-llin",
-          "pid": 70200,
-          "tag": "Pudukkottai/Kadaidaiyathur",
-          "step": "Village Outline",
-          "started_at": 1796984596,
-          "expires_at": 1796985496
         }
       },
       "currently_logged_in": true
