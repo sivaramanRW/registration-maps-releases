@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796982571,
+  "last_updated": 1796982604,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796982154,
           "expires_at": 1796983054
-        },
-        "DEMOPC:9560": {
-          "host": "DEMOPC",
-          "pid": 9560,
-          "tag": "Namakkal/Pillikalpalayam",
-          "step": "Village Outline",
-          "started_at": 1796982568,
-          "expires_at": 1796983468
         }
       },
       "currently_logged_in": true
