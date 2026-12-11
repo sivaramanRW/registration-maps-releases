@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796995713,
+  "last_updated": 1796995725,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796995679,
+      "last_used": 1796995725,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -908,8 +908,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "sivaramans-llin:196236": {
+          "host": "sivaramans-llin",
+          "pid": 196236,
+          "tag": "Pudukkottai/Mekkinippatti",
+          "step": "Village Outline",
+          "started_at": 1796995725,
+          "expires_at": 1796996625
+        }
+      },
+      "currently_logged_in": true
     },
     "9791652347": {
       "index": 50,
