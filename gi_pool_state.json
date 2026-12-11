@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796967286,
+  "last_updated": 1796967283,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:5972": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 5972,
-          "tag": "Madurai/Karseri",
-          "step": "Village Outline",
-          "started_at": 1796967247,
-          "expires_at": 1796968147
-        },
         "DEMOPC:7400": {
           "host": "DEMOPC",
           "pid": 7400,
