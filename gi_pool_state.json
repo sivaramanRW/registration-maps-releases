@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796989765,
+  "last_updated": 1796989778,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -971,14 +971,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796989477,
           "expires_at": 1796990377
-        },
-        "sivaramans-llin:125489": {
-          "host": "sivaramans-llin",
-          "pid": 125489,
-          "tag": "Pudukkottai/Vadakupatti",
-          "step": "Village Outline",
-          "started_at": 1796989743,
-          "expires_at": 1796990643
         }
       },
       "currently_logged_in": true
