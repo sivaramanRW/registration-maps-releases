@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983839,
+  "last_updated": 1796983845,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983635,
           "expires_at": 1796984535
-        },
-        "sivaramans-llin:64635": {
-          "host": "sivaramans-llin",
-          "pid": 64635,
-          "tag": "Pudukkottai/Keelapappanur",
-          "step": "Village Outline",
-          "started_at": 1796983839,
-          "expires_at": 1796984739
         }
       },
       "currently_logged_in": true
