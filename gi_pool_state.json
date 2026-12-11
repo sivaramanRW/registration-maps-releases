@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796980798,
+  "last_updated": 1796980808,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796980345,
           "expires_at": 1796981245
-        },
-        "sivaramans-llin:70495": {
-          "host": "sivaramans-llin",
-          "pid": 70495,
-          "tag": "Pudukkottai/Enathi",
-          "step": "Village Outline",
-          "started_at": 1796980801,
-          "expires_at": 1796981701
         },
         "DESKTOP-B9KG3R7:19948": {
           "host": "DESKTOP-B9KG3R7",
