@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983675,
+  "last_updated": 1796983683,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983072,
           "expires_at": 1796983972
-        },
-        "DESKTOP-MG31BA3:4460": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 4460,
-          "tag": "Erode/Thalavadi",
-          "step": "Village Outline",
-          "started_at": 1796983648,
-          "expires_at": 1796984548
         },
         "DESKTOP-B9KG3R7:21916": {
           "host": "DESKTOP-B9KG3R7",
