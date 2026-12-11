@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984810,
+  "last_updated": 1796984816,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -986,14 +986,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796984429,
           "expires_at": 1796985329
-        },
-        "sivaramans-llin:71548": {
-          "host": "sivaramans-llin",
-          "pid": 71548,
-          "tag": "Pudukkottai/Nilaiyur",
-          "step": "Village Outline",
-          "started_at": 1796984810,
-          "expires_at": 1796985710
         }
       },
       "currently_logged_in": true
