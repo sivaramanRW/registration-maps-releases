@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990458,
+  "last_updated": 1796990469,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796990275,
           "expires_at": 1796991175
-        },
-        "sivaramans-llin:134926": {
-          "host": "sivaramans-llin",
-          "pid": 134926,
-          "tag": "Pudukkottai/Konaiur",
-          "step": "Village Outline",
-          "started_at": 1796990434,
-          "expires_at": 1796991334
         },
         "DEMOPC:5516": {
           "host": "DEMOPC",
