@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796987012,
+  "last_updated": 1796987018,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796986843,
           "expires_at": 1796987743
-        },
-        "sivaramans-llin:82602": {
-          "host": "sivaramans-llin",
-          "pid": 82602,
-          "tag": "Pudukkottai/Bramnavayal",
-          "step": "Village Outline",
-          "started_at": 1796987012,
-          "expires_at": 1796987912
         }
       },
       "currently_logged_in": true
