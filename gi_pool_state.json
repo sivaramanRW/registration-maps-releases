@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796986795,
+  "last_updated": 1796986816,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,25 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:9680": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 9680,
-          "tag": "village-map-of--dharmapuri-palacode-botthalahalli",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796985414,
-          "expires_at": 1796986314
-        },
-        "sivaramans-llin:77874": {
-          "host": "sivaramans-llin",
-          "pid": 77874,
-          "tag": "village-map-of--pudukkottai-viralimalai-nammanpatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796986037,
-          "expires_at": 1796986937
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
