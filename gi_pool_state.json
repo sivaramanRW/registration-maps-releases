@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991329,
+  "last_updated": 1796991364,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "DESKTOP-D37H4JB:7236": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 7236,
-          "tag": "Ramanathapuram/Machur",
-          "step": "Village Outline",
-          "started_at": 1796991329,
-          "expires_at": 1796992229
         },
         "DEMOPC:4032": {
           "host": "DEMOPC",
