@@ -948,14 +948,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796967448,
           "expires_at": 1796968348
-        },
-        "sivaramans-llin:399477": {
-          "host": "sivaramans-llin",
-          "pid": 399477,
-          "tag": "Pudukkottai/Karambakkudi",
-          "step": "Village Outline",
-          "started_at": 1796967759,
-          "expires_at": 1796968659
         }
       },
       "currently_logged_in": true
