@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984437,
+  "last_updated": 1796984444,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -994,14 +994,6 @@
           "step": "Village Outline",
           "started_at": 1796984438,
           "expires_at": 1796985338
-        },
-        "sivaramans-llin:69211": {
-          "host": "sivaramans-llin",
-          "pid": 69211,
-          "tag": "Pudukkottai/Manjakudi",
-          "step": "Village Outline",
-          "started_at": 1796984434,
-          "expires_at": 1796985334
         }
       },
       "currently_logged_in": true
