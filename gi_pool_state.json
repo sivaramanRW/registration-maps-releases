@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796965616,
+  "last_updated": 1796965622,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796965450,
           "expires_at": 1796966350
-        },
-        "sivaramans-llin:391479": {
-          "host": "sivaramans-llin",
-          "pid": 391479,
-          "tag": "Pudukkottai/Karuppattippatti",
-          "step": "Village Outline",
-          "started_at": 1796965615,
-          "expires_at": 1796966515
         }
       },
       "currently_logged_in": true
