@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984289,
+  "last_updated": 1796984296,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -987,14 +987,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796984301,
           "expires_at": 1796985201
-        },
-        "DEMOPC:9864": {
-          "host": "DEMOPC",
-          "pid": 9864,
-          "tag": "Namakkal/Serukkalai",
-          "step": "Village Outline",
-          "started_at": 1796984289,
-          "expires_at": 1796985189
         }
       },
       "currently_logged_in": true
