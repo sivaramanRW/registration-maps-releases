@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983787,
+  "last_updated": 1796983795,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -979,17 +979,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:10588": {
-          "host": "DEMOPC",
-          "pid": 10588,
-          "tag": "Namakkal/Sarkar Konthalam",
-          "step": "Village Outline",
-          "started_at": 1796983787,
-          "expires_at": 1796984687
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842436175": {
       "index": 53,
