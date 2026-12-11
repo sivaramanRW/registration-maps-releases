@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796974142,
+  "last_updated": 1796974176,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:23176": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 23176,
-          "tag": "Madurai/Ovalur",
-          "step": "Village Outline",
-          "started_at": 1796974141,
-          "expires_at": 1796975041
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
