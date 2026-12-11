@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797022183,
+  "last_updated": 1797022217,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797022006,
           "expires_at": 1797022906
-        },
-        "sivaramans-llin:366025": {
-          "host": "sivaramans-llin",
-          "pid": 366025,
-          "tag": "Pudukkottai/Muthuvalarkudi",
-          "step": "Village Outline",
-          "started_at": 1797022182,
-          "expires_at": 1797023082
         }
       },
       "currently_logged_in": true
