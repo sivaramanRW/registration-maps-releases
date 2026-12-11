@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983799,
+  "last_updated": 1796983805,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983635,
           "expires_at": 1796984535
-        },
-        "sivaramans-llin:64350": {
-          "host": "sivaramans-llin",
-          "pid": 64350,
-          "tag": "Pudukkottai/Perumaruthur",
-          "step": "Village Outline",
-          "started_at": 1796983798,
-          "expires_at": 1796984698
         }
       },
       "currently_logged_in": true
