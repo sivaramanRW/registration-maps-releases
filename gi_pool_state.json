@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796985678,
+  "last_updated": 1796985698,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796985414,
           "expires_at": 1796986314
-        },
-        "sivaramans-llin:75551": {
-          "host": "sivaramans-llin",
-          "pid": 75551,
-          "tag": "Pudukkottai/Pettivayal",
-          "step": "Village Outline",
-          "started_at": 1796985664,
-          "expires_at": 1796986564
         }
       },
       "currently_logged_in": true
