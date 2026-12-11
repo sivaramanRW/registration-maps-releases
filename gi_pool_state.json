@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983426,
+  "last_updated": 1796983433,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,17 +955,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:59798": {
-          "host": "sivaramans-llin",
-          "pid": 59798,
-          "tag": "Pudukkottai/Vettivayal",
-          "step": "Village Outline",
-          "started_at": 1796983426,
-          "expires_at": 1796984326
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
