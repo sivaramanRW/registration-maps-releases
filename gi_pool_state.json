@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990495,
+  "last_updated": 1796990493,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796990275,
           "expires_at": 1796991175
-        },
-        "DEMOPC:5516": {
-          "host": "DEMOPC",
-          "pid": 5516,
-          "tag": "Namakkal/Bodinaickenpatty",
-          "step": "Village Outline",
-          "started_at": 1796990457,
-          "expires_at": 1796991357
         },
         "DESKTOP-D37H4JB:14120": {
           "host": "DESKTOP-D37H4JB",
