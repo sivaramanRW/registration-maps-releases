@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796966279,
+  "last_updated": 1796966273,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:20636": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 20636,
-          "tag": "Madurai/Kalikappan Bit 1",
-          "step": "Village Outline",
-          "started_at": 1796966238,
-          "expires_at": 1796967138
-        },
         "DEMOPC:6604": {
           "host": "DEMOPC",
           "pid": 6604,
