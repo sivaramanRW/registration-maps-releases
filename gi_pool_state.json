@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796982165,
+  "last_updated": 1796982186,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796982058,
           "expires_at": 1796982958
-        },
-        "DEMOPC:18272": {
-          "host": "DEMOPC",
-          "pid": 18272,
-          "tag": "Namakkal/Perunkurichi",
-          "step": "Village Outline",
-          "started_at": 1796982150,
-          "expires_at": 1796983050
         },
         "DESKTOP-MG31BA3:8100": {
           "host": "DESKTOP-MG31BA3",
