@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797017938,
+  "last_updated": 1797017973,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797017369,
           "expires_at": 1797018269
-        },
-        "sivaramans-llin:338176": {
-          "host": "sivaramans-llin",
-          "pid": 338176,
-          "tag": "Pudukkottai/Thunsanur",
-          "step": "Village Outline",
-          "started_at": 1797017938,
-          "expires_at": 1797018838
         }
       },
       "currently_logged_in": true
