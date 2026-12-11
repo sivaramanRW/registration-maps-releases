@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983491,
+  "last_updated": 1796983503,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983072,
           "expires_at": 1796983972
-        },
-        "DESKTOP-B9KG3R7:12220": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 12220,
-          "tag": "Madurai/Uththangudi",
-          "step": "Village Outline",
-          "started_at": 1796983468,
-          "expires_at": 1796984368
         }
       },
       "currently_logged_in": true
