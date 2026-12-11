@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984279,
+  "last_updated": 1796984285,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -979,17 +979,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:23540": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 23540,
-          "tag": "Ramanathapuram/Keelapanaiyur",
-          "step": "Village Outline",
-          "started_at": 1796984279,
-          "expires_at": 1796985179
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842436175": {
       "index": 53,
