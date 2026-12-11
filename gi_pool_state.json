@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984080,
+  "last_updated": 1796984089,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -987,17 +987,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DEMOPC:14908": {
-          "host": "DEMOPC",
-          "pid": 14908,
-          "tag": "Namakkal/Seerappalli",
-          "step": "Village Outline",
-          "started_at": 1796984080,
-          "expires_at": 1796984980
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9842436175": {
       "index": 53,
