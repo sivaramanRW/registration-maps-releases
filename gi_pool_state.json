@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990053,
+  "last_updated": 1796990060,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:129434": {
-          "host": "sivaramans-llin",
-          "pid": 129434,
-          "tag": "Pudukkottai/Maravamadurai",
-          "step": "Village Outline",
-          "started_at": 1796990026,
-          "expires_at": 1796990926
-        },
         "DESKTOP-D37H4JB:19340": {
           "host": "DESKTOP-D37H4JB",
           "pid": 19340,
