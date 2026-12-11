@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983523,
+  "last_updated": 1796983546,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -962,16 +962,25 @@
       "index": 52,
       "mobile": "9912874653",
       "requests": [],
-      "last_used": 1796812813,
+      "last_used": 1796983546,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-09",
+      "today_date": "2026-12-11",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:13564": {
+          "host": "DEMOPC",
+          "pid": 13564,
+          "tag": "Namakkal/Punjaiedaiyar Melmugam",
+          "step": "Village Outline",
+          "started_at": 1796983546,
+          "expires_at": 1796984446
+        }
+      },
+      "currently_logged_in": true
     },
     "9842436175": {
       "index": 53,
