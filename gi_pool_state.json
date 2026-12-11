@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991452,
+  "last_updated": 1796991474,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "DESKTOP-D37H4JB:8220": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8220,
-          "tag": "village-map-of--dharmapuri-palacode-botthalahalli",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796991450,
-          "expires_at": 1796992350
         },
         "DEMOPC:19428": {
           "host": "DEMOPC",
