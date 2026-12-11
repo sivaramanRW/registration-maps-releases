@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797012830,
+  "last_updated": 1797012864,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797012740,
           "expires_at": 1797013640
-        },
-        "sivaramans-llin:311739": {
-          "host": "sivaramans-llin",
-          "pid": 311739,
-          "tag": "Pudukkottai/Veelimangalam",
-          "step": "Village Outline",
-          "started_at": 1797012829,
-          "expires_at": 1797013729
         }
       },
       "currently_logged_in": true
