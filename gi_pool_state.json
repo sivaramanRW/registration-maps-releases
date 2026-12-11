@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991408,
+  "last_updated": 1796991413,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Village Outline",
           "started_at": 1796991359,
           "expires_at": 1796992259
-        },
-        "DESKTOP-D37H4JB:10384": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 10384,
-          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796991390,
-          "expires_at": 1796992290
         }
       },
       "currently_logged_in": true
