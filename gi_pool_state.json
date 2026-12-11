@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981841,
+  "last_updated": 1796981852,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796981394,
           "expires_at": 1796982294
-        },
-        "DESKTOP-B9KG3R7:1036": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 1036,
-          "tag": "Madurai/Senkottai",
-          "step": "Village Outline",
-          "started_at": 1796981817,
-          "expires_at": 1796982717
         }
       },
       "currently_logged_in": true
