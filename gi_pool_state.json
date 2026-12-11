@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796989911,
+  "last_updated": 1796989939,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:23984": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 23984,
-          "tag": "Ramanathapuram/Kiliyur",
-          "step": "Village Outline",
-          "started_at": 1796989904,
-          "expires_at": 1796990804
-        },
         "sivaramans-llin:127496": {
           "host": "sivaramans-llin",
           "pid": 127496,
