@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796982000,
+  "last_updated": 1796982008,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796981393,
           "expires_at": 1796982293
-        },
-        "DESKTOP-B9KG3R7:8040": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 8040,
-          "tag": "Madurai/Sithakkur",
-          "step": "Village Outline",
-          "started_at": 1796982000,
-          "expires_at": 1796982900
         }
       },
       "currently_logged_in": true
