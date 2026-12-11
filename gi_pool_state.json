@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991262,
+  "last_updated": 1796991250,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "DEMOPC:22408": {
-          "host": "DEMOPC",
-          "pid": 22408,
-          "tag": "Namakkal/Erumapatti",
-          "step": "Village Outline",
-          "started_at": 1796991210,
-          "expires_at": 1796992110
         },
         "sivaramans-llin:142615": {
           "host": "sivaramans-llin",
