@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797010552,
+  "last_updated": 1797010561,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1797010517,
+      "last_used": 1797010560,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -908,8 +908,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "sivaramans-llin:301477": {
+          "host": "sivaramans-llin",
+          "pid": 301477,
+          "tag": "Pudukkottai/Narasingapuram",
+          "step": "Village Outline",
+          "started_at": 1797010560,
+          "expires_at": 1797011460
+        }
+      },
+      "currently_logged_in": true
     },
     "9791652347": {
       "index": 50,
