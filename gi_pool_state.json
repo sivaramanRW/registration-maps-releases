@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796972941,
+  "last_updated": 1796972946,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796972937,
           "expires_at": 1796973837
-        },
-        "DESKTOP-B9KG3R7:13392": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 13392,
-          "tag": "Madurai/Melamadai Bit 1",
-          "step": "Village Outline",
-          "started_at": 1796972940,
-          "expires_at": 1796973840
         }
       },
       "currently_logged_in": true
