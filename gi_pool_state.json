@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796980423,
+  "last_updated": 1796980422,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -968,6 +968,14 @@
           "host": "sivaramans-llin",
           "pid": 65914,
           "tag": "Pudukkottai/Karakkottai",
+          "step": "Village Outline",
+          "started_at": 1796980422,
+          "expires_at": 1796981322
+        },
+        "DESKTOP-B9KG3R7:26244": {
+          "host": "DESKTOP-B9KG3R7",
+          "pid": 26244,
+          "tag": "Madurai/Perakkur",
           "step": "Village Outline",
           "started_at": 1796980422,
           "expires_at": 1796981322
