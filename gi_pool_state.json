@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796987146,
+  "last_updated": 1796987152,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796986843,
           "expires_at": 1796987743
-        },
-        "sivaramans-llin:83251": {
-          "host": "sivaramans-llin",
-          "pid": 83251,
-          "tag": "Pudukkottai/Subramaniyapuram",
-          "step": "Village Outline",
-          "started_at": 1796987146,
-          "expires_at": 1796988046
         }
       },
       "currently_logged_in": true
