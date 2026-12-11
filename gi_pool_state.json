@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981115,
+  "last_updated": 1796981122,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,7 +924,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796981107,
+      "last_used": 1796981116,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -932,8 +932,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DEMOPC:10580": {
+          "host": "DEMOPC",
+          "pid": 10580,
+          "tag": "Namakkal/Mitta Kunnathur",
+          "step": "Village Outline",
+          "started_at": 1796981116,
+          "expires_at": 1796982016
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
