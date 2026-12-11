@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796969279,
+  "last_updated": 1796969290,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -947,17 +947,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:405152": {
-          "host": "sivaramans-llin",
-          "pid": 405152,
-          "tag": "Pudukkottai/Mankottai",
-          "step": "Village Outline",
-          "started_at": 1796969278,
-          "expires_at": 1796970178
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
