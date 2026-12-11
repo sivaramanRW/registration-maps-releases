@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797007144,
+  "last_updated": 1797007183,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:265624": {
-          "host": "sivaramans-llin",
-          "pid": 265624,
-          "tag": "Pudukkottai/Velvarai",
-          "step": "Village Outline",
-          "started_at": 1797007143,
-          "expires_at": 1797008043
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
