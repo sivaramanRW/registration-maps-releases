@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991284,
+  "last_updated": 1796991310,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -915,7 +915,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796991283,
+      "last_used": 1796991309,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -947,6 +947,14 @@
           "step": "Village Outline",
           "started_at": 1796991283,
           "expires_at": 1796992183
+        },
+        "DESKTOP-D37H4JB:4304": {
+          "host": "DESKTOP-D37H4JB",
+          "pid": 4304,
+          "tag": "village-map-of--kanniyakumari-thovalai-navalkadu",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1796991309,
+          "expires_at": 1796992209
         }
       },
       "currently_logged_in": true
