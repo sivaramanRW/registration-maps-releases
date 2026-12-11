@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796966193,
+  "last_updated": 1796966218,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:20224": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 20224,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1796965450,
-          "expires_at": 1796966350
-        },
         "sivaramans-llin:392469": {
           "host": "sivaramans-llin",
           "pid": 392469,
