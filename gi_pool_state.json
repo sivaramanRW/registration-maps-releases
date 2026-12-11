@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991133,
+  "last_updated": 1796991182,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "DESKTOP-D37H4JB:25128": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 25128,
-          "tag": "Ramanathapuram/Kulathur",
-          "step": "Village Outline",
-          "started_at": 1796991145,
-          "expires_at": 1796992045
         }
       },
       "currently_logged_in": true
