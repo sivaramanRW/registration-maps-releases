@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991690,
+  "last_updated": 1796991692,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "DESKTOP-D37H4JB:21440": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 21440,
-          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796991668,
-          "expires_at": 1796992568
         },
         "sivaramans-llin:147049": {
           "host": "sivaramans-llin",
