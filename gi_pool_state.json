@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796979720,
+  "last_updated": 1796979726,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796979562,
           "expires_at": 1796980462
-        },
-        "sivaramans-llin:54059": {
-          "host": "sivaramans-llin",
-          "pid": 54059,
-          "tag": "Pudukkottai/Keelamanjakudi",
-          "step": "Village Outline",
-          "started_at": 1796979720,
-          "expires_at": 1796980620
         }
       },
       "currently_logged_in": true
