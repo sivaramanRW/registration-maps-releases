@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984444,
+  "last_updated": 1796984473,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -986,14 +986,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796984429,
           "expires_at": 1796985329
-        },
-        "DEMOPC:12592": {
-          "host": "DEMOPC",
-          "pid": 12592,
-          "tag": "Namakkal/Sithampoondi",
-          "step": "Village Outline",
-          "started_at": 1796984438,
-          "expires_at": 1796985338
         }
       },
       "currently_logged_in": true
