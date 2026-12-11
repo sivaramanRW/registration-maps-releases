@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981967,
+  "last_updated": 1796981964,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796981393,
           "expires_at": 1796982293
-        },
-        "DESKTOP-B9KG3R7:17100": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 17100,
-          "tag": "Madurai/Settikulam-Velliyankundram-3",
-          "step": "Village Outline",
-          "started_at": 1796981957,
-          "expires_at": 1796982857
         }
       },
       "currently_logged_in": true
