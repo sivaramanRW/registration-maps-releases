@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796992596,
+  "last_updated": 1796992630,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991910,
           "expires_at": 1796992810
-        },
-        "sivaramans-llin:157838": {
-          "host": "sivaramans-llin",
-          "pid": 157838,
-          "tag": "Pudukkottai/Thirukalampur",
-          "step": "Village Outline",
-          "started_at": 1796992596,
-          "expires_at": 1796993496
         }
       },
       "currently_logged_in": true
