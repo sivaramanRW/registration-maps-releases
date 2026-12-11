@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796966079,
+  "last_updated": 1796966108,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:13516": {
-          "host": "DEMOPC",
-          "pid": 13516,
-          "tag": "Namakkal/Kodhur Agraharam",
-          "step": "Village Outline",
-          "started_at": 1796966073,
-          "expires_at": 1796966973
-        },
         "DESKTOP-B9KG3R7:11732": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 11732,
