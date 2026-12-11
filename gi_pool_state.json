@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796967103,
+  "last_updated": 1796967096,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-B9KG3R7:21932": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 21932,
-          "tag": "Madurai/Kallandiri Bit 2",
-          "step": "Village Outline",
-          "started_at": 1796967061,
-          "expires_at": 1796967961
-        },
         "DEMOPC:12356": {
           "host": "DEMOPC",
           "pid": 12356,
