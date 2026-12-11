@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796986039,
+  "last_updated": 1796986074,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796986037,
           "expires_at": 1796986937
-        },
-        "sivaramans-llin:78094": {
-          "host": "sivaramans-llin",
-          "pid": 78094,
-          "tag": "Pudukkottai/Seiyanam",
-          "step": "Village Outline",
-          "started_at": 1796986038,
-          "expires_at": 1796986938
         }
       },
       "currently_logged_in": true
