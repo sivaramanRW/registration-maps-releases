@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984478,
+  "last_updated": 1796984500,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -986,14 +986,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796984429,
           "expires_at": 1796985329
-        },
-        "DESKTOP-D37H4JB:11824": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 11824,
-          "tag": "Ramanathapuram/Keelarumbur",
-          "step": "Village Outline",
-          "started_at": 1796984493,
-          "expires_at": 1796985393
         },
         "sivaramans-llin:69516": {
           "host": "sivaramans-llin",
