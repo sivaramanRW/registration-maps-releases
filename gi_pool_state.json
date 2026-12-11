@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796966611,
+  "last_updated": 1796966610,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:4912": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 4912,
-          "tag": "Madurai/Kalimangalam",
-          "step": "Village Outline",
-          "started_at": 1796966575,
-          "expires_at": 1796967475
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
