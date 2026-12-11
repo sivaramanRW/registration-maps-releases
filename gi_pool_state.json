@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796985824,
+  "last_updated": 1796985858,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796985414,
           "expires_at": 1796986314
-        },
-        "sivaramans-llin:76708": {
-          "host": "sivaramans-llin",
-          "pid": 76708,
-          "tag": "Pudukkottai/Pillaiyarthidal",
-          "step": "Village Outline",
-          "started_at": 1796985823,
-          "expires_at": 1796986723
         }
       },
       "currently_logged_in": true
