@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796985100,
+  "last_updated": 1796985106,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -994,14 +994,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796984956,
           "expires_at": 1796985856
-        },
-        "sivaramans-llin:72543": {
-          "host": "sivaramans-llin",
-          "pid": 72543,
-          "tag": "Pudukkottai/Rettiayalam",
-          "step": "Village Outline",
-          "started_at": 1796985100,
-          "expires_at": 1796986000
         }
       },
       "currently_logged_in": true
