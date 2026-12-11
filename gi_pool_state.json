@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796992274,
+  "last_updated": 1796992308,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991910,
           "expires_at": 1796992810
-        },
-        "sivaramans-llin:154012": {
-          "host": "sivaramans-llin",
-          "pid": 154012,
-          "tag": "Pudukkottai/Thuthoor",
-          "step": "Village Outline",
-          "started_at": 1796992273,
-          "expires_at": 1796993173
         }
       },
       "currently_logged_in": true
