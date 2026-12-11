@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981746,
+  "last_updated": 1796981752,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796981394,
           "expires_at": 1796982294
-        },
-        "DESKTOP-B9KG3R7:26152": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 26152,
-          "tag": "Madurai/Sembiyanendal",
-          "step": "Village Outline",
-          "started_at": 1796981745,
-          "expires_at": 1796982645
         }
       },
       "currently_logged_in": true
