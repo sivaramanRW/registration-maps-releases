@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981592,
+  "last_updated": 1796981599,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796981394,
           "expires_at": 1796982294
-        },
-        "DESKTOP-B9KG3R7:2632": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 2632,
-          "tag": "Madurai/Sakkudi",
-          "step": "Village Outline",
-          "started_at": 1796981589,
-          "expires_at": 1796982489
         }
       },
       "currently_logged_in": true
