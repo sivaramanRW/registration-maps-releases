@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983880,
+  "last_updated": 1796983900,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Village Outline",
           "started_at": 1796983827,
           "expires_at": 1796984727
-        },
-        "DESKTOP-MG31BA3:13172": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 13172,
-          "tag": "Erode/Thiginaarai",
-          "step": "Village Outline",
-          "started_at": 1796983865,
-          "expires_at": 1796984765
         }
       },
       "currently_logged_in": true
