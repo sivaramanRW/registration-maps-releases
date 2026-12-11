@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797017604,
+  "last_updated": 1797017638,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797017369,
           "expires_at": 1797018269
-        },
-        "sivaramans-llin:336362": {
-          "host": "sivaramans-llin",
-          "pid": 336362,
-          "tag": "Pudukkottai/Echikkottai",
-          "step": "Village Outline",
-          "started_at": 1797017603,
-          "expires_at": 1797018503
         }
       },
       "currently_logged_in": true
