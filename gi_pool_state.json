@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991310,
+  "last_updated": 1796991298,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "sivaramans-llin:143667": {
-          "host": "sivaramans-llin",
-          "pid": 143667,
-          "tag": "Pudukkottai/Nagarapatti",
-          "step": "Village Outline",
-          "started_at": 1796991264,
-          "expires_at": 1796992164
         },
         "DEMOPC:19012": {
           "host": "DEMOPC",
