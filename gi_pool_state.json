@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796964495,
+  "last_updated": 1796964530,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796964133,
           "expires_at": 1796965033
-        },
-        "sivaramans-llin:385033": {
-          "host": "sivaramans-llin",
-          "pid": 385033,
-          "tag": "Pudukkottai/Odappaviduthi",
-          "step": "Village Outline",
-          "started_at": 1796964495,
-          "expires_at": 1796965395
         }
       },
       "currently_logged_in": true
