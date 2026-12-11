@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796967977,
+  "last_updated": 1796967983,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -964,17 +964,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:19664": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 19664,
-          "tag": "Madurai/Kodikulam Bit 2",
-          "step": "Village Outline",
-          "started_at": 1796967977,
-          "expires_at": 1796968877
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
