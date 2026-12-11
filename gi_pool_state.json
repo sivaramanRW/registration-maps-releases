@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796984143,
+  "last_updated": 1796984150,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983635,
           "expires_at": 1796984535
-        },
-        "sivaramans-llin:67067": {
-          "host": "sivaramans-llin",
-          "pid": 67067,
-          "tag": "Pudukkottai/Sathiyadi",
-          "step": "Village Outline",
-          "started_at": 1796984143,
-          "expires_at": 1796985043
         }
       },
       "currently_logged_in": true
