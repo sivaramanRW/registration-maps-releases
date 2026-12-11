@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797013397,
+  "last_updated": 1797013431,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797012740,
           "expires_at": 1797013640
-        },
-        "sivaramans-llin:314519": {
-          "host": "sivaramans-llin",
-          "pid": 314519,
-          "tag": "Pudukkottai/Eanangam",
-          "step": "Village Outline",
-          "started_at": 1797013396,
-          "expires_at": 1797014296
         }
       },
       "currently_logged_in": true
