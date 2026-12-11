@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990561,
+  "last_updated": 1796990585,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796990275,
           "expires_at": 1796991175
-        },
-        "DESKTOP-D37H4JB:25452": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 25452,
-          "tag": "Ramanathapuram/Kodipangu",
-          "step": "Village Outline",
-          "started_at": 1796990550,
-          "expires_at": 1796991450
         }
       },
       "currently_logged_in": true
