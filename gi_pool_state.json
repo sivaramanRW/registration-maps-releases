@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797018030,
+  "last_updated": 1797018064,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797017369,
           "expires_at": 1797018269
-        },
-        "sivaramans-llin:338661": {
-          "host": "sivaramans-llin",
-          "pid": 338661,
-          "tag": "Pudukkottai/Valayanvayal",
-          "step": "Village Outline",
-          "started_at": 1797018030,
-          "expires_at": 1797018930
         }
       },
       "currently_logged_in": true
