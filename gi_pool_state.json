@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981539,
+  "last_updated": 1796981545,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796981394,
           "expires_at": 1796982294
-        },
-        "DEMOPC:16068": {
-          "host": "DEMOPC",
-          "pid": 16068,
-          "tag": "Namakkal/Paramthi",
-          "step": "Village Outline",
-          "started_at": 1796981538,
-          "expires_at": 1796982438
         }
       },
       "currently_logged_in": true
