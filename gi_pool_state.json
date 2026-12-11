@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991655,
+  "last_updated": 1796991646,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "sivaramans-llin:146848": {
-          "host": "sivaramans-llin",
-          "pid": 146848,
-          "tag": "Pudukkottai/Nathupatti",
-          "step": "Village Outline",
-          "started_at": 1796991611,
-          "expires_at": 1796992511
         },
         "DESKTOP-D37H4JB:17500": {
           "host": "DESKTOP-D37H4JB",
