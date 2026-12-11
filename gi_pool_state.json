@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797021131,
+  "last_updated": 1797021137,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:351889": {
-          "host": "sivaramans-llin",
-          "pid": 351889,
-          "tag": "Pudukkottai/Mathagam",
-          "step": "Village Outline",
-          "started_at": 1797021130,
-          "expires_at": 1797022030
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
