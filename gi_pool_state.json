@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990434,
+  "last_updated": 1796990447,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796990275,
           "expires_at": 1796991175
-        },
-        "DEMOPC:21144": {
-          "host": "DEMOPC",
-          "pid": 21144,
-          "tag": "Namakkal/Bodinaickenpatty",
-          "step": "Village Outline",
-          "started_at": 1796990411,
-          "expires_at": 1796991311
         },
         "sivaramans-llin:134926": {
           "host": "sivaramans-llin",
