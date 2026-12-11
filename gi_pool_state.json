@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796985428,
+  "last_updated": 1796985463,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796985414,
           "expires_at": 1796986314
-        },
-        "sivaramans-llin:73833": {
-          "host": "sivaramans-llin",
-          "pid": 73833,
-          "tag": "Pudukkottai/Kodikkulam",
-          "step": "Village Outline",
-          "started_at": 1796985425,
-          "expires_at": 1796986325
         }
       },
       "currently_logged_in": true
