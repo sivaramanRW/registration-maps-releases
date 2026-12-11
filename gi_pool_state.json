@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983900,
+  "last_updated": 1796983915,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -963,14 +963,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983635,
           "expires_at": 1796984535
-        },
-        "sivaramans-llin:64820": {
-          "host": "sivaramans-llin",
-          "pid": 64820,
-          "tag": "Pudukkottai/Koothanur",
-          "step": "Village Outline",
-          "started_at": 1796983880,
-          "expires_at": 1796984780
         }
       },
       "currently_logged_in": true
