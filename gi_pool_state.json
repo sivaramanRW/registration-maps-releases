@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796968012,
+  "last_updated": 1796968021,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796967448,
           "expires_at": 1796968348
-        },
-        "sivaramans-llin:400134": {
-          "host": "sivaramans-llin",
-          "pid": 400134,
-          "tag": "Pudukkottai/Karambaviduthi",
-          "step": "Village Outline",
-          "started_at": 1796968011,
-          "expires_at": 1796968911
         }
       },
       "currently_logged_in": true
