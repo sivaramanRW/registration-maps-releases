@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983686,
+  "last_updated": 1796983690,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -955,14 +955,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983635,
           "expires_at": 1796984535
-        },
-        "sivaramans-llin:62390": {
-          "host": "sivaramans-llin",
-          "pid": 62390,
-          "tag": "Pudukkottai/Mumbalai",
-          "step": "Village Outline",
-          "started_at": 1796983674,
-          "expires_at": 1796984574
         }
       },
       "currently_logged_in": true
