@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796970985,
+  "last_updated": 1796970990,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,17 +940,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-B9KG3R7:27140": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 27140,
-          "tag": "Madurai/Mangulam Bit 2",
-          "step": "Village Outline",
-          "started_at": 1796970985,
-          "expires_at": 1796971885
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
