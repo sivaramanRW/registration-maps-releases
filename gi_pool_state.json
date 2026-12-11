@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983386,
+  "last_updated": 1796983391,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -947,17 +947,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:59113": {
-          "host": "sivaramans-llin",
-          "pid": 59113,
-          "tag": "Pudukkottai/Kolenderam",
-          "step": "Village Outline",
-          "started_at": 1796983385,
-          "expires_at": 1796984285
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9912874653": {
       "index": 52,
