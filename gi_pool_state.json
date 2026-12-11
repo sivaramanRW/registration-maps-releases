@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796991474,
+  "last_updated": 1796991476,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796991108,
           "expires_at": 1796992008
-        },
-        "DEMOPC:19428": {
-          "host": "DEMOPC",
-          "pid": 19428,
-          "tag": "Namakkal/Gajakombai",
-          "step": "Village Outline",
-          "started_at": 1796991440,
-          "expires_at": 1796992340
         },
         "sivaramans-llin:145415": {
           "host": "sivaramans-llin",
