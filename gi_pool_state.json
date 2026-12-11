@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796973301,
+  "last_updated": 1796973298,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796972937,
           "expires_at": 1796973837
-        },
-        "DESKTOP-B9KG3R7:2676": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 2676,
-          "tag": "Madurai/Mylangundu",
-          "step": "Village Outline",
-          "started_at": 1796973262,
-          "expires_at": 1796974162
         },
         "DESKTOP-MG31BA3:17412": {
           "host": "DESKTOP-MG31BA3",
