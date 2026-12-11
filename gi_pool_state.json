@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796994898,
+  "last_updated": 1796994932,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:189618": {
-          "host": "sivaramans-llin",
-          "pid": 189618,
-          "tag": "Pudukkottai/Semalapatti",
-          "step": "Village Outline",
-          "started_at": 1796994897,
-          "expires_at": 1796995797
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
