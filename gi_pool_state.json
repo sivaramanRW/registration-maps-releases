@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796967062,
+  "last_updated": 1796967088,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DEMOPC:11188": {
-          "host": "DEMOPC",
-          "pid": 11188,
-          "tag": "Namakkal/Koppanampalayam",
-          "step": "Village Outline",
-          "started_at": 1796967053,
-          "expires_at": 1796967953
-        },
         "DESKTOP-B9KG3R7:21932": {
           "host": "DESKTOP-B9KG3R7",
           "pid": 21932,
