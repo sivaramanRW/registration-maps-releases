@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990643,
+  "last_updated": 1796990678,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796990275,
           "expires_at": 1796991175
-        },
-        "sivaramans-llin:137731": {
-          "host": "sivaramans-llin",
-          "pid": 137731,
-          "tag": "Pudukkottai/Kandiayanatham",
-          "step": "Village Outline",
-          "started_at": 1796990642,
-          "expires_at": 1796991542
         }
       },
       "currently_logged_in": true
