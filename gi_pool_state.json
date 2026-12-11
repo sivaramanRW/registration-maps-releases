@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796968517,
+  "last_updated": 1796968519,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,7 +939,7 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796968447,
+      "last_used": 1796968518,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -947,8 +947,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-B9KG3R7:5788": {
+          "host": "DESKTOP-B9KG3R7",
+          "pid": 5788,
+          "tag": "Madurai/Kunnathur Bit 2",
+          "step": "Village Outline",
+          "started_at": 1796968518,
+          "expires_at": 1796969418
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
