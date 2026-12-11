@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981680,
+  "last_updated": 1796981688,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -947,14 +947,6 @@
           "step": "Village Outline",
           "started_at": 1796981663,
           "expires_at": 1796982563
-        },
-        "DEMOPC:5516": {
-          "host": "DEMOPC",
-          "pid": 5516,
-          "tag": "Namakkal/Paundamangalam",
-          "step": "Village Outline",
-          "started_at": 1796981680,
-          "expires_at": 1796982580
         }
       },
       "currently_logged_in": true
