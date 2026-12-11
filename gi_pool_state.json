@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796993303,
+  "last_updated": 1796993321,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -933,14 +933,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:168308": {
-          "host": "sivaramans-llin",
-          "pid": 168308,
-          "tag": "Pudukkottai/Karaiur",
-          "step": "Village Outline",
-          "started_at": 1796993285,
-          "expires_at": 1796994185
-        },
         "sivaramans-llin:150423": {
           "host": "sivaramans-llin",
           "pid": 150423,
