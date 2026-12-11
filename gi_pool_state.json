@@ -917,14 +917,6 @@
           "started_at": 1796983072,
           "expires_at": 1796983972
         },
-        "DESKTOP-B9KG3R7:11628": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 11628,
-          "tag": "Madurai/Valachikulam",
-          "step": "Village Outline",
-          "started_at": 1796983595,
-          "expires_at": 1796984495
-        },
         "DESKTOP-MG31BA3:7320": {
           "host": "DESKTOP-MG31BA3",
           "pid": 7320,
