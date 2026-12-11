@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796983297,
+  "last_updated": 1796983331,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796983072,
           "expires_at": 1796983972
-        },
-        "DESKTOP-B9KG3R7:17476": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 17476,
-          "tag": "Madurai/Ulaganeri",
-          "step": "Village Outline",
-          "started_at": 1796983296,
-          "expires_at": 1796984196
         }
       },
       "currently_logged_in": true
