@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796965752,
+  "last_updated": 1796965758,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -948,14 +948,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796965721,
           "expires_at": 1796966621
-        },
-        "sivaramans-llin:392761": {
-          "host": "sivaramans-llin",
-          "pid": 392761,
-          "tag": "Pudukkottai/Thergutheru",
-          "step": "Village Outline",
-          "started_at": 1796965751,
-          "expires_at": 1796966651
         }
       },
       "currently_logged_in": true
