@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990214,
+  "last_updated": 1796990221,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796990053,
           "expires_at": 1796990953
-        },
-        "DEMOPC:22020": {
-          "host": "DEMOPC",
-          "pid": 22020,
-          "tag": "Namakkal/Belukkurichi",
-          "step": "Village Outline",
-          "started_at": 1796990186,
-          "expires_at": 1796991086
         }
       },
       "currently_logged_in": true
