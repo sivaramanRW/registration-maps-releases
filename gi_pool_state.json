@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796964855,
+  "last_updated": 1796964859,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796964133,
           "expires_at": 1796965033
-        },
-        "sivaramans-llin:387733": {
-          "host": "sivaramans-llin",
-          "pid": 387733,
-          "tag": "Pudukkottai/Sinnankonviduthi",
-          "step": "Village Outline",
-          "started_at": 1796964823,
-          "expires_at": 1796965723
         }
       },
       "currently_logged_in": true
