@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796990678,
+  "last_updated": 1796990685,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,7 +932,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1796989292,
+      "last_used": 1796990685,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -941,29 +941,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:21908": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 21908,
-          "tag": "village-map-of--pudukkottai-gandarvakottai-komapuram",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796988751,
-          "expires_at": 1796989651
-        },
-        "DESKTOP-MG31BA3:16696": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 16696,
-          "tag": "village-map-of--pudukkottai-gandarvakottai-komapuram",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796989208,
-          "expires_at": 1796990108
-        },
-        "DESKTOP-MG31BA3:2964": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 2964,
-          "tag": "village-map-of--pudukkottai-gandarvakottai-komapuram",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796989292,
-          "expires_at": 1796990192
+        "DEMOPC:15756": {
+          "host": "DEMOPC",
+          "pid": 15756,
+          "tag": "Namakkal/Bommasamudram",
+          "step": "Village Outline",
+          "started_at": 1796990685,
+          "expires_at": 1796991585
         }
       },
       "currently_logged_in": true
