@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796963881,
+  "last_updated": 1796964048,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1796963844,
+      "last_used": 1796964047,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:368899": {
+        "sivaramans-llin:377322": {
           "host": "sivaramans-llin",
-          "pid": 368899,
-          "tag": "village-map-of--pudukkottai-viralimalai-rasalipatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1796962987,
-          "expires_at": 1796963887
+          "pid": 377322,
+          "tag": "Pudukkottai/Kulanthiranpattu",
+          "step": "Village Outline",
+          "started_at": 1796964047,
+          "expires_at": 1796964947
         }
       },
       "currently_logged_in": true
