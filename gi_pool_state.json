@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797022079,
+  "last_updated": 1797022114,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797022006,
           "expires_at": 1797022906
-        },
-        "sivaramans-llin:363445": {
-          "host": "sivaramans-llin",
-          "pid": 363445,
-          "tag": "Pudukkottai/Sellanenthal",
-          "step": "Village Outline",
-          "started_at": 1797022079,
-          "expires_at": 1797022979
         }
       },
       "currently_logged_in": true
