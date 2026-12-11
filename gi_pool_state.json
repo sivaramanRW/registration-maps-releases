@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796986204,
+  "last_updated": 1796986239,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796986037,
           "expires_at": 1796986937
-        },
-        "sivaramans-llin:78744": {
-          "host": "sivaramans-llin",
-          "pid": 78744,
-          "tag": "Pudukkottai/Sudalaivayal",
-          "step": "Village Outline",
-          "started_at": 1796986204,
-          "expires_at": 1796987104
         }
       },
       "currently_logged_in": true
