@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796966577,
+  "last_updated": 1796966575,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -913,6 +913,14 @@
           "host": "DEMOPC",
           "pid": 9120,
           "tag": "Namakkal/Kolaram",
+          "step": "Village Outline",
+          "started_at": 1796966575,
+          "expires_at": 1796967475
+        },
+        "DESKTOP-B9KG3R7:4912": {
+          "host": "DESKTOP-B9KG3R7",
+          "pid": 4912,
+          "tag": "Madurai/Kalimangalam",
           "step": "Village Outline",
           "started_at": 1796966575,
           "expires_at": 1796967475
