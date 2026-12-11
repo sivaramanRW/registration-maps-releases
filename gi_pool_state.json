@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796963013,
+  "last_updated": 1796963048,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796962987,
           "expires_at": 1796963887
-        },
-        "sivaramans-llin:370168": {
-          "host": "sivaramans-llin",
-          "pid": 370168,
-          "tag": "Pudukkottai/Pappapatti",
-          "step": "Village Outline",
-          "started_at": 1796963012,
-          "expires_at": 1796963912
         }
       },
       "currently_logged_in": true
