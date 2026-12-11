@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796982220,
+  "last_updated": 1796982229,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1796982154,
           "expires_at": 1796983054
-        },
-        "DESKTOP-MG31BA3:17640": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 17640,
-          "tag": "Erode/Mallankuzhi",
-          "step": "Village Outline",
-          "started_at": 1796982194,
-          "expires_at": 1796983094
         },
         "DEMOPC:11052": {
           "host": "DEMOPC",
