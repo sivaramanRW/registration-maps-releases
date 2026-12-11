@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796964134,
+  "last_updated": 1796964144,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:377936": {
-          "host": "sivaramans-llin",
-          "pid": 377936,
-          "tag": "Pudukkottai/Kulanthiranpattu",
-          "step": "Village Outline",
-          "started_at": 1796964108,
-          "expires_at": 1796965008
-        },
         "sivaramans-llin:368899": {
           "host": "sivaramans-llin",
           "pid": 368899,
