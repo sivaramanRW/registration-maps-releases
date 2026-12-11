@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1796981709,
+  "last_updated": 1796981714,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,14 +939,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1796981394,
           "expires_at": 1796982294
-        },
-        "DESKTOP-B9KG3R7:14652": {
-          "host": "DESKTOP-B9KG3R7",
-          "pid": 14652,
-          "tag": "Madurai/Seegankulam",
-          "step": "Village Outline",
-          "started_at": 1796981708,
-          "expires_at": 1796982608
         }
       },
       "currently_logged_in": true
