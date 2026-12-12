@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797042046,
+  "last_updated": 1797042051,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797041806,
           "expires_at": 1797042706
-        },
-        "sivaramans-llin:163886": {
-          "host": "sivaramans-llin",
-          "pid": 163886,
-          "tag": "Pudukkottai/Settivayal",
-          "step": "Village Outline",
-          "started_at": 1797042045,
-          "expires_at": 1797042945
         }
       },
       "currently_logged_in": true
