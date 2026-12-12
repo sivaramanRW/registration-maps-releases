@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797038584,
+  "last_updated": 1797038587,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:72525": {
-          "host": "sivaramans-llin",
-          "pid": 72525,
-          "tag": "Pudukkottai/Vandakkottai",
-          "step": "Village Outline",
-          "started_at": 1797038553,
-          "expires_at": 1797039453
-        },
         "sivaramans-llin:78294": {
           "host": "sivaramans-llin",
           "pid": 78294,
