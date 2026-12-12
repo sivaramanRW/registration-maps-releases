@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797105014,
+  "last_updated": 1797105843,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,25 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:1435179": {
-          "host": "sivaramans-llin",
-          "pid": 1435179,
-          "tag": "village-map-of--pudukkottai-kulathur-moottampatti",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797104764,
-          "expires_at": 1797105664
-        },
-        "sivaramans-llin:1439015": {
-          "host": "sivaramans-llin",
-          "pid": 1439015,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1797105014,
-          "expires_at": 1797105914
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
