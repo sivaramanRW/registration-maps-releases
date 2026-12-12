@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797038040,
+  "last_updated": 1797038067,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797037683,
           "expires_at": 1797038583
-        },
-        "sivaramans-llin:70237": {
-          "host": "sivaramans-llin",
-          "pid": 70237,
-          "tag": "Pudukkottai/Venkadakkulam",
-          "step": "Village Outline",
-          "started_at": 1797038039,
-          "expires_at": 1797038939
         }
       },
       "currently_logged_in": true
