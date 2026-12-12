@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797104789,
+  "last_updated": 1797104987,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797104764,
           "expires_at": 1797105664
-        },
-        "sivaramans-llin:1439015": {
-          "host": "sivaramans-llin",
-          "pid": 1439015,
-          "tag": "village-map-of--pudukkottai-aranthangi-pedaarikadu",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797104788,
-          "expires_at": 1797105688
         }
       },
       "currently_logged_in": true
