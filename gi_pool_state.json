@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797057006,
+  "last_updated": 1797057040,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797056657,
           "expires_at": 1797057557
-        },
-        "sivaramans-llin:398897": {
-          "host": "sivaramans-llin",
-          "pid": 398897,
-          "tag": "Pudukkottai/Kummakkadu",
-          "step": "Village Outline",
-          "started_at": 1797057005,
-          "expires_at": 1797057905
         }
       },
       "currently_logged_in": true
