@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797052086,
+  "last_updated": 1797052093,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797051822,
           "expires_at": 1797052722
-        },
-        "sivaramans-llin:353376": {
-          "host": "sivaramans-llin",
-          "pid": 353376,
-          "tag": "Pudukkottai/Silatur",
-          "step": "Village Outline",
-          "started_at": 1797052086,
-          "expires_at": 1797052986
         }
       },
       "currently_logged_in": true
