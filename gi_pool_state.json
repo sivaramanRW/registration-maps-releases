@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797053969,
+  "last_updated": 1797053975,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797053430,
           "expires_at": 1797054330
-        },
-        "sivaramans-llin:368546": {
-          "host": "sivaramans-llin",
-          "pid": 368546,
-          "tag": "Pudukkottai/Keelavijayapuram",
-          "step": "Village Outline",
-          "started_at": 1797053969,
-          "expires_at": 1797054869
         }
       },
       "currently_logged_in": true
