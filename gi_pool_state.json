@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797106768,
+  "last_updated": 1797107427,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,22 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:1435179": {
-          "host": "sivaramans-llin",
-          "pid": 1435179,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1797106326,
-          "expires_at": 1797107226
-        },
-        "sivaramans-llin:1483039": {
-          "host": "sivaramans-llin",
-          "pid": 1483039,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1797106653,
-          "expires_at": 1797107553
-        },
         "sivaramans-llin:1494771": {
           "host": "sivaramans-llin",
           "pid": 1494771,
