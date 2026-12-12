@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797036673,
+  "last_updated": 1797036708,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -932,17 +932,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:64120": {
-          "host": "sivaramans-llin",
-          "pid": 64120,
-          "tag": "Pudukkottai/Alangadu",
-          "step": "Village Outline",
-          "started_at": 1797036672,
-          "expires_at": 1797037572
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9894725613": {
       "index": 51,
