@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797051161,
+  "last_updated": 1797051196,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797051019,
           "expires_at": 1797051919
-        },
-        "sivaramans-llin:340197": {
-          "host": "sivaramans-llin",
-          "pid": 340197,
-          "tag": "Pudukkottai/Erukalakottai",
-          "step": "Village Outline",
-          "started_at": 1797051161,
-          "expires_at": 1797052061
         }
       },
       "currently_logged_in": true
