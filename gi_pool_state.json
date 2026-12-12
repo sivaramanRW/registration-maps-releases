@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797104004,
+  "last_updated": 1797104069,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797103615,
           "expires_at": 1797104515
-        },
-        "sivaramans-llin:1420435": {
-          "host": "sivaramans-llin",
-          "pid": 1420435,
-          "tag": "village-map-of--pudukkottai-kulathur-vengaivayal",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797104003,
-          "expires_at": 1797104903
         }
       },
       "currently_logged_in": true
