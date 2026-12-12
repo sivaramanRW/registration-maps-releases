@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797055239,
+  "last_updated": 1797055277,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797055022,
           "expires_at": 1797055922
-        },
-        "sivaramans-llin:374201": {
-          "host": "sivaramans-llin",
-          "pid": 374201,
-          "tag": "Pudukkottai/Melapattu",
-          "step": "Village Outline",
-          "started_at": 1797055239,
-          "expires_at": 1797056139
         }
       },
       "currently_logged_in": true
