@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797054185,
+  "last_updated": 1797054190,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797053430,
           "expires_at": 1797054330
-        },
-        "sivaramans-llin:369495": {
-          "host": "sivaramans-llin",
-          "pid": 369495,
-          "tag": "Pudukkottai/Vallavari",
-          "step": "Village Outline",
-          "started_at": 1797054184,
-          "expires_at": 1797055084
         }
       },
       "currently_logged_in": true
