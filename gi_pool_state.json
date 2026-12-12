@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797055924,
+  "last_updated": 1797055932,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797055858,
           "expires_at": 1797056758
-        },
-        "sivaramans-llin:377355": {
-          "host": "sivaramans-llin",
-          "pid": 377355,
-          "tag": "Pudukkottai/Thedaki",
-          "step": "Village Outline",
-          "started_at": 1797055924,
-          "expires_at": 1797056824
         }
       },
       "currently_logged_in": true
