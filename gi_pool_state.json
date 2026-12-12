@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797058283,
+  "last_updated": 1797058289,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797058240,
           "expires_at": 1797059140
-        },
-        "sivaramans-llin:425949": {
-          "host": "sivaramans-llin",
-          "pid": 425949,
-          "tag": "Pudukkottai/Periyalur",
-          "step": "Village Outline",
-          "started_at": 1797058283,
-          "expires_at": 1797059183
         }
       },
       "currently_logged_in": true
