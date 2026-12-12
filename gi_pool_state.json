@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797051680,
+  "last_updated": 1797051685,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:347470": {
-          "host": "sivaramans-llin",
-          "pid": 347470,
-          "tag": "Pudukkottai/Chidambarapuram",
-          "step": "Village Outline",
-          "started_at": 1797051679,
-          "expires_at": 1797052579
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
