@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797039139,
+  "last_updated": 1797039173,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797038584,
           "expires_at": 1797039484
-        },
-        "sivaramans-llin:100171": {
-          "host": "sivaramans-llin",
-          "pid": 100171,
-          "tag": "Pudukkottai/Nambukuli",
-          "step": "Village Outline",
-          "started_at": 1797039138,
-          "expires_at": 1797040038
         }
       },
       "currently_logged_in": true
