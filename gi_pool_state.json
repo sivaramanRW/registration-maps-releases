@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797106381,
+  "last_updated": 1797106634,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797106326,
           "expires_at": 1797107226
-        },
-        "sivaramans-llin:1483039": {
-          "host": "sivaramans-llin",
-          "pid": 1483039,
-          "tag": "village-map-of--pudukkottai-aranthangi-sirunattanvayal",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797106380,
-          "expires_at": 1797107280
         }
       },
       "currently_logged_in": true
