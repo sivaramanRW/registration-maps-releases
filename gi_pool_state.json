@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797053213,
+  "last_updated": 1797053248,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797052621,
           "expires_at": 1797053521
-        },
-        "sivaramans-llin:365638": {
-          "host": "sivaramans-llin",
-          "pid": 365638,
-          "tag": "Pudukkottai/Sathanenthal",
-          "step": "Village Outline",
-          "started_at": 1797053213,
-          "expires_at": 1797054113
         }
       },
       "currently_logged_in": true
