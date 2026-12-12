@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797035233,
+  "last_updated": 1797035242,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797034391,
           "expires_at": 1797035291
-        },
-        "sivaramans-llin:57946": {
-          "host": "sivaramans-llin",
-          "pid": 57946,
-          "tag": "Pudukkottai/Senthankudi",
-          "step": "Village Outline",
-          "started_at": 1797035233,
-          "expires_at": 1797036133
         }
       },
       "currently_logged_in": true
