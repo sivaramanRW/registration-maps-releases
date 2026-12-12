@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797037368,
+  "last_updated": 1797037402,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797036880,
           "expires_at": 1797037780
-        },
-        "sivaramans-llin:67158": {
-          "host": "sivaramans-llin",
-          "pid": 67158,
-          "tag": "Pudukkottai/Kathakurichi",
-          "step": "Village Outline",
-          "started_at": 1797037367,
-          "expires_at": 1797038267
         }
       },
       "currently_logged_in": true
