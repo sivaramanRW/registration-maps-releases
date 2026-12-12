@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797053097,
+  "last_updated": 1797053131,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797052621,
           "expires_at": 1797053521
-        },
-        "sivaramans-llin:364897": {
-          "host": "sivaramans-llin",
-          "pid": 364897,
-          "tag": "Pudukkottai/Chidambaraviduthi",
-          "step": "Village Outline",
-          "started_at": 1797053096,
-          "expires_at": 1797053996
         }
       },
       "currently_logged_in": true
