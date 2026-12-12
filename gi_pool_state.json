@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797058485,
+  "last_updated": 1797058490,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797058240,
           "expires_at": 1797059140
-        },
-        "sivaramans-llin:431069": {
-          "host": "sivaramans-llin",
-          "pid": 431069,
-          "tag": "Pudukkottai/Athani - North",
-          "step": "Village Outline",
-          "started_at": 1797058484,
-          "expires_at": 1797059384
         }
       },
       "currently_logged_in": true
