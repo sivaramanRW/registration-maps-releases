@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797035021,
+  "last_updated": 1797035029,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797034391,
           "expires_at": 1797035291
-        },
-        "sivaramans-llin:56920": {
-          "host": "sivaramans-llin",
-          "pid": 56920,
-          "tag": "Pudukkottai/Neduvasal Melpathi",
-          "step": "Village Outline",
-          "started_at": 1797035020,
-          "expires_at": 1797035920
         }
       },
       "currently_logged_in": true
