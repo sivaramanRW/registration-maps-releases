@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797042396,
+  "last_updated": 1797042402,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797041806,
           "expires_at": 1797042706
-        },
-        "sivaramans-llin:173425": {
-          "host": "sivaramans-llin",
-          "pid": 173425,
-          "tag": "Pudukkottai/Kuppakudi",
-          "step": "Village Outline",
-          "started_at": 1797042395,
-          "expires_at": 1797043295
         }
       },
       "currently_logged_in": true
