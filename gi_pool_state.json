@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797055969,
+  "last_updated": 1797055974,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797055858,
           "expires_at": 1797056758
-        },
-        "sivaramans-llin:377681": {
-          "host": "sivaramans-llin",
-          "pid": 377681,
-          "tag": "Pudukkottai/Beraminavayal",
-          "step": "Village Outline",
-          "started_at": 1797055968,
-          "expires_at": 1797056868
         }
       },
       "currently_logged_in": true
