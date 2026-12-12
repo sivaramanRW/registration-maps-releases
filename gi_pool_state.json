@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797051019,
+  "last_updated": 1797051043,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:336701": {
-          "host": "sivaramans-llin",
-          "pid": 336701,
-          "tag": "Pudukkottai/Perunavalur",
-          "step": "Village Outline",
-          "started_at": 1797051007,
-          "expires_at": 1797051907
-        },
         "sivaramans-llin:326049": {
           "host": "sivaramans-llin",
           "pid": 326049,
