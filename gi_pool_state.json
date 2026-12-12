@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797040232,
+  "last_updated": 1797040245,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797040159,
           "expires_at": 1797041059
-        },
-        "sivaramans-llin:114664": {
-          "host": "sivaramans-llin",
-          "pid": 114664,
-          "tag": "Pudukkottai/Vadakadu",
-          "step": "Village Outline",
-          "started_at": 1797040231,
-          "expires_at": 1797041131
         }
       },
       "currently_logged_in": true
