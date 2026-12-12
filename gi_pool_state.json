@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797041197,
+  "last_updated": 1797041232,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797040998,
           "expires_at": 1797041898
-        },
-        "sivaramans-llin:142973": {
-          "host": "sivaramans-llin",
-          "pid": 142973,
-          "tag": "Pudukkottai/Nagaram",
-          "step": "Village Outline",
-          "started_at": 1797041196,
-          "expires_at": 1797042096
         }
       },
       "currently_logged_in": true
