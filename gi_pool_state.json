@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797055082,
+  "last_updated": 1797055116,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797055022,
           "expires_at": 1797055922
-        },
-        "sivaramans-llin:373550": {
-          "host": "sivaramans-llin",
-          "pid": 373550,
-          "tag": "Pudukkottai/Mangalanadu South",
-          "step": "Village Outline",
-          "started_at": 1797055081,
-          "expires_at": 1797055981
         }
       },
       "currently_logged_in": true
