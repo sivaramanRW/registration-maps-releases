@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797037683,
+  "last_updated": 1797037687,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -909,14 +909,6 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:68346": {
-          "host": "sivaramans-llin",
-          "pid": 68346,
-          "tag": "Pudukkottai/L.N.Puram",
-          "step": "Village Outline",
-          "started_at": 1797037676,
-          "expires_at": 1797038576
-        },
         "sivaramans-llin:68385": {
           "host": "sivaramans-llin",
           "pid": 68385,
