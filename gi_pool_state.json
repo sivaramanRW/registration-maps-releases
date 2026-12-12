@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797049567,
+  "last_updated": 1797049577,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797049402,
           "expires_at": 1797050302
-        },
-        "sivaramans-llin:318983": {
-          "host": "sivaramans-llin",
-          "pid": 318983,
-          "tag": "Pudukkottai/Paravakkottai",
-          "step": "Village Outline",
-          "started_at": 1797049566,
-          "expires_at": 1797050466
         }
       },
       "currently_logged_in": true
