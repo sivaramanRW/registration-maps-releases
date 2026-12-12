@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797050089,
+  "last_updated": 1797050095,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797049767,
           "expires_at": 1797050667
-        },
-        "sivaramans-llin:322919": {
-          "host": "sivaramans-llin",
-          "pid": 322919,
-          "tag": "Pudukkottai/Aliyanilai",
-          "step": "Village Outline",
-          "started_at": 1797050088,
-          "expires_at": 1797050988
         }
       },
       "currently_logged_in": true
