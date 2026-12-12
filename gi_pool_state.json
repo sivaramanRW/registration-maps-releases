@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797061592,
+  "last_updated": 1797061626,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:511257": {
-          "host": "sivaramans-llin",
-          "pid": 511257,
-          "tag": "Pudukkottai/Pooniankundu",
-          "step": "Village Outline",
-          "started_at": 1797061590,
-          "expires_at": 1797062490
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
