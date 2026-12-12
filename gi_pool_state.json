@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797041695,
+  "last_updated": 1797041700,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:156425": {
-          "host": "sivaramans-llin",
-          "pid": 156425,
-          "tag": "Pudukkottai/Kulamangalam North",
-          "step": "Village Outline",
-          "started_at": 1797041694,
-          "expires_at": 1797042594
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
