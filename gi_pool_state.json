@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797041853,
+  "last_updated": 1797041887,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797041806,
           "expires_at": 1797042706
-        },
-        "sivaramans-llin:160973": {
-          "host": "sivaramans-llin",
-          "pid": 160973,
-          "tag": "Pudukkottai/Anavayal",
-          "step": "Village Outline",
-          "started_at": 1797041853,
-          "expires_at": 1797042753
         }
       },
       "currently_logged_in": true
