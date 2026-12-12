@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797041369,
+  "last_updated": 1797041403,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797040998,
           "expires_at": 1797041898
-        },
-        "sivaramans-llin:147670": {
-          "host": "sivaramans-llin",
-          "pid": 147670,
-          "tag": "Pudukkottai/Mangadu",
-          "step": "Village Outline",
-          "started_at": 1797041368,
-          "expires_at": 1797042268
         }
       },
       "currently_logged_in": true
