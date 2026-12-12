@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797056907,
+  "last_updated": 1797056942,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797056657,
           "expires_at": 1797057557
-        },
-        "sivaramans-llin:396873": {
-          "host": "sivaramans-llin",
-          "pid": 396873,
-          "tag": "Pudukkottai/Ammanchi",
-          "step": "Village Outline",
-          "started_at": 1797056907,
-          "expires_at": 1797057807
         }
       },
       "currently_logged_in": true
