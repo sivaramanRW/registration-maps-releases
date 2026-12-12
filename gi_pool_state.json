@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797052881,
+  "last_updated": 1797052915,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797052621,
           "expires_at": 1797053521
-        },
-        "sivaramans-llin:362091": {
-          "host": "sivaramans-llin",
-          "pid": 362091,
-          "tag": "Pudukkottai/Allaraimelavayal",
-          "step": "Village Outline",
-          "started_at": 1797052880,
-          "expires_at": 1797053780
         }
       },
       "currently_logged_in": true
