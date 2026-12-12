@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797036303,
+  "last_updated": 1797036322,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797036086,
           "expires_at": 1797036986
-        },
-        "sivaramans-llin:62735": {
-          "host": "sivaramans-llin",
-          "pid": 62735,
-          "tag": "Pudukkottai/Pallathuviduthi",
-          "step": "Village Outline",
-          "started_at": 1797036302,
-          "expires_at": 1797037202
         }
       },
       "currently_logged_in": true
