@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797038487,
+  "last_updated": 1797038553,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -915,7 +915,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1797037367,
+      "last_used": 1797038553,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -923,8 +923,17 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "sivaramans-llin:72525": {
+          "host": "sivaramans-llin",
+          "pid": 72525,
+          "tag": "Pudukkottai/Vandakkottai",
+          "step": "Village Outline",
+          "started_at": 1797038553,
+          "expires_at": 1797039453
+        }
+      },
+      "currently_logged_in": true
     },
     "9894725613": {
       "index": 51,
