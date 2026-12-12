@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797041976,
+  "last_updated": 1797041982,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797041806,
           "expires_at": 1797042706
-        },
-        "sivaramans-llin:162068": {
-          "host": "sivaramans-llin",
-          "pid": 162068,
-          "tag": "Pudukkottai/Seriyalur Inam 2",
-          "step": "Village Outline",
-          "started_at": 1797041975,
-          "expires_at": 1797042875
         }
       },
       "currently_logged_in": true
