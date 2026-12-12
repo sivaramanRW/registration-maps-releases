@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797049731,
+  "last_updated": 1797049737,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797049402,
           "expires_at": 1797050302
-        },
-        "sivaramans-llin:319775": {
-          "host": "sivaramans-llin",
-          "pid": 319775,
-          "tag": "Pudukkottai/Arasarkulam West",
-          "step": "Village Outline",
-          "started_at": 1797049731,
-          "expires_at": 1797050631
         }
       },
       "currently_logged_in": true
