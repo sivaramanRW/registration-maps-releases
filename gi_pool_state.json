@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797049984,
+  "last_updated": 1797049989,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797049767,
           "expires_at": 1797050667
-        },
-        "sivaramans-llin:321844": {
-          "host": "sivaramans-llin",
-          "pid": 321844,
-          "tag": "Pudukkottai/Koongudi",
-          "step": "Village Outline",
-          "started_at": 1797049983,
-          "expires_at": 1797050883
         }
       },
       "currently_logged_in": true
