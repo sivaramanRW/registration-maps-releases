@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797052632,
+  "last_updated": 1797052669,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797052621,
           "expires_at": 1797053521
-        },
-        "sivaramans-llin:359559": {
-          "host": "sivaramans-llin",
-          "pid": 359559,
-          "tag": "Pudukkottai/Karaikadu",
-          "step": "Village Outline",
-          "started_at": 1797052631,
-          "expires_at": 1797053531
         }
       },
       "currently_logged_in": true
