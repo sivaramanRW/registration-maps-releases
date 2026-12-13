@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797158550,
+  "last_updated": 1797158631,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:938139": {
-          "host": "sivaramans-llin",
-          "pid": 938139,
-          "tag": "village-map-of--pudukkottai-kulathur-kadampavayal",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797158549,
-          "expires_at": 1797159449
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
