@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797131346,
+  "last_updated": 1797132227,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "sivaramans-llin:297629": {
-          "host": "sivaramans-llin",
-          "pid": 297629,
-          "tag": "village-map-of--pudukkottai-viralimalai-vemmani",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797131345,
-          "expires_at": 1797132245
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
