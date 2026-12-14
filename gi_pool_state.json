@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797265726,
+  "last_updated": 1797266773,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1797265724,
+      "last_used": 1797266773,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "SHYAM:5336": {
-          "host": "SHYAM",
-          "pid": 5336,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1797265724,
-          "expires_at": 1797266624
+        "sivaramans-llin:388418": {
+          "host": "sivaramans-llin",
+          "pid": 388418,
+          "tag": "village-map-of--pudukkottai-kulathur-ammachathiram",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1797266773,
+          "expires_at": 1797267673
         }
       },
       "currently_logged_in": true
