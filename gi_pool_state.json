@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797273108,
+  "last_updated": 1797274584,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,22 +900,22 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1797272488,
+      "last_used": 1797274584,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-14",
+      "today_date": "2026-12-15",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "sivaramans-llin:509411": {
+        "sivaramans-llin:521821": {
           "host": "sivaramans-llin",
-          "pid": 509411,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1797272488,
-          "expires_at": 1797273388
+          "pid": 521821,
+          "tag": "village-map-of--pudukkottai-kulathur-thudaiyur",
+          "step": "Step 2: Subdiv Screenshots",
+          "started_at": 1797274584,
+          "expires_at": 1797275484
         }
       },
       "currently_logged_in": true
