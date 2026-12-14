@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797235493,
+  "last_updated": 1797235587,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1797234338,
+      "last_used": 1797235586,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-MG31BA3:14556": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 14556,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1797234338,
-          "expires_at": 1797235238
+        "DESKTOP-2U0CMOH:34116": {
+          "host": "DESKTOP-2U0CMOH",
+          "pid": 34116,
+          "tag": "Chengalpattu/Kattugudalur",
+          "step": "Village Outline",
+          "started_at": 1797235586,
+          "expires_at": 1797236486
         }
       },
       "currently_logged_in": true
