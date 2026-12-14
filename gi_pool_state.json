@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797255648,
+  "last_updated": 1797255658,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:18516": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 18516,
-          "tag": "Tiruppur/Sankararamanallur South",
-          "step": "Village Outline",
-          "started_at": 1797255648,
-          "expires_at": 1797256548
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
