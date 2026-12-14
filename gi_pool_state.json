@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797240507,
+  "last_updated": 1797240514,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797239896,
           "expires_at": 1797240796
-        },
-        "DESKTOP-MG31BA3:16692": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 16692,
-          "tag": "Erode/Ottappalayam",
-          "step": "Village Outline",
-          "started_at": 1797240506,
-          "expires_at": 1797241406
         }
       },
       "currently_logged_in": true
