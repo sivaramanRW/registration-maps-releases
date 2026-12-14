@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797246534,
+  "last_updated": 1797246541,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797246435,
           "expires_at": 1797247335
-        },
-        "DEMOPC:12868": {
-          "host": "DEMOPC",
-          "pid": 12868,
-          "tag": "Namakkal/Chinnamanali",
-          "step": "Village Outline",
-          "started_at": 1797246533,
-          "expires_at": 1797247433
         }
       },
       "currently_logged_in": true
