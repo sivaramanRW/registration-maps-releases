@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797240128,
+  "last_updated": 1797240135,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797239896,
           "expires_at": 1797240796
-        },
-        "DESKTOP-MG31BA3:18600": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 18600,
-          "tag": "Erode/Nagalur",
-          "step": "Village Outline",
-          "started_at": 1797240127,
-          "expires_at": 1797241027
         }
       },
       "currently_logged_in": true
