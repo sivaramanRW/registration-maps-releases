@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797239137,
+  "last_updated": 1797239144,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,14 +940,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797239091,
           "expires_at": 1797239991
-        },
-        "DESKTOP-MG31BA3:18516": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 18516,
-          "tag": "Erode/Kilvani",
-          "step": "Village Outline",
-          "started_at": 1797239136,
-          "expires_at": 1797240036
         }
       },
       "currently_logged_in": true
