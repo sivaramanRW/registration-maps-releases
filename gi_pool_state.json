@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797246268,
+  "last_updated": 1797246361,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -939,16 +939,25 @@
       "index": 51,
       "mobile": "9894725613",
       "requests": [],
-      "last_used": 1796989743,
+      "last_used": 1797246360,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-11",
+      "today_date": "2026-12-14",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {},
-      "currently_logged_in": false
+      "active_sessions": {
+        "DESKTOP-MG31BA3:16964": {
+          "host": "DESKTOP-MG31BA3",
+          "pid": 16964,
+          "tag": "",
+          "step": "Step 3: ULPIN",
+          "started_at": 1797246360,
+          "expires_at": 1797247260
+        }
+      },
+      "currently_logged_in": true
     },
     "9912874653": {
       "index": 52,
