@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797236460,
+  "last_updated": 1797236821,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1797236424,
+      "last_used": 1797236798,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:14308": {
+        "DESKTOP-2U0CMOH:34056": {
           "host": "DESKTOP-2U0CMOH",
-          "pid": 14308,
-          "tag": "village-map-of--chengalpattu-maduranthagam-karunkuzi",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797235669,
-          "expires_at": 1797236569
+          "pid": 34056,
+          "tag": "Chengalpattu/Keelapattu",
+          "step": "Village Outline",
+          "started_at": 1797236798,
+          "expires_at": 1797237698
         }
       },
       "currently_logged_in": true
