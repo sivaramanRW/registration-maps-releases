@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797256126,
+  "last_updated": 1797256131,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -908,17 +908,8 @@
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
-      "active_sessions": {
-        "DESKTOP-D37H4JB:6000": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 6000,
-          "tag": "Tiruppur/Vedapatti",
-          "step": "Village Outline",
-          "started_at": 1797256125,
-          "expires_at": 1797257025
-        }
-      },
-      "currently_logged_in": true
+      "active_sessions": {},
+      "currently_logged_in": false
     },
     "9791652347": {
       "index": 50,
