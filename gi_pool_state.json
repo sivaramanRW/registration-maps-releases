@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797241084,
+  "last_updated": 1797241091,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797240774,
           "expires_at": 1797241674
-        },
-        "DESKTOP-MG31BA3:6452": {
-          "host": "DESKTOP-MG31BA3",
-          "pid": 6452,
-          "tag": "Erode/Sennampatti",
-          "step": "Village Outline",
-          "started_at": 1797241083,
-          "expires_at": 1797241983
         }
       },
       "currently_logged_in": true
