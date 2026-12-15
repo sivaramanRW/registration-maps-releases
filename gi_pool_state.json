@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797312838,
+  "last_updated": 1797312843,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -924,14 +924,6 @@
           "step": "Village Outline",
           "started_at": 1797312806,
           "expires_at": 1797313706
-        },
-        "DESKTOP-D37H4JB:14500": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 14500,
-          "tag": "Tiruppur/A.Vadamalaipalayam.",
-          "step": "Village Outline",
-          "started_at": 1797312837,
-          "expires_at": 1797313737
         }
       },
       "currently_logged_in": true
