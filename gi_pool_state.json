@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797312942,
+  "last_updated": 1797312979,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797312846,
           "expires_at": 1797313746
-        },
-        "DEMOPC:15300": {
-          "host": "DEMOPC",
-          "pid": 15300,
-          "tag": "Namakkal/Mallasamudram East",
-          "step": "Village Outline",
-          "started_at": 1797312942,
-          "expires_at": 1797313842
         }
       },
       "currently_logged_in": true
