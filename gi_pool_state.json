@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797324127,
+  "last_updated": 1797324984,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -940,7 +940,7 @@
       "index": 50,
       "mobile": "9791652347",
       "requests": [],
-      "last_used": 1797320754,
+      "last_used": 1797324983,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -949,21 +949,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:5304": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 5304,
-          "tag": "",
-          "step": "Step 3: ULPIN",
-          "started_at": 1797320612,
-          "expires_at": 1797321512
-        },
-        "DESKTOP-D37H4JB:20288": {
+        "DESKTOP-D37H4JB:16820": {
           "host": "DESKTOP-D37H4JB",
-          "pid": 20288,
+          "pid": 16820,
           "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
           "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797320754,
-          "expires_at": 1797321654
+          "started_at": 1797324983,
+          "expires_at": 1797325883
         }
       },
       "currently_logged_in": true
