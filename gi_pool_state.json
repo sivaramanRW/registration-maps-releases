@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797312748,
+  "last_updated": 1797312782,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797312676,
           "expires_at": 1797313576
-        },
-        "DEMOPC:10288": {
-          "host": "DEMOPC",
-          "pid": 10288,
-          "tag": "Namakkal/Lathuvadi",
-          "step": "Village Outline",
-          "started_at": 1797312747,
-          "expires_at": 1797313647
         }
       },
       "currently_logged_in": true
