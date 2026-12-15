@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797310579,
+  "last_updated": 1797310613,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797310506,
           "expires_at": 1797311406
-        },
-        "DEMOPC:3644": {
-          "host": "DEMOPC",
-          "pid": 3644,
-          "tag": "Namakkal/Illupuli",
-          "step": "Village Outline",
-          "started_at": 1797310579,
-          "expires_at": 1797311479
         }
       },
       "currently_logged_in": true
