@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797316598,
+  "last_updated": 1797316605,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797316332,
           "expires_at": 1797317232
-        },
-        "DESKTOP-D37H4JB:18572": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 18572,
-          "tag": "Tiruppur/Paruvai.",
-          "step": "Village Outline",
-          "started_at": 1797316598,
-          "expires_at": 1797317498
         }
       },
       "currently_logged_in": true
