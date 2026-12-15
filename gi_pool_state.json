@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797318436,
+  "last_updated": 1797318445,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797317917,
           "expires_at": 1797318817
-        },
-        "DESKTOP-D37H4JB:8288": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8288,
-          "tag": "Tiruppur/Vavipalayam.",
-          "step": "Village Outline",
-          "started_at": 1797318434,
-          "expires_at": 1797319334
         }
       },
       "currently_logged_in": true
