@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797317144,
+  "last_updated": 1797317172,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797316332,
           "expires_at": 1797317232
-        },
-        "DESKTOP-D37H4JB:15276": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 15276,
-          "tag": "Tiruppur/Puliyampatty.",
-          "step": "Village Outline",
-          "started_at": 1797317142,
-          "expires_at": 1797318042
         }
       },
       "currently_logged_in": true
