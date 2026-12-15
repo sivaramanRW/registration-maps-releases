@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797312895,
+  "last_updated": 1797312900,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797312676,
           "expires_at": 1797313576
-        },
-        "DESKTOP-D37H4JB:4464": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4464,
-          "tag": "Tiruppur/Annupatty.",
-          "step": "Village Outline",
-          "started_at": 1797312895,
-          "expires_at": 1797313795
         }
       },
       "currently_logged_in": true
