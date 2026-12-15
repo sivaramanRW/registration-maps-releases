@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797313272,
+  "last_updated": 1797313277,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797312846,
           "expires_at": 1797313746
-        },
-        "DEMOPC:15828": {
-          "host": "DEMOPC",
-          "pid": 15828,
-          "tag": "Namakkal/Manathi",
-          "step": "Village Outline",
-          "started_at": 1797313271,
-          "expires_at": 1797314171
         }
       },
       "currently_logged_in": true
