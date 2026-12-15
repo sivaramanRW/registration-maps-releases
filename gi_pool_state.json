@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797313151,
+  "last_updated": 1797313157,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 3: ULPIN",
           "started_at": 1797312846,
           "expires_at": 1797313746
-        },
-        "DEMOPC:4168": {
-          "host": "DEMOPC",
-          "pid": 4168,
-          "tag": "Namakkal/Mallasamudram West",
-          "step": "Village Outline",
-          "started_at": 1797313150,
-          "expires_at": 1797314050
         }
       },
       "currently_logged_in": true
