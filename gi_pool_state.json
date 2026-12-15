@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797316361,
+  "last_updated": 1797316372,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -931,14 +931,6 @@
           "step": "Village Outline",
           "started_at": 1797316332,
           "expires_at": 1797317232
-        },
-        "DESKTOP-D37H4JB:4276": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 4276,
-          "tag": "Tiruppur/Panickampatty.",
-          "step": "Village Outline",
-          "started_at": 1797316359,
-          "expires_at": 1797317259
         }
       },
       "currently_logged_in": true
