@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797311457,
+  "last_updated": 1797311635,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,7 +900,7 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1797310907,
+      "last_used": 1797311634,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
@@ -909,13 +909,13 @@
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-2U0CMOH:19404": {
-          "host": "DESKTOP-2U0CMOH",
-          "pid": 19404,
-          "tag": "village-map-of--chengalpattu-maduranthagam-kathiricheri",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797310506,
-          "expires_at": 1797311406
+        "DEMOPC:1468": {
+          "host": "DEMOPC",
+          "pid": 1468,
+          "tag": "Namakkal/Karuveppampatti",
+          "step": "Village Outline",
+          "started_at": 1797311634,
+          "expires_at": 1797312534
         }
       },
       "currently_logged_in": true
