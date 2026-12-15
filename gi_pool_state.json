@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797310908,
+  "last_updated": 1797310915,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -916,14 +916,6 @@
           "step": "Step 2: Subdiv Screenshots",
           "started_at": 1797310506,
           "expires_at": 1797311406
-        },
-        "DEMOPC:7384": {
-          "host": "DEMOPC",
-          "pid": 7384,
-          "tag": "Namakkal/Karumapuram",
-          "step": "Village Outline",
-          "started_at": 1797310907,
-          "expires_at": 1797311807
         }
       },
       "currently_logged_in": true
