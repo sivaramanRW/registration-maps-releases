@@ -1,7 +1,7 @@
 {
   "version": 1,
   "current_index": 49,
-  "last_updated": 1797324984,
+  "last_updated": 1797678370,
   "accounts": {
     "9841025631": {
       "index": 0,
@@ -900,38 +900,22 @@
       "index": 49,
       "mobile": "9985647123",
       "requests": [],
-      "last_used": 1797324126,
+      "last_used": 1797678369,
       "bad": false,
       "total_requests": 6,
       "requests_today": 0,
-      "today_date": "2026-12-15",
+      "today_date": "2026-12-19",
       "rate_limited_today": false,
       "rate_limited_at": 0,
       "reset_at": 0,
       "active_sessions": {
-        "DESKTOP-D37H4JB:8288": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 8288,
-          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
+        "sivaramans-llin:502605": {
+          "host": "sivaramans-llin",
+          "pid": 502605,
+          "tag": "village-map-of--pudukkottai-kulathur-perambur",
           "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797323734,
-          "expires_at": 1797324634
-        },
-        "DESKTOP-D37H4JB:3500": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 3500,
-          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797324036,
-          "expires_at": 1797324936
-        },
-        "DESKTOP-D37H4JB:16440": {
-          "host": "DESKTOP-D37H4JB",
-          "pid": 16440,
-          "tag": "village-map-of--thanjavur-thanjavur-nanchikkottai",
-          "step": "Step 2: Subdiv Screenshots",
-          "started_at": 1797324126,
-          "expires_at": 1797325026
+          "started_at": 1797678369,
+          "expires_at": 1797679269
         }
       },
       "currently_logged_in": true
